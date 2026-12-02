@@ -35,11 +35,11 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-01T10:10:21.529Z",
-    "run": "1796119714755",
+    "at": "2026-12-02T17:03:24.826Z",
+    "run": "1796230892107",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 52,
+      "performance": 54,
       "accessibility": 84,
       "best_practices": 69,
       "seo": 83
@@ -53,7 +53,7 @@
     "crawl": {
       "pages": 30,
       "pdfs": 0,
-      "broken": 0
+      "broken": 2
     },
     "tech": {
       "cms": null,
@@ -219,12 +219,12 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "52/100"
+        "ev": "54/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "65117.21040000004ms"
+        "ev": "19058.454749999997ms"
       },
       {
         "id": "perf.cls",
@@ -233,7 +233,7 @@
       {
         "id": "perf.weight",
         "r": "warn",
-        "ev": "7.4MB"
+        "ev": "7.9MB"
       },
       {
         "id": "perf.viewport",
@@ -279,7 +279,8 @@
       },
       {
         "id": "content.broken_links",
-        "r": "pass"
+        "r": "warn",
+        "ev": "2/30 crawled link(s) broken (https://malappuram.nic.in/en/#SkipContent, https://malappuram.nic.in/en)"
       },
       {
         "id": "content.broken_pdfs",
@@ -308,7 +309,7 @@
       {
         "id": "content.console_errors",
         "r": "fail",
-        "ev": "15 console error(s): Refused to apply style from 'https://malappuram.nic.in/wp-content/themes/dbim-theme/css/sliderhelper.css' because its MIME type ('text/html') is not a supported stylesheet MIME type, and strict MIME checking is enabled."
+        "ev": "13 console error(s): Refused to apply style from 'https://malappuram.nic.in/wp-content/themes/dbim-theme/css/sliderhelper.css' because its MIME type ('text/html') is not a supported stylesheet MIME type, and strict MIME checking is enabled."
       },
       {
         "id": "gigw.contact",
@@ -451,11 +452,11 @@
       },
       {
         "host": "s3waas.gov.in",
-        "count": 6,
+        "count": 5,
         "texts": [
+          "PDF\n                    \n\n                    \n                        HRMS- OA/VFA -DRAFT TRANSFER ORDER\n                        Download Document\n                    \n\n                    Opens downloadable PDF document",
           "PDF\n                    \n\n                    \n                        Land Acqusition – Malappuram District-Tirurangadi Taluk- Coastal High Way Reach 6-Approriate Govt.Decision\n                        Download Document\n                    \n\n                    Opens downloadable PDF document",
-          "PDF\n                    \n\n                    \n                        General Transfer 2026 – Orders issued publishing the draft priority list for the posts of Village Field Assistant/Office Attendant.\n                        Download Document\n                    \n\n                    Opens downloadable PDF document",
-          "PDF\n                    \n\n                    \n                        RTA Supplementary Agenda\n                        Download Document\n                    \n\n                    Opens downloadable PDF document"
+          "PDF\n                    \n\n                    \n                        General Transfer 2026 – Orders issued publishing the draft priority list for the posts of Village Field Assistant/Office Attendant.\n                        Download Document\n                    \n\n                    Opens downloadable PDF document"
         ]
       },
       {
@@ -501,10 +502,10 @@
     ]
   },
   "score": {
-    "overall": 62,
+    "overall": 60,
     "security": 48,
     "accessibility": 60,
-    "content": 52,
+    "content": 42,
     "gigw": 60,
     "performance": 81,
     "identity": 96
@@ -532,6 +533,11 @@
       "ev": "ml-IN"
     },
     {
+      "id": "content.broken_links",
+      "sev": "H",
+      "ev": "2/30 crawled link(s) broken (https://malappuram.nic.in/en/#SkipContent, https://malappuram.nic.in/en)"
+    },
+    {
       "id": "sec.hsts",
       "sev": "M"
     },
@@ -555,12 +561,12 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "65117.21040000004ms"
+      "ev": "19058.454749999997ms"
     },
     {
       "id": "perf.weight",
       "sev": "M",
-      "ev": "7.4MB"
+      "ev": "7.9MB"
     },
     {
       "id": "sec.csp",
@@ -596,7 +602,7 @@
     {
       "id": "content.console_errors",
       "sev": "L",
-      "ev": "15 console error(s): Refused to apply style from 'https://malappuram.nic.in/wp-content/themes/dbim-theme/css/sliderhelper.css' because its MIME type ('text/html') is not a supported stylesheet MIME type, and strict MIME checking is enabled."
+      "ev": "13 console error(s): Refused to apply style from 'https://malappuram.nic.in/wp-content/themes/dbim-theme/css/sliderhelper.css' because its MIME type ('text/html') is not a supported stylesheet MIME type, and strict MIME checking is enabled."
     },
     {
       "id": "gigw.terms",
@@ -637,7 +643,7 @@
     {
       "d": "2026-12-02",
       "up": true,
-      "score": 62
+      "score": 60
     },
     {
       "d": "2026-12-01",
@@ -990,5 +996,5 @@
       "score": 60
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

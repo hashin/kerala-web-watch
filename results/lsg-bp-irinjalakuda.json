@@ -35,10 +35,15 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-11-11T01:52:11.193Z",
-    "run": "1794361877471",
+    "at": "2026-12-02T17:33:23.555Z",
+    "run": "1796232762369",
     "vantage": "gh-us",
-    "lighthouse": null,
+    "lighthouse": {
+      "performance": 61,
+      "accessibility": 85,
+      "best_practices": 74,
+      "seo": 92
+    },
     "axe": {
       "critical": 1,
       "serious": 17,
@@ -48,7 +53,7 @@
     "crawl": {
       "pages": 30,
       "pdfs": 0,
-      "broken": 3
+      "broken": 2
     },
     "tech": {
       "cms": "Drupal 11",
@@ -211,24 +216,27 @@
       },
       {
         "id": "a11y.lighthouse",
-        "r": "na"
+        "r": "pass",
+        "ev": "85/100"
       },
       {
         "id": "perf.lighthouse",
-        "r": "na"
+        "r": "pass",
+        "ev": "61/100"
       },
       {
         "id": "perf.lcp",
-        "r": "na"
+        "r": "fail",
+        "ev": "7585.7835000000005ms"
       },
       {
         "id": "perf.cls",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "perf.weight",
         "r": "fail",
-        "ev": "8.6MB"
+        "ev": "8.7MB"
       },
       {
         "id": "perf.viewport",
@@ -236,11 +244,11 @@
       },
       {
         "id": "perf.tap_targets",
-        "r": "na"
+        "r": "fail"
       },
       {
         "id": "perf.images",
-        "r": "na"
+        "r": "fail"
       },
       {
         "id": "content.copyright_year",
@@ -275,7 +283,7 @@
       {
         "id": "content.broken_links",
         "r": "warn",
-        "ev": "3/30 crawled link(s) broken (http://irinjalakudablockpanchayat.lsgkerala.gov.in/node/41d70093-31c9-4a4b-acc3-33ad7b5a56e5, http://irinjalakudablockpanchayat.lsgkerala.gov.in/node/5b8c6a8c-7a73-4de1-bcca-bf94b032dd73, https://meeting.lsgkerala.gov.in/Pages/StateWiseDashBoard.aspx)"
+        "ev": "2/30 crawled link(s) broken (http://irinjalakudablockpanchayat.lsgkerala.gov.in/node/41d70093-31c9-4a4b-acc3-33ad7b5a56e5, http://irinjalakudablockpanchayat.lsgkerala.gov.in/node/5b8c6a8c-7a73-4de1-bcca-bf94b032dd73)"
       },
       {
         "id": "content.broken_pdfs",
@@ -541,7 +549,7 @@
     {
       "id": "content.broken_links",
       "sev": "H",
-      "ev": "3/30 crawled link(s) broken (http://irinjalakudablockpanchayat.lsgkerala.gov.in/node/41d70093-31c9-4a4b-acc3-33ad7b5a56e5, http://irinjalakudablockpanchayat.lsgkerala.gov.in/node/5b8c6a8c-7a73-4de1-bcca-bf94b032dd73, https://meeting.lsgkerala.gov.in/Pages/StateWiseDashBoard.aspx)"
+      "ev": "2/30 crawled link(s) broken (http://irinjalakudablockpanchayat.lsgkerala.gov.in/node/41d70093-31c9-4a4b-acc3-33ad7b5a56e5, http://irinjalakudablockpanchayat.lsgkerala.gov.in/node/5b8c6a8c-7a73-4de1-bcca-bf94b032dd73)"
     },
     {
       "id": "gigw.rti",
@@ -579,9 +587,18 @@
       "sev": "M"
     },
     {
+      "id": "perf.lcp",
+      "sev": "M",
+      "ev": "7585.7835000000005ms"
+    },
+    {
       "id": "perf.weight",
       "sev": "M",
-      "ev": "8.6MB"
+      "ev": "8.7MB"
+    },
+    {
+      "id": "perf.tap_targets",
+      "sev": "M"
     },
     {
       "id": "sec.csp",
@@ -632,6 +649,10 @@
     },
     {
       "id": "gigw.screen_reader",
+      "sev": "L"
+    },
+    {
+      "id": "perf.images",
       "sev": "L"
     },
     {
@@ -1011,5 +1032,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

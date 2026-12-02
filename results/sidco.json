@@ -37,8 +37,8 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-01T10:26:16.129Z",
-    "run": "1796120722580",
+    "at": "2026-12-02T17:20:46.669Z",
+    "run": "1796231995369",
     "vantage": "gh-us",
     "lighthouse": {
       "performance": 33,
@@ -138,7 +138,7 @@
       },
       {
         "id": "sec.csp",
-        "r": "fail"
+        "r": "pass"
       },
       {
         "id": "sec.xfo",
@@ -227,7 +227,7 @@
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "7706.722500000002ms"
+        "ev": "7687.205999999998ms"
       },
       {
         "id": "perf.cls",
@@ -237,7 +237,7 @@
       {
         "id": "perf.weight",
         "r": "warn",
-        "ev": "3.8MB"
+        "ev": "3.7MB"
       },
       {
         "id": "perf.viewport",
@@ -312,7 +312,7 @@
       {
         "id": "content.console_errors",
         "r": "fail",
-        "ev": "1 console error(s): Failed to load resource: the server responded with a status of 404 ()"
+        "ev": "2 console error(s): Creating a worker from 'blob:https://keralasidco.com/b7993c97-d655-4301-9070-4e031439dc91' violates the following Content Security Policy directive: \"child-src 'self' https://www.google.com https://maps.google.com https://www.youtube.com https://www.youtube-nocookie.com\". Note that 'worker-src' was not explicitly set, so 'child-src' is used as a fallback. The action has been blocked."
       },
       {
         "id": "gigw.contact",
@@ -446,8 +446,8 @@
     ]
   },
   "score": {
-    "overall": 51,
-    "security": 48,
+    "overall": 52,
+    "security": 52,
     "accessibility": 50,
     "content": 52,
     "gigw": 22,
@@ -522,16 +522,12 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "7706.722500000002ms"
+      "ev": "7687.205999999998ms"
     },
     {
       "id": "perf.weight",
       "sev": "M",
-      "ev": "3.8MB"
-    },
-    {
-      "id": "sec.csp",
-      "sev": "L"
+      "ev": "3.7MB"
     },
     {
       "id": "sec.xcto",
@@ -563,7 +559,7 @@
     {
       "id": "content.console_errors",
       "sev": "L",
-      "ev": "1 console error(s): Failed to load resource: the server responded with a status of 404 ()"
+      "ev": "2 console error(s): Creating a worker from 'blob:https://keralasidco.com/b7993c97-d655-4301-9070-4e031439dc91' violates the following Content Security Policy directive: \"child-src 'self' https://www.google.com https://maps.google.com https://www.youtube.com https://www.youtube-nocookie.com\". Note that 'worker-src' was not explicitly set, so 'child-src' is used as a fallback. The action has been blocked."
     },
     {
       "id": "gigw.feedback",
@@ -611,7 +607,7 @@
     {
       "d": "2026-12-02",
       "up": true,
-      "score": 51
+      "score": 52
     },
     {
       "d": "2026-12-01",
@@ -964,5 +960,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

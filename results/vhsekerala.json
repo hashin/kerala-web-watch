@@ -35,25 +35,20 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-01T10:29:51.369Z",
-    "run": "1796120957676",
+    "at": "2026-12-02T17:22:31.927Z",
+    "run": "1796232108366",
     "vantage": "gh-us",
-    "lighthouse": {
-      "performance": 51,
-      "accessibility": 95,
-      "best_practices": 92,
-      "seo": 92
-    },
+    "lighthouse": null,
     "axe": {
-      "critical": 2,
+      "critical": 3,
       "serious": 13,
       "moderate": 3,
       "minor": 0
     },
     "crawl": {
-      "pages": 22,
+      "pages": 23,
       "pdfs": 0,
-      "broken": 0
+      "broken": 1
     },
     "tech": {
       "cms": null,
@@ -132,7 +127,7 @@
       {
         "id": "sec.mixed_content",
         "r": "fail",
-        "ev": "href=\"http://kerala.gov.in/\""
+        "ev": "href=\"http://results.hse.kerala.gov.in/results/\""
       },
       {
         "id": "sec.csp",
@@ -169,7 +164,7 @@
       {
         "id": "a11y.axe_critical",
         "r": "fail",
-        "ev": "2 critical violation(s)"
+        "ev": "3 critical violation(s)"
       },
       {
         "id": "a11y.axe_serious",
@@ -188,7 +183,7 @@
       {
         "id": "a11y.alt",
         "r": "fail",
-        "ev": "1 image(s) missing alt text"
+        "ev": "2 image(s) missing alt text"
       },
       {
         "id": "a11y.contrast",
@@ -215,22 +210,19 @@
       },
       {
         "id": "a11y.lighthouse",
-        "r": "pass",
-        "ev": "95/100"
+        "r": "na"
       },
       {
         "id": "perf.lighthouse",
-        "r": "pass",
-        "ev": "51/100"
+        "r": "na"
       },
       {
         "id": "perf.lcp",
-        "r": "fail",
-        "ev": "7071.02ms"
+        "r": "na"
       },
       {
         "id": "perf.cls",
-        "r": "pass"
+        "r": "na"
       },
       {
         "id": "perf.weight",
@@ -242,11 +234,11 @@
       },
       {
         "id": "perf.tap_targets",
-        "r": "pass"
+        "r": "na"
       },
       {
         "id": "perf.images",
-        "r": "fail"
+        "r": "na"
       },
       {
         "id": "content.copyright_year",
@@ -280,7 +272,8 @@
       },
       {
         "id": "content.broken_links",
-        "r": "pass"
+        "r": "warn",
+        "ev": "1/23 crawled link(s) broken (http://results.hse.kerala.gov.in/results/)"
       },
       {
         "id": "content.broken_pdfs",
@@ -451,9 +444,9 @@
     "overall": 57,
     "security": 70,
     "accessibility": 40,
-    "content": 50,
+    "content": 40,
     "gigw": 28,
-    "performance": 86,
+    "performance": 100,
     "identity": 92
   },
   "status": "needs-work",
@@ -461,12 +454,12 @@
     {
       "id": "sec.mixed_content",
       "sev": "H",
-      "ev": "href=\"http://kerala.gov.in/\""
+      "ev": "href=\"http://results.hse.kerala.gov.in/results/\""
     },
     {
       "id": "a11y.axe_critical",
       "sev": "H",
-      "ev": "2 critical violation(s)"
+      "ev": "3 critical violation(s)"
     },
     {
       "id": "content.last_updated",
@@ -477,6 +470,11 @@
       "id": "content.legacy_font",
       "sev": "H",
       "ev": "ml-"
+    },
+    {
+      "id": "content.broken_links",
+      "sev": "H",
+      "ev": "1/23 crawled link(s) broken (http://results.hse.kerala.gov.in/results/)"
     },
     {
       "id": "sec.hsts",
@@ -490,7 +488,7 @@
     {
       "id": "a11y.alt",
       "sev": "M",
-      "ev": "1 image(s) missing alt text"
+      "ev": "2 image(s) missing alt text"
     },
     {
       "id": "a11y.contrast",
@@ -517,11 +515,6 @@
     {
       "id": "gigw.last_updated",
       "sev": "M"
-    },
-    {
-      "id": "perf.lcp",
-      "sev": "M",
-      "ev": "7071.02ms"
     },
     {
       "id": "a11y.axe_moderate_minor",
@@ -568,10 +561,6 @@
     },
     {
       "id": "gigw.search",
-      "sev": "L"
-    },
-    {
-      "id": "perf.images",
       "sev": "L"
     },
     {
@@ -954,5 +943,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

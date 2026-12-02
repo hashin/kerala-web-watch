@@ -35,14 +35,14 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-01T10:14:25.028Z",
-    "run": "1796120024162",
+    "at": "2026-12-02T17:05:53.304Z",
+    "run": "1796231067069",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 0,
-      "accessibility": 0,
-      "best_practices": 0,
-      "seo": 0
+      "performance": 43,
+      "accessibility": 78,
+      "best_practices": 92,
+      "seo": 58
     },
     "axe": {
       "critical": 3,
@@ -95,7 +95,8 @@
       },
       {
         "id": "avail.ttfb",
-        "r": "pass"
+        "r": "warn",
+        "ev": "3294ms"
       },
       {
         "id": "avail.geo_blocked",
@@ -217,20 +218,21 @@
       {
         "id": "a11y.lighthouse",
         "r": "pass",
-        "ev": "0/100"
+        "ev": "78/100"
       },
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "0/100"
+        "ev": "43/100"
       },
       {
         "id": "perf.lcp",
-        "r": "na"
+        "r": "fail",
+        "ev": "31558.181999999997ms"
       },
       {
         "id": "perf.cls",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "perf.weight",
@@ -443,12 +445,12 @@
     ]
   },
   "score": {
-    "overall": 43,
+    "overall": 42,
     "security": 32,
     "accessibility": 30,
     "content": 52,
     "gigw": 32,
-    "performance": 81,
+    "performance": 71,
     "identity": 72
   },
   "status": "poor",
@@ -481,6 +483,11 @@
       "id": "id.gov_domain",
       "sev": "H",
       "ev": "keralaceramics.com"
+    },
+    {
+      "id": "avail.ttfb",
+      "sev": "M",
+      "ev": "3294ms"
     },
     {
       "id": "sec.hsts",
@@ -525,6 +532,11 @@
     {
       "id": "gigw.last_updated",
       "sev": "M"
+    },
+    {
+      "id": "perf.lcp",
+      "sev": "M",
+      "ev": "31558.181999999997ms"
     },
     {
       "id": "perf.weight",
@@ -618,7 +630,7 @@
     {
       "d": "2026-12-02",
       "up": true,
-      "score": 43
+      "score": 42
     },
     {
       "d": "2026-12-01",
@@ -936,5 +948,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

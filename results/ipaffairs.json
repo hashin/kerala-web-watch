@@ -35,8 +35,8 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-01T10:37:03.487Z",
-    "run": "1796121365596",
+    "at": "2026-12-02T17:24:43.099Z",
+    "run": "1796232231227",
     "vantage": "gh-us",
     "lighthouse": {
       "performance": 43,
@@ -95,7 +95,8 @@
       },
       {
         "id": "avail.ttfb",
-        "r": "pass"
+        "r": "warn",
+        "ev": "3095ms"
       },
       {
         "id": "avail.geo_blocked",
@@ -227,12 +228,12 @@
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "4892.4400000000005ms"
+        "ev": "4776.559ms"
       },
       {
         "id": "perf.cls",
         "r": "fail",
-        "ev": "0.79"
+        "ev": "0.95"
       },
       {
         "id": "perf.weight",
@@ -480,6 +481,11 @@
       "ev": "ipaffairs.org"
     },
     {
+      "id": "avail.ttfb",
+      "sev": "M",
+      "ev": "3095ms"
+    },
+    {
       "id": "sec.hsts",
       "sev": "M"
     },
@@ -521,7 +527,7 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "4892.4400000000005ms"
+      "ev": "4776.559ms"
     },
     {
       "id": "perf.weight",
@@ -591,7 +597,7 @@
     {
       "id": "perf.cls",
       "sev": "L",
-      "ev": "0.79"
+      "ev": "0.95"
     },
     {
       "id": "perf.images",
@@ -969,5 +975,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

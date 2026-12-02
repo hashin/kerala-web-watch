@@ -35,18 +35,18 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-01T10:25:39.654Z",
-    "run": "1796120687232",
+    "at": "2026-12-02T17:14:32.873Z",
+    "run": "1796231611491",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 24,
+      "performance": 39,
       "accessibility": 87,
       "best_practices": 73,
       "seo": 85
     },
     "axe": {
       "critical": 0,
-      "serious": 25,
+      "serious": 16,
       "moderate": 6,
       "minor": 0
     },
@@ -95,7 +95,8 @@
       },
       {
         "id": "avail.ttfb",
-        "r": "pass"
+        "r": "warn",
+        "ev": "5782ms"
       },
       {
         "id": "avail.geo_blocked",
@@ -172,7 +173,7 @@
       {
         "id": "a11y.axe_serious",
         "r": "fail",
-        "ev": "25 serious violation(s)"
+        "ev": "16 serious violation(s)"
       },
       {
         "id": "a11y.axe_moderate_minor",
@@ -190,7 +191,7 @@
       {
         "id": "a11y.contrast",
         "r": "fail",
-        "ev": "12 low-contrast element(s)"
+        "ev": "3 low-contrast element(s)"
       },
       {
         "id": "a11y.headings",
@@ -218,17 +219,17 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "24/100"
+        "ev": "39/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "15206.342499999999ms"
+        "ev": "14609.59ms"
       },
       {
         "id": "perf.cls",
         "r": "fail",
-        "ev": "0.61"
+        "ev": "1.16"
       },
       {
         "id": "perf.weight",
@@ -502,14 +503,19 @@
       "ev": "www.kfc.org"
     },
     {
+      "id": "avail.ttfb",
+      "sev": "M",
+      "ev": "5782ms"
+    },
+    {
       "id": "a11y.axe_serious",
       "sev": "M",
-      "ev": "25 serious violation(s)"
+      "ev": "16 serious violation(s)"
     },
     {
       "id": "a11y.contrast",
       "sev": "M",
-      "ev": "12 low-contrast element(s)"
+      "ev": "3 low-contrast element(s)"
     },
     {
       "id": "gigw.sitemap",
@@ -526,7 +532,7 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "15206.342499999999ms"
+      "ev": "14609.59ms"
     },
     {
       "id": "perf.weight",
@@ -588,7 +594,7 @@
     {
       "id": "perf.cls",
       "sev": "L",
-      "ev": "0.61"
+      "ev": "1.16"
     },
     {
       "id": "perf.images",
@@ -961,5 +967,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

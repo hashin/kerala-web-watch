@@ -35,15 +35,10 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-01T10:46:40.330Z",
-    "run": "1796121510130",
+    "at": "2026-12-02T17:23:16.753Z",
+    "run": "1796232150788",
     "vantage": "gh-us",
-    "lighthouse": {
-      "performance": 75,
-      "accessibility": 68,
-      "best_practices": 96,
-      "seo": 75
-    },
+    "lighthouse": null,
     "axe": {
       "critical": 6,
       "serious": 30,
@@ -53,11 +48,11 @@
     "crawl": {
       "pages": 26,
       "pdfs": 9,
-      "broken": 35
+      "broken": 3
     },
     "tech": {
       "cms": null,
-      "server": null,
+      "server": "Apache/2.4.58 (Ubuntu)",
       "jquery": "2.0.3"
     },
     "checks": [
@@ -67,16 +62,15 @@
       },
       {
         "id": "avail.connect",
-        "r": "fail",
-        "ev": "timeout"
+        "r": "pass"
       },
       {
         "id": "avail.status",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "avail.redirect_offsite",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "avail.parked",
@@ -96,7 +90,7 @@
       },
       {
         "id": "avail.ttfb",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "avail.geo_blocked",
@@ -108,7 +102,7 @@
       },
       {
         "id": "sec.https",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "sec.http_redirect",
@@ -116,15 +110,16 @@
       },
       {
         "id": "sec.cert_valid",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "sec.cert_expiry",
-        "r": "na"
+        "r": "fail",
+        "ev": "4 days left"
       },
       {
         "id": "sec.tls_version",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "sec.hsts",
@@ -132,7 +127,7 @@
       },
       {
         "id": "sec.mixed_content",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "sec.csp",
@@ -217,26 +212,24 @@
       },
       {
         "id": "a11y.lighthouse",
-        "r": "pass",
-        "ev": "68/100"
+        "r": "na"
       },
       {
         "id": "perf.lighthouse",
-        "r": "pass",
-        "ev": "75/100"
+        "r": "na"
       },
       {
         "id": "perf.lcp",
-        "r": "pass"
+        "r": "na"
       },
       {
         "id": "perf.cls",
-        "r": "pass"
+        "r": "na"
       },
       {
         "id": "perf.weight",
         "r": "warn",
-        "ev": "3.4MB"
+        "ev": "3.0MB"
       },
       {
         "id": "perf.viewport",
@@ -244,11 +237,11 @@
       },
       {
         "id": "perf.tap_targets",
-        "r": "pass"
+        "r": "na"
       },
       {
         "id": "perf.images",
-        "r": "fail"
+        "r": "na"
       },
       {
         "id": "content.copyright_year",
@@ -262,7 +255,7 @@
       },
       {
         "id": "content.stale_news",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "content.placeholder",
@@ -284,13 +277,12 @@
       },
       {
         "id": "content.broken_links",
-        "r": "fail",
-        "ev": "26/26 crawled link(s) broken (https://keralaspc.in/index.php, https://keralaspc.in/#, https://keralaspc.in/profile.php, ...)"
+        "r": "pass"
       },
       {
         "id": "content.broken_pdfs",
         "r": "fail",
-        "ev": "9 linked PDF(s) 404: https://keralaspc.in/documents/KSPC-Rules-2012.pdf, https://keralaspc.in/documents/Pharmacy_Act_1948.pdf, https://keralaspc.in/documents/pharmacy-practice-regulations.pdf, https://keralaspc.in/documents/gov_order_22-23.pdf, https://keralaspc.in/documents/appendix_e.pdf, https://keralaspc.in/documents/RTI.pdf, https://keralaspc.in/documents/gov_order.pdf, https://keralaspc.in/documents/order_dme.pdf, https://keralaspc.in/documents/kspc_orders.pdf"
+        "ev": "3 linked PDF(s) 404: https://keralaspc.in/documents/gov_order.pdf, https://keralaspc.in/documents/order_dme.pdf, https://keralaspc.in/documents/kspc_orders.pdf"
       },
       {
         "id": "content.broken_images",
@@ -391,19 +383,21 @@
       },
       {
         "id": "id.www_consistency",
-        "r": "na"
+        "r": "fail"
       },
       {
         "id": "id.robots",
-        "r": "na"
+        "r": "fail",
+        "ev": "robots.txt returned 404"
       },
       {
         "id": "id.sitemap_xml",
-        "r": "na"
+        "r": "fail",
+        "ev": "sitemap.xml returned 404"
       },
       {
         "id": "id.soft_404",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "id.canonical",
@@ -429,17 +423,25 @@
     },
     "outlinks": []
   },
-  "score": null,
-  "status": "down",
+  "score": {
+    "overall": 34,
+    "security": 4,
+    "accessibility": 40,
+    "content": 22,
+    "gigw": 22,
+    "performance": 95,
+    "identity": 68
+  },
+  "status": "poor",
   "issues": [
-    {
-      "id": "avail.connect",
-      "sev": "C",
-      "ev": "timeout"
-    },
     {
       "id": "sec.http_redirect",
       "sev": "H"
+    },
+    {
+      "id": "sec.cert_expiry",
+      "sev": "H",
+      "ev": "4 days left"
     },
     {
       "id": "sec.vuln_js",
@@ -460,11 +462,6 @@
       "id": "content.legacy_font",
       "sev": "H",
       "ev": "ml-user"
-    },
-    {
-      "id": "content.broken_links",
-      "sev": "H",
-      "ev": "26/26 crawled link(s) broken (https://keralaspc.in/index.php, https://keralaspc.in/#, https://keralaspc.in/profile.php, ...)"
     },
     {
       "id": "id.gov_domain",
@@ -507,7 +504,7 @@
     {
       "id": "content.broken_pdfs",
       "sev": "M",
-      "ev": "9 linked PDF(s) 404: https://keralaspc.in/documents/KSPC-Rules-2012.pdf, https://keralaspc.in/documents/Pharmacy_Act_1948.pdf, https://keralaspc.in/documents/pharmacy-practice-regulations.pdf, https://keralaspc.in/documents/gov_order_22-23.pdf, https://keralaspc.in/documents/appendix_e.pdf, https://keralaspc.in/documents/RTI.pdf, https://keralaspc.in/documents/gov_order.pdf, https://keralaspc.in/documents/order_dme.pdf, https://keralaspc.in/documents/kspc_orders.pdf"
+      "ev": "3 linked PDF(s) 404: https://keralaspc.in/documents/gov_order.pdf, https://keralaspc.in/documents/order_dme.pdf, https://keralaspc.in/documents/kspc_orders.pdf"
     },
     {
       "id": "gigw.sitemap",
@@ -532,7 +529,7 @@
     {
       "id": "perf.weight",
       "sev": "M",
-      "ev": "3.4MB"
+      "ev": "3.0MB"
     },
     {
       "id": "sec.csp",
@@ -603,8 +600,18 @@
       "sev": "L"
     },
     {
-      "id": "perf.images",
+      "id": "id.www_consistency",
       "sev": "L"
+    },
+    {
+      "id": "id.robots",
+      "sev": "L",
+      "ev": "robots.txt returned 404"
+    },
+    {
+      "id": "id.sitemap_xml",
+      "sev": "L",
+      "ev": "sitemap.xml returned 404"
     },
     {
       "id": "gigw.emblem",
@@ -618,8 +625,8 @@
   "history": [
     {
       "d": "2026-12-02",
-      "up": false,
-      "score": null
+      "up": true,
+      "score": 34
     },
     {
       "d": "2026-12-01",
@@ -972,5 +979,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

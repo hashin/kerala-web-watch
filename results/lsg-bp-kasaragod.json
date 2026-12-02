@@ -35,11 +35,11 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-10-31T01:44:06.786Z",
-    "run": "1793410998205",
+    "at": "2026-12-02T17:35:12.956Z",
+    "run": "1796232856378",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 55,
+      "performance": 54,
       "accessibility": 89,
       "best_practices": 78,
       "seo": 92
@@ -53,7 +53,7 @@
     "crawl": {
       "pages": 30,
       "pdfs": 0,
-      "broken": 0
+      "broken": 1
     },
     "tech": {
       "cms": "Drupal 11",
@@ -222,12 +222,12 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "55/100"
+        "ev": "54/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "11846.331ms"
+        "ev": "9413.376499999998ms"
       },
       {
         "id": "perf.cls",
@@ -236,7 +236,7 @@
       {
         "id": "perf.weight",
         "r": "fail",
-        "ev": "9.3MB"
+        "ev": "9.4MB"
       },
       {
         "id": "perf.viewport",
@@ -282,7 +282,8 @@
       },
       {
         "id": "content.broken_links",
-        "r": "pass"
+        "r": "warn",
+        "ev": "1/30 crawled link(s) broken (https://lsgkerala.gov.in/ml/act-rule)"
       },
       {
         "id": "content.broken_pdfs",
@@ -553,6 +554,11 @@
       "ev": "ml-user"
     },
     {
+      "id": "content.broken_links",
+      "sev": "H",
+      "ev": "1/30 crawled link(s) broken (https://lsgkerala.gov.in/ml/act-rule)"
+    },
+    {
       "id": "gigw.rti",
       "sev": "H"
     },
@@ -590,12 +596,12 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "11846.331ms"
+      "ev": "9413.376499999998ms"
     },
     {
       "id": "perf.weight",
       "sev": "M",
-      "ev": "9.3MB"
+      "ev": "9.4MB"
     },
     {
       "id": "perf.tap_targets",
@@ -1034,5 +1040,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

@@ -35,13 +35,18 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-01T10:12:13.480Z",
-    "run": "1796119836009",
+    "at": "2026-12-02T17:01:37.798Z",
+    "run": "1796230788132",
     "vantage": "gh-us",
-    "lighthouse": null,
+    "lighthouse": {
+      "performance": 40,
+      "accessibility": 80,
+      "best_practices": 73,
+      "seo": 54
+    },
     "axe": {
       "critical": 3,
-      "serious": 27,
+      "serious": 25,
       "moderate": 6,
       "minor": 0
     },
@@ -169,7 +174,7 @@
       {
         "id": "a11y.axe_serious",
         "r": "fail",
-        "ev": "27 serious violation(s)"
+        "ev": "25 serious violation(s)"
       },
       {
         "id": "a11y.axe_moderate_minor",
@@ -188,7 +193,7 @@
       {
         "id": "a11y.contrast",
         "r": "fail",
-        "ev": "16 low-contrast element(s)"
+        "ev": "15 low-contrast element(s)"
       },
       {
         "id": "a11y.headings",
@@ -211,24 +216,28 @@
       },
       {
         "id": "a11y.lighthouse",
-        "r": "na"
+        "r": "pass",
+        "ev": "80/100"
       },
       {
         "id": "perf.lighthouse",
-        "r": "na"
+        "r": "pass",
+        "ev": "40/100"
       },
       {
         "id": "perf.lcp",
-        "r": "na"
+        "r": "fail",
+        "ev": "42476.45700000001ms"
       },
       {
         "id": "perf.cls",
-        "r": "na"
+        "r": "fail",
+        "ev": "0.28"
       },
       {
         "id": "perf.weight",
         "r": "fail",
-        "ev": "18.5MB"
+        "ev": "34.0MB"
       },
       {
         "id": "perf.viewport",
@@ -236,11 +245,11 @@
       },
       {
         "id": "perf.tap_targets",
-        "r": "na"
+        "r": "fail"
       },
       {
         "id": "perf.images",
-        "r": "na"
+        "r": "fail"
       },
       {
         "id": "content.copyright_year",
@@ -262,7 +271,7 @@
       {
         "id": "content.legacy_font",
         "r": "fail",
-        "ev": "ml-IN"
+        "ev": "ml-user"
       },
       {
         "id": "content.obsolete_tech",
@@ -303,7 +312,7 @@
       {
         "id": "content.console_errors",
         "r": "fail",
-        "ev": "8 console error(s): Failed to load resource: the server responded with a status of 403 (Forbidden)"
+        "ev": "14 console error(s): Failed to load resource: the server responded with a status of 403 (Forbidden)"
       },
       {
         "id": "gigw.contact",
@@ -424,20 +433,6 @@
         ]
       },
       {
-        "host": "nmc.org.in",
-        "count": 1,
-        "texts": [
-          "NMC"
-        ]
-      },
-      {
-        "host": "kuhs.ac.in",
-        "count": 1,
-        "texts": [
-          "KUHS"
-        ]
-      },
-      {
         "host": "cdit.org",
         "count": 1,
         "texts": [
@@ -447,12 +442,12 @@
     ]
   },
   "score": {
-    "overall": 59,
+    "overall": 56,
     "security": 76,
     "accessibility": 30,
     "content": 52,
     "gigw": 36,
-    "performance": 90,
+    "performance": 62,
     "identity": 100
   },
   "status": "needs-work",
@@ -475,12 +470,12 @@
     {
       "id": "content.legacy_font",
       "sev": "H",
-      "ev": "ml-IN"
+      "ev": "ml-user"
     },
     {
       "id": "a11y.axe_serious",
       "sev": "M",
-      "ev": "27 serious violation(s)"
+      "ev": "25 serious violation(s)"
     },
     {
       "id": "a11y.alt",
@@ -490,7 +485,7 @@
     {
       "id": "a11y.contrast",
       "sev": "M",
-      "ev": "16 low-contrast element(s)"
+      "ev": "15 low-contrast element(s)"
     },
     {
       "id": "a11y.labels",
@@ -514,9 +509,18 @@
       "sev": "M"
     },
     {
+      "id": "perf.lcp",
+      "sev": "M",
+      "ev": "42476.45700000001ms"
+    },
+    {
       "id": "perf.weight",
       "sev": "M",
-      "ev": "18.5MB"
+      "ev": "34.0MB"
+    },
+    {
+      "id": "perf.tap_targets",
+      "sev": "M"
     },
     {
       "id": "sec.referrer",
@@ -544,7 +548,7 @@
     {
       "id": "content.console_errors",
       "sev": "L",
-      "ev": "8 console error(s): Failed to load resource: the server responded with a status of 403 (Forbidden)"
+      "ev": "14 console error(s): Failed to load resource: the server responded with a status of 403 (Forbidden)"
     },
     {
       "id": "gigw.feedback",
@@ -571,6 +575,15 @@
       "sev": "L"
     },
     {
+      "id": "perf.cls",
+      "sev": "L",
+      "ev": "0.28"
+    },
+    {
+      "id": "perf.images",
+      "sev": "L"
+    },
+    {
       "id": "gigw.emblem",
       "sev": "I"
     }
@@ -579,7 +592,7 @@
     {
       "d": "2026-12-02",
       "up": true,
-      "score": 59
+      "score": 56
     },
     {
       "d": "2026-12-01",
@@ -937,5 +950,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

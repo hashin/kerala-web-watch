@@ -37,15 +37,10 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-11-28T03:50:16.603Z",
-    "run": "1795837754659",
+    "at": "2026-12-02T17:18:54.215Z",
+    "run": "1796231869664",
     "vantage": "gh-us",
-    "lighthouse": {
-      "performance": 60,
-      "accessibility": 82,
-      "best_practices": 100,
-      "seo": 85
-    },
+    "lighthouse": null,
     "axe": {
       "critical": 0,
       "serious": 6,
@@ -55,7 +50,7 @@
     "crawl": {
       "pages": 30,
       "pdfs": 20,
-      "broken": 0
+      "broken": 1
     },
     "tech": {
       "cms": "Drupal 11",
@@ -215,22 +210,19 @@
       },
       {
         "id": "a11y.lighthouse",
-        "r": "pass",
-        "ev": "82/100"
+        "r": "na"
       },
       {
         "id": "perf.lighthouse",
-        "r": "pass",
-        "ev": "60/100"
+        "r": "na"
       },
       {
         "id": "perf.lcp",
-        "r": "fail",
-        "ev": "33663.18800000002ms"
+        "r": "na"
       },
       {
         "id": "perf.cls",
-        "r": "pass"
+        "r": "na"
       },
       {
         "id": "perf.weight",
@@ -243,11 +235,11 @@
       },
       {
         "id": "perf.tap_targets",
-        "r": "pass"
+        "r": "na"
       },
       {
         "id": "perf.images",
-        "r": "fail"
+        "r": "na"
       },
       {
         "id": "content.copyright_year",
@@ -281,7 +273,8 @@
       },
       {
         "id": "content.broken_links",
-        "r": "pass"
+        "r": "warn",
+        "ev": "1/30 crawled link(s) broken (https://kodungalloormunicipality.lsgkerala.gov.in/ml/.well-known/traffic-advice)"
       },
       {
         "id": "content.broken_pdfs",
@@ -567,9 +560,9 @@
     "overall": 68,
     "security": 76,
     "accessibility": 70,
-    "content": 56,
+    "content": 46,
     "gigw": 40,
-    "performance": 76,
+    "performance": 90,
     "identity": 96
   },
   "status": "needs-work",
@@ -588,6 +581,11 @@
       "id": "content.legacy_font",
       "sev": "H",
       "ev": "ml-"
+    },
+    {
+      "id": "content.broken_links",
+      "sev": "H",
+      "ev": "1/30 crawled link(s) broken (https://kodungalloormunicipality.lsgkerala.gov.in/ml/.well-known/traffic-advice)"
     },
     {
       "id": "a11y.axe_serious",
@@ -614,11 +612,6 @@
     {
       "id": "gigw.last_updated",
       "sev": "M"
-    },
-    {
-      "id": "perf.lcp",
-      "sev": "M",
-      "ev": "33663.18800000002ms"
     },
     {
       "id": "perf.weight",
@@ -666,10 +659,6 @@
     },
     {
       "id": "gigw.screen_reader",
-      "sev": "L"
-    },
-    {
-      "id": "perf.images",
       "sev": "L"
     },
     {
@@ -1035,5 +1024,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

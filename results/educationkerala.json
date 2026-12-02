@@ -35,11 +35,11 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-11-29T02:35:24.740Z",
-    "run": "1795919617173",
+    "at": "2026-12-02T17:03:34.586Z",
+    "run": "1796230890492",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 50,
+      "performance": 46,
       "accessibility": 76,
       "best_practices": 100,
       "seo": 77
@@ -95,7 +95,8 @@
       },
       {
         "id": "avail.ttfb",
-        "r": "pass"
+        "r": "warn",
+        "ev": "5384ms"
       },
       {
         "id": "avail.geo_blocked",
@@ -221,16 +222,17 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "50/100"
+        "ev": "46/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "8547.5715ms"
+        "ev": "8396.572ms"
       },
       {
         "id": "perf.cls",
-        "r": "pass"
+        "r": "fail",
+        "ev": "0.27"
       },
       {
         "id": "perf.weight",
@@ -476,12 +478,12 @@
     ]
   },
   "score": {
-    "overall": 49,
+    "overall": 48,
     "security": 38,
     "accessibility": 42,
     "content": 46,
     "gigw": 30,
-    "performance": 86,
+    "performance": 82,
     "identity": 87
   },
   "status": "poor",
@@ -515,6 +517,11 @@
       "id": "content.broken_links",
       "sev": "H",
       "ev": "3/30 crawled link(s) broken (http://archive.education.kerala.gov.in/, https://edumission.kerala.gov.in/, https://samanwaya.kite.kerala.gov.in/index.php/auth/login)"
+    },
+    {
+      "id": "avail.ttfb",
+      "sev": "M",
+      "ev": "5384ms"
     },
     {
       "id": "sec.hsts",
@@ -558,7 +565,7 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "8547.5715ms"
+      "ev": "8396.572ms"
     },
     {
       "id": "id.tech",
@@ -612,6 +619,11 @@
       "sev": "L"
     },
     {
+      "id": "perf.cls",
+      "sev": "L",
+      "ev": "0.27"
+    },
+    {
       "id": "perf.images",
       "sev": "L"
     },
@@ -629,7 +641,7 @@
     {
       "d": "2026-12-02",
       "up": true,
-      "score": 49
+      "score": 48
     },
     {
       "d": "2026-12-01",
@@ -982,5 +994,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

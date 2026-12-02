@@ -35,19 +35,19 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-11-06T01:48:29.107Z",
-    "run": "1793929611586",
+    "at": "2026-12-02T17:09:17.397Z",
+    "run": "1796231259704",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 21,
-      "accessibility": 89,
+      "performance": 27,
+      "accessibility": 90,
       "best_practices": 92,
       "seo": 92
     },
     "axe": {
       "critical": 0,
       "serious": 12,
-      "moderate": 24,
+      "moderate": 58,
       "minor": 1
     },
     "crawl": {
@@ -144,11 +144,11 @@
       },
       {
         "id": "sec.xcto",
-        "r": "fail"
+        "r": "pass"
       },
       {
         "id": "sec.referrer",
-        "r": "fail"
+        "r": "pass"
       },
       {
         "id": "sec.server_banner",
@@ -178,7 +178,7 @@
       {
         "id": "a11y.axe_moderate_minor",
         "r": "fail",
-        "ev": "25 moderate/minor violation(s)"
+        "ev": "59 moderate/minor violation(s)"
       },
       {
         "id": "a11y.lang",
@@ -191,7 +191,7 @@
       {
         "id": "a11y.contrast",
         "r": "fail",
-        "ev": "6 low-contrast element(s)"
+        "ev": "5 low-contrast element(s)"
       },
       {
         "id": "a11y.headings",
@@ -213,27 +213,27 @@
       {
         "id": "a11y.lighthouse",
         "r": "pass",
-        "ev": "89/100"
+        "ev": "90/100"
       },
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "21/100"
+        "ev": "27/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "33942.648ms"
+        "ev": "17761.581499999997ms"
       },
       {
         "id": "perf.cls",
         "r": "fail",
-        "ev": "0.63"
+        "ev": "0.67"
       },
       {
         "id": "perf.weight",
         "r": "fail",
-        "ev": "731.2MB"
+        "ev": "1507.8MB"
       },
       {
         "id": "perf.viewport",
@@ -311,7 +311,7 @@
       {
         "id": "content.console_errors",
         "r": "fail",
-        "ev": "7 console error(s): Failed to load resource: the server responded with a status of 503 (Service Temporarily Unavailable)"
+        "ev": "9 console error(s): Failed to load resource: the server responded with a status of 503 (Service Temporarily Unavailable)"
       },
       {
         "id": "gigw.contact",
@@ -384,8 +384,7 @@
       },
       {
         "id": "id.domain_expiry",
-        "r": "fail",
-        "ev": "30 days left"
+        "r": "pass"
       },
       {
         "id": "id.www_consistency",
@@ -426,7 +425,7 @@
     "screenshot": {
       "desktop": "keltron.webp",
       "mobile": "keltron-m.webp",
-      "phash": "ff1f1111172f0000"
+      "phash": "fffcc080809430f0"
     },
     "outlinks": [
       {
@@ -476,11 +475,6 @@
       "ev": "www.keltron.org"
     },
     {
-      "id": "id.domain_expiry",
-      "sev": "H",
-      "ev": "30 days left"
-    },
-    {
       "id": "sec.hsts",
       "sev": "M"
     },
@@ -496,7 +490,7 @@
     {
       "id": "a11y.contrast",
       "sev": "M",
-      "ev": "6 low-contrast element(s)"
+      "ev": "5 low-contrast element(s)"
     },
     {
       "id": "content.copyright_year",
@@ -524,29 +518,21 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "33942.648ms"
+      "ev": "17761.581499999997ms"
     },
     {
       "id": "perf.weight",
       "sev": "M",
-      "ev": "731.2MB"
+      "ev": "1507.8MB"
     },
     {
       "id": "sec.csp",
       "sev": "L"
     },
     {
-      "id": "sec.xcto",
-      "sev": "L"
-    },
-    {
-      "id": "sec.referrer",
-      "sev": "L"
-    },
-    {
       "id": "a11y.axe_moderate_minor",
       "sev": "L",
-      "ev": "25 moderate/minor violation(s)"
+      "ev": "59 moderate/minor violation(s)"
     },
     {
       "id": "a11y.headings",
@@ -556,7 +542,7 @@
     {
       "id": "content.console_errors",
       "sev": "L",
-      "ev": "7 console error(s): Failed to load resource: the server responded with a status of 503 (Service Temporarily Unavailable)"
+      "ev": "9 console error(s): Failed to load resource: the server responded with a status of 503 (Service Temporarily Unavailable)"
     },
     {
       "id": "gigw.feedback",
@@ -577,7 +563,7 @@
     {
       "id": "perf.cls",
       "sev": "L",
-      "ev": "0.63"
+      "ev": "0.67"
     },
     {
       "id": "id.www_consistency",
@@ -964,5 +950,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }
