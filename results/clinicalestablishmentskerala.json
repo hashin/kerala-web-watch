@@ -37,10 +37,15 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-11-24T05:57:25.232Z",
-    "run": "1795499755125",
+    "at": "2026-12-03T21:28:39.124Z",
+    "run": "1796333248060",
     "vantage": "gh-us",
-    "lighthouse": null,
+    "lighthouse": {
+      "performance": 45,
+      "accessibility": 75,
+      "best_practices": 92,
+      "seo": 69
+    },
     "axe": {
       "critical": 4,
       "serious": 20,
@@ -92,8 +97,7 @@
       },
       {
         "id": "avail.ttfb",
-        "r": "warn",
-        "ev": "3026ms"
+        "r": "pass"
       },
       {
         "id": "avail.geo_blocked",
@@ -213,24 +217,27 @@
       },
       {
         "id": "a11y.lighthouse",
-        "r": "na"
+        "r": "pass",
+        "ev": "75/100"
       },
       {
         "id": "perf.lighthouse",
-        "r": "na"
+        "r": "pass",
+        "ev": "45/100"
       },
       {
         "id": "perf.lcp",
-        "r": "na"
+        "r": "fail",
+        "ev": "44317.16849999999ms"
       },
       {
         "id": "perf.cls",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "perf.weight",
         "r": "fail",
-        "ev": "9.2MB"
+        "ev": "9.4MB"
       },
       {
         "id": "perf.viewport",
@@ -238,11 +245,11 @@
       },
       {
         "id": "perf.tap_targets",
-        "r": "na"
+        "r": "fail"
       },
       {
         "id": "perf.images",
-        "r": "na"
+        "r": "fail"
       },
       {
         "id": "content.copyright_year",
@@ -482,12 +489,12 @@
     ]
   },
   "score": {
-    "overall": 55,
+    "overall": 53,
     "security": 62,
     "accessibility": 40,
     "content": 42,
     "gigw": 32,
-    "performance": 90,
+    "performance": 66,
     "identity": 96
   },
   "status": "needs-work",
@@ -516,11 +523,6 @@
       "id": "content.broken_links",
       "sev": "H",
       "ev": "2/30 crawled link(s) broken (https://portal.clinicalestablishments.kerala.gov.in/Grievance/lodge_grievance, https://portal.clinicalestablishments.kerala.gov.in/)"
-    },
-    {
-      "id": "avail.ttfb",
-      "sev": "M",
-      "ev": "3026ms"
     },
     {
       "id": "sec.xfo",
@@ -558,9 +560,18 @@
       "sev": "M"
     },
     {
+      "id": "perf.lcp",
+      "sev": "M",
+      "ev": "44317.16849999999ms"
+    },
+    {
       "id": "perf.weight",
       "sev": "M",
-      "ev": "9.2MB"
+      "ev": "9.4MB"
+    },
+    {
+      "id": "perf.tap_targets",
+      "sev": "M"
     },
     {
       "id": "sec.xcto",
@@ -623,6 +634,10 @@
       "sev": "L"
     },
     {
+      "id": "perf.images",
+      "sev": "L"
+    },
+    {
       "id": "id.sitemap_xml",
       "sev": "L",
       "ev": "sitemap.xml returned 404"
@@ -636,7 +651,7 @@
     {
       "d": "2026-12-03",
       "up": true,
-      "score": 55
+      "score": 53
     },
     {
       "d": "2026-12-02",
@@ -1004,5 +1019,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

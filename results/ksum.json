@@ -35,11 +35,11 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-11-07T01:12:22.472Z",
-    "run": "1794013871277",
+    "at": "2026-12-03T21:17:17.787Z",
+    "run": "1796332564177",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 46,
+      "performance": 33,
       "accessibility": 79,
       "best_practices": 88,
       "seo": 77
@@ -53,7 +53,7 @@
     "crawl": {
       "pages": 30,
       "pdfs": 0,
-      "broken": 0
+      "broken": 1
     },
     "tech": {
       "cms": null,
@@ -221,12 +221,12 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "46/100"
+        "ev": "33/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "28633.77775ms"
+        "ev": "26676.918789999996ms"
       },
       {
         "id": "perf.cls",
@@ -235,7 +235,7 @@
       {
         "id": "perf.weight",
         "r": "fail",
-        "ev": "54.6MB"
+        "ev": "54.8MB"
       },
       {
         "id": "perf.viewport",
@@ -281,7 +281,8 @@
       },
       {
         "id": "content.broken_links",
-        "r": "pass"
+        "r": "warn",
+        "ev": "1/30 crawled link(s) broken (https://entekeralam.kerala.gov.in/discussion)"
       },
       {
         "id": "content.broken_pdfs",
@@ -310,7 +311,7 @@
       {
         "id": "content.console_errors",
         "r": "fail",
-        "ev": "9 console error(s): Failed to load resource: the server responded with a status of 521 ()"
+        "ev": "9 console error(s): Failed to load resource: net::ERR_TOO_MANY_REDIRECTS"
       },
       {
         "id": "gigw.contact",
@@ -420,7 +421,7 @@
     "screenshot": {
       "desktop": "ksum.webp",
       "mobile": "ksum-m.webp",
-      "phash": "ff30703838280001"
+      "phash": "ffc163070f070361"
     },
     "outlinks": [
       {
@@ -548,10 +549,10 @@
     ]
   },
   "score": {
-    "overall": 59,
+    "overall": 57,
     "security": 64,
     "accessibility": 40,
-    "content": 52,
+    "content": 42,
     "gigw": 50,
     "performance": 76,
     "identity": 96
@@ -572,6 +573,11 @@
       "id": "content.legacy_font",
       "sev": "H",
       "ev": "ml-"
+    },
+    {
+      "id": "content.broken_links",
+      "sev": "H",
+      "ev": "1/30 crawled link(s) broken (https://entekeralam.kerala.gov.in/discussion)"
     },
     {
       "id": "sec.hsts",
@@ -611,12 +617,12 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "28633.77775ms"
+      "ev": "26676.918789999996ms"
     },
     {
       "id": "perf.weight",
       "sev": "M",
-      "ev": "54.6MB"
+      "ev": "54.8MB"
     },
     {
       "id": "sec.csp",
@@ -657,7 +663,7 @@
     {
       "id": "content.console_errors",
       "sev": "L",
-      "ev": "9 console error(s): Failed to load resource: the server responded with a status of 521 ()"
+      "ev": "9 console error(s): Failed to load resource: net::ERR_TOO_MANY_REDIRECTS"
     },
     {
       "id": "gigw.feedback",
@@ -696,7 +702,7 @@
     {
       "d": "2026-12-03",
       "up": true,
-      "score": 59
+      "score": 57
     },
     {
       "d": "2026-12-02",
@@ -1054,5 +1060,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

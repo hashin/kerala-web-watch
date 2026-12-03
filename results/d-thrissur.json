@@ -35,12 +35,12 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-01T10:11:31.229Z",
-    "run": "1796119792503",
+    "at": "2026-12-03T21:11:28.227Z",
+    "run": "1796332158941",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 45,
-      "accessibility": 84,
+      "performance": 53,
+      "accessibility": 81,
       "best_practices": 69,
       "seo": 83
     },
@@ -53,7 +53,7 @@
     "crawl": {
       "pages": 30,
       "pdfs": 0,
-      "broken": 0
+      "broken": 3
     },
     "tech": {
       "cms": null,
@@ -214,17 +214,17 @@
       {
         "id": "a11y.lighthouse",
         "r": "pass",
-        "ev": "84/100"
+        "ev": "81/100"
       },
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "45/100"
+        "ev": "53/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "62996.91519999999ms"
+        "ev": "8542.689500000002ms"
       },
       {
         "id": "perf.cls",
@@ -233,7 +233,7 @@
       {
         "id": "perf.weight",
         "r": "fail",
-        "ev": "17.1MB"
+        "ev": "17.5MB"
       },
       {
         "id": "perf.viewport",
@@ -241,7 +241,7 @@
       },
       {
         "id": "perf.tap_targets",
-        "r": "pass"
+        "r": "fail"
       },
       {
         "id": "perf.images",
@@ -279,7 +279,8 @@
       },
       {
         "id": "content.broken_links",
-        "r": "pass"
+        "r": "warn",
+        "ev": "3/30 crawled link(s) broken (https://thrissur.nic.in/, https://thrissur.nic.in/en/, https://thrissur.nic.in/en)"
       },
       {
         "id": "content.broken_pdfs",
@@ -308,7 +309,7 @@
       {
         "id": "content.console_errors",
         "r": "fail",
-        "ev": "15 console error(s): Refused to apply style from 'https://thrissur.nic.in/wp-content/themes/dbim-theme/css/sliderhelper.css' because its MIME type ('text/html') is not a supported stylesheet MIME type, and strict MIME checking is enabled."
+        "ev": "16 console error(s): Refused to apply style from 'https://thrissur.nic.in/wp-content/themes/dbim-theme/css/sliderhelper.css' because its MIME type ('text/html') is not a supported stylesheet MIME type, and strict MIME checking is enabled."
       },
       {
         "id": "gigw.contact",
@@ -441,9 +442,9 @@
         "host": "s3waas.gov.in",
         "count": 6,
         "texts": [
+          "PDF\n                    \n\n                    \n                        Kerala Government Extraordinary Gazette – 3223 – Volume 15\n                        Download Document\n                    \n\n                    Opens downloadable PDF document",
           "PDF\n                    \n\n                    \n                        Establishment – General Transfer 2026 – Thrissur District – Order Publishing the Final Priority List for the Post of Village Field Assistant.\n                        Download Document\n                    \n\n                    Opens downloadable PDF document",
-          "PDF\n                    \n\n                    \n                        Establishment – General Transfer 2026 – Thrissur District – Order Regarding the Publication of the Final Priority List for the Posts of Office Attendant / Chainman / Chowkidar / Night Watchman.\n                        Download Document\n                    \n\n                    Opens downloadable PDF document",
-          "PDF\n                    \n\n                    \n                        Kerala Government Extraordinary Gazette – 3061-Volume – 15\n                        Download Document\n                    \n\n                    Opens downloadable PDF document"
+          "PDF\n                    \n\n                    \n                        Establishment – General Transfer 2026 – Thrissur District – Order Regarding the Publication of the Final Priority List for the Posts of Office Attendant / Chainman / Chowkidar / Night Watchman.\n                        Download Document\n                    \n\n                    Opens downloadable PDF document"
         ]
       },
       {
@@ -470,12 +471,12 @@
     ]
   },
   "score": {
-    "overall": 61,
+    "overall": 59,
     "security": 48,
     "accessibility": 60,
-    "content": 52,
+    "content": 42,
     "gigw": 60,
-    "performance": 76,
+    "performance": 66,
     "identity": 96
   },
   "status": "needs-work",
@@ -501,6 +502,11 @@
       "ev": "ml-IN"
     },
     {
+      "id": "content.broken_links",
+      "sev": "H",
+      "ev": "3/30 crawled link(s) broken (https://thrissur.nic.in/, https://thrissur.nic.in/en/, https://thrissur.nic.in/en)"
+    },
+    {
       "id": "sec.hsts",
       "sev": "M"
     },
@@ -524,12 +530,16 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "62996.91519999999ms"
+      "ev": "8542.689500000002ms"
     },
     {
       "id": "perf.weight",
       "sev": "M",
-      "ev": "17.1MB"
+      "ev": "17.5MB"
+    },
+    {
+      "id": "perf.tap_targets",
+      "sev": "M"
     },
     {
       "id": "sec.csp",
@@ -565,7 +575,7 @@
     {
       "id": "content.console_errors",
       "sev": "L",
-      "ev": "15 console error(s): Refused to apply style from 'https://thrissur.nic.in/wp-content/themes/dbim-theme/css/sliderhelper.css' because its MIME type ('text/html') is not a supported stylesheet MIME type, and strict MIME checking is enabled."
+      "ev": "16 console error(s): Refused to apply style from 'https://thrissur.nic.in/wp-content/themes/dbim-theme/css/sliderhelper.css' because its MIME type ('text/html') is not a supported stylesheet MIME type, and strict MIME checking is enabled."
     },
     {
       "id": "gigw.terms",
@@ -606,7 +616,7 @@
     {
       "d": "2026-12-03",
       "up": true,
-      "score": 61
+      "score": 59
     },
     {
       "d": "2026-12-02",
@@ -964,5 +974,5 @@
       "score": 63
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

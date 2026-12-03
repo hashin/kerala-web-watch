@@ -37,11 +37,11 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-11-29T02:56:06.880Z",
-    "run": "1795920924014",
+    "at": "2026-12-03T21:33:16.682Z",
+    "run": "1796333551643",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 74,
+      "performance": 77,
       "accessibility": 96,
       "best_practices": 73,
       "seo": 92
@@ -97,7 +97,8 @@
       },
       {
         "id": "avail.ttfb",
-        "r": "pass"
+        "r": "warn",
+        "ev": "3356ms"
       },
       {
         "id": "avail.geo_blocked",
@@ -220,12 +221,12 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "74/100"
+        "ev": "77/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "4952.11ms"
+        "ev": "5073.9615ms"
       },
       {
         "id": "perf.cls",
@@ -460,6 +461,11 @@
       "sev": "H"
     },
     {
+      "id": "avail.ttfb",
+      "sev": "M",
+      "ev": "3356ms"
+    },
+    {
       "id": "sec.hsts",
       "sev": "M"
     },
@@ -495,7 +501,7 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "4952.11ms"
+      "ev": "5073.9615ms"
     },
     {
       "id": "sec.csp",
@@ -907,5 +913,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

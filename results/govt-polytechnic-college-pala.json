@@ -38,11 +38,11 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-02T17:26:25.314Z",
-    "run": "1796232276504",
+    "at": "2026-12-03T21:41:22.456Z",
+    "run": "1796333999849",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 53,
+      "performance": 54,
       "accessibility": 80,
       "best_practices": 46,
       "seo": 69
@@ -98,8 +98,7 @@
       },
       {
         "id": "avail.ttfb",
-        "r": "warn",
-        "ev": "7699ms"
+        "r": "pass"
       },
       {
         "id": "avail.geo_blocked",
@@ -226,12 +225,12 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "53/100"
+        "ev": "54/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "13630.454000000002ms"
+        "ev": "13839.667999999998ms"
       },
       {
         "id": "perf.cls",
@@ -240,7 +239,7 @@
       {
         "id": "perf.weight",
         "r": "fail",
-        "ev": "11.9MB"
+        "ev": "12.3MB"
       },
       {
         "id": "perf.viewport",
@@ -316,7 +315,7 @@
       {
         "id": "content.console_errors",
         "r": "fail",
-        "ev": "7 console error(s): Mixed Content: The page at 'https://gptcpala.org/' was loaded over HTTPS, but requested an insecure font 'http://gpcpala1.infrastruct.in/wp-content/uploads/2022/11/HelveticaNeue-Light.ttf'. This request has been blocked; the content must be served over HTTPS."
+        "ev": "6 console error(s): Mixed Content: The page at 'https://gptcpala.org/' was loaded over HTTPS, but requested an insecure font 'http://gpcpala1.infrastruct.in/wp-content/uploads/2022/11/HelveticaNeue-Light.ttf'. This request has been blocked; the content must be served over HTTPS."
       },
       {
         "id": "gigw.contact",
@@ -389,7 +388,8 @@
       },
       {
         "id": "id.domain_expiry",
-        "r": "pass"
+        "r": "fail",
+        "ev": "59 days left"
       },
       {
         "id": "id.www_consistency",
@@ -496,13 +496,13 @@
     ]
   },
   "score": {
-    "overall": 43,
+    "overall": 41,
     "security": 28,
     "accessibility": 40,
     "content": 52,
     "gigw": 22,
     "performance": 66,
-    "identity": 80
+    "identity": 60
   },
   "status": "poor",
   "issues": [
@@ -532,9 +532,9 @@
       "ev": "www.gptcpala.org"
     },
     {
-      "id": "avail.ttfb",
-      "sev": "M",
-      "ev": "7699ms"
+      "id": "id.domain_expiry",
+      "sev": "H",
+      "ev": "59 days left"
     },
     {
       "id": "sec.hsts",
@@ -592,12 +592,12 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "13630.454000000002ms"
+      "ev": "13839.667999999998ms"
     },
     {
       "id": "perf.weight",
       "sev": "M",
-      "ev": "11.9MB"
+      "ev": "12.3MB"
     },
     {
       "id": "perf.tap_targets",
@@ -637,7 +637,7 @@
     {
       "id": "content.console_errors",
       "sev": "L",
-      "ev": "7 console error(s): Mixed Content: The page at 'https://gptcpala.org/' was loaded over HTTPS, but requested an insecure font 'http://gpcpala1.infrastruct.in/wp-content/uploads/2022/11/HelveticaNeue-Light.ttf'. This request has been blocked; the content must be served over HTTPS."
+      "ev": "6 console error(s): Mixed Content: The page at 'https://gptcpala.org/' was loaded over HTTPS, but requested an insecure font 'http://gpcpala1.infrastruct.in/wp-content/uploads/2022/11/HelveticaNeue-Light.ttf'. This request has been blocked; the content must be served over HTTPS."
     },
     {
       "id": "gigw.terms",
@@ -680,7 +680,7 @@
     {
       "d": "2026-12-03",
       "up": true,
-      "score": 43
+      "score": 41
     },
     {
       "d": "2026-12-02",
@@ -1023,5 +1023,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

@@ -38,15 +38,20 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-02T17:15:48.421Z",
-    "run": "1796231693278",
+    "at": "2026-12-03T21:22:08.743Z",
+    "run": "1796332878935",
     "vantage": "gh-us",
-    "lighthouse": null,
+    "lighthouse": {
+      "performance": 35,
+      "accessibility": 62,
+      "best_practices": 92,
+      "seo": 92
+    },
     "axe": {
       "critical": 9,
-      "serious": 104,
+      "serious": 106,
       "moderate": 1,
-      "minor": 101
+      "minor": 104
     },
     "crawl": {
       "pages": 30,
@@ -74,7 +79,7 @@
       {
         "id": "avail.redirect_offsite",
         "r": "fail",
-        "ev": "now resolves to colatv.builders"
+        "ev": "now resolves to colatvtv.cloud"
       },
       {
         "id": "avail.parked",
@@ -173,12 +178,12 @@
       {
         "id": "a11y.axe_serious",
         "r": "fail",
-        "ev": "104 serious violation(s)"
+        "ev": "106 serious violation(s)"
       },
       {
         "id": "a11y.axe_moderate_minor",
         "r": "fail",
-        "ev": "102 moderate/minor violation(s)"
+        "ev": "105 moderate/minor violation(s)"
       },
       {
         "id": "a11y.lang",
@@ -212,19 +217,23 @@
       },
       {
         "id": "a11y.lighthouse",
-        "r": "na"
+        "r": "pass",
+        "ev": "62/100"
       },
       {
         "id": "perf.lighthouse",
-        "r": "na"
+        "r": "pass",
+        "ev": "35/100"
       },
       {
         "id": "perf.lcp",
-        "r": "na"
+        "r": "fail",
+        "ev": "33894.68079999999ms"
       },
       {
         "id": "perf.cls",
-        "r": "na"
+        "r": "fail",
+        "ev": "1.02"
       },
       {
         "id": "perf.weight",
@@ -237,11 +246,11 @@
       },
       {
         "id": "perf.tap_targets",
-        "r": "na"
+        "r": "fail"
       },
       {
         "id": "perf.images",
-        "r": "na"
+        "r": "fail"
       },
       {
         "id": "content.copyright_year",
@@ -304,7 +313,7 @@
       {
         "id": "content.console_errors",
         "r": "fail",
-        "ev": "36 console error(s): Failed to load resource: net::ERR_NAME_NOT_RESOLVED"
+        "ev": "34 console error(s): Failed to load resource: net::ERR_NAME_NOT_RESOLVED"
       },
       {
         "id": "gigw.contact",
@@ -412,7 +421,7 @@
       {
         "id": "id.third_party",
         "r": "warn",
-        "ev": "https://www.googletagmanager.com/gtag/js?id=G-SEW3VVY9T5&amp;cx=c&amp;gtm=4e6c11h2, https://www.googletagmanager.com/gtag/js?id=G-V8GXMSME5N, https://www.googletagmanager.com/gtag/js?id=G-SEW3VVY9T5"
+        "ev": "https://www.googletagmanager.com/gtag/js?id=G-SEW3VVY9T5&amp;cx=c&amp;gtm=4e6c20h1, https://www.googletagmanager.com/gtag/js?id=G-V8GXMSME5N, https://www.googletagmanager.com/gtag/js?id=G-SEW3VVY9T5"
       }
     ],
     "screenshot": {
@@ -502,7 +511,7 @@
     {
       "id": "avail.redirect_offsite",
       "sev": "C",
-      "ev": "now resolves to colatv.builders"
+      "ev": "now resolves to colatvtv.cloud"
     },
     {
       "id": "sec.injected_links",
@@ -548,7 +557,7 @@
     {
       "id": "a11y.axe_serious",
       "sev": "M",
-      "ev": "104 serious violation(s)"
+      "ev": "106 serious violation(s)"
     },
     {
       "id": "a11y.alt",
@@ -581,9 +590,18 @@
       "sev": "M"
     },
     {
+      "id": "perf.lcp",
+      "sev": "M",
+      "ev": "33894.68079999999ms"
+    },
+    {
       "id": "perf.weight",
       "sev": "M",
       "ev": "10.5MB"
+    },
+    {
+      "id": "perf.tap_targets",
+      "sev": "M"
     },
     {
       "id": "sec.csp",
@@ -600,7 +618,7 @@
     {
       "id": "a11y.axe_moderate_minor",
       "sev": "L",
-      "ev": "102 moderate/minor violation(s)"
+      "ev": "105 moderate/minor violation(s)"
     },
     {
       "id": "content.favicon",
@@ -609,7 +627,7 @@
     {
       "id": "content.console_errors",
       "sev": "L",
-      "ev": "36 console error(s): Failed to load resource: net::ERR_NAME_NOT_RESOLVED"
+      "ev": "34 console error(s): Failed to load resource: net::ERR_NAME_NOT_RESOLVED"
     },
     {
       "id": "gigw.feedback",
@@ -644,6 +662,15 @@
       "sev": "L"
     },
     {
+      "id": "perf.cls",
+      "sev": "L",
+      "ev": "1.02"
+    },
+    {
+      "id": "perf.images",
+      "sev": "L"
+    },
+    {
       "id": "id.soft_404",
       "sev": "L",
       "ev": "a nonexistent path returned 200"
@@ -655,7 +682,7 @@
     {
       "id": "id.third_party",
       "sev": "I",
-      "ev": "https://www.googletagmanager.com/gtag/js?id=G-SEW3VVY9T5&amp;cx=c&amp;gtm=4e6c11h2, https://www.googletagmanager.com/gtag/js?id=G-V8GXMSME5N, https://www.googletagmanager.com/gtag/js?id=G-SEW3VVY9T5"
+      "ev": "https://www.googletagmanager.com/gtag/js?id=G-SEW3VVY9T5&amp;cx=c&amp;gtm=4e6c20h1, https://www.googletagmanager.com/gtag/js?id=G-V8GXMSME5N, https://www.googletagmanager.com/gtag/js?id=G-SEW3VVY9T5"
     }
   ],
   "history": [
@@ -1020,5 +1047,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

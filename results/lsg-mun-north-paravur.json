@@ -37,8 +37,8 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-10-06T02:14:20.399Z",
-    "run": "1791252810442",
+    "at": "2026-12-03T21:23:52.581Z",
+    "run": "1796332989242",
     "vantage": "gh-us",
     "lighthouse": {
       "performance": 60,
@@ -55,7 +55,7 @@
     "crawl": {
       "pages": 30,
       "pdfs": 0,
-      "broken": 0
+      "broken": 1
     },
     "tech": {
       "cms": "Drupal 11",
@@ -226,7 +226,7 @@
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "9989.6985ms"
+        "ev": "10892.990999999998ms"
       },
       {
         "id": "perf.cls",
@@ -235,7 +235,7 @@
       {
         "id": "perf.weight",
         "r": "fail",
-        "ev": "9.6MB"
+        "ev": "9.7MB"
       },
       {
         "id": "perf.viewport",
@@ -281,7 +281,8 @@
       },
       {
         "id": "content.broken_links",
-        "r": "pass"
+        "r": "warn",
+        "ev": "1/30 crawled link(s) broken (https://lsgkerala.gov.in/en/lbelection/electdistrict/2020/3)"
       },
       {
         "id": "content.broken_pdfs",
@@ -540,10 +541,10 @@
     ]
   },
   "score": {
-    "overall": 68,
+    "overall": 66,
     "security": 76,
     "accessibility": 70,
-    "content": 56,
+    "content": 46,
     "gigw": 36,
     "performance": 76,
     "identity": 96
@@ -564,6 +565,11 @@
       "id": "content.legacy_font",
       "sev": "H",
       "ev": "ml-user"
+    },
+    {
+      "id": "content.broken_links",
+      "sev": "H",
+      "ev": "1/30 crawled link(s) broken (https://lsgkerala.gov.in/en/lbelection/electdistrict/2020/3)"
     },
     {
       "id": "a11y.axe_serious",
@@ -594,12 +600,12 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "9989.6985ms"
+      "ev": "10892.990999999998ms"
     },
     {
       "id": "perf.weight",
       "sev": "M",
-      "ev": "9.6MB"
+      "ev": "9.7MB"
     },
     {
       "id": "sec.csp",
@@ -662,7 +668,7 @@
     {
       "d": "2026-12-03",
       "up": true,
-      "score": 68
+      "score": 66
     },
     {
       "d": "2026-12-02",
@@ -1020,5 +1026,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

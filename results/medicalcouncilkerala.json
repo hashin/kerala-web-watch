@@ -35,11 +35,11 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-02T17:19:34.095Z",
-    "run": "1796231924590",
+    "at": "2026-12-03T21:24:59.385Z",
+    "run": "1796333047715",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 37,
+      "performance": 35,
       "accessibility": 86,
       "best_practices": 96,
       "seo": 62
@@ -220,12 +220,12 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "37/100"
+        "ev": "35/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "18201.214ms"
+        "ev": "17993.969999999998ms"
       },
       {
         "id": "perf.cls",
@@ -234,7 +234,8 @@
       },
       {
         "id": "perf.weight",
-        "r": "pass"
+        "r": "warn",
+        "ev": "3.0MB"
       },
       {
         "id": "perf.viewport",
@@ -267,7 +268,8 @@
       },
       {
         "id": "content.legacy_font",
-        "r": "pass"
+        "r": "fail",
+        "ev": "ml-box"
       },
       {
         "id": "content.obsolete_tech",
@@ -478,12 +480,12 @@
     ]
   },
   "score": {
-    "overall": 60,
+    "overall": 56,
     "security": 62,
     "accessibility": 50,
-    "content": 68,
+    "content": 48,
     "gigw": 22,
-    "performance": 82,
+    "performance": 77,
     "identity": 100
   },
   "status": "needs-work",
@@ -502,6 +504,11 @@
       "id": "content.last_updated",
       "sev": "H",
       "ev": "no \"last updated\" date found"
+    },
+    {
+      "id": "content.legacy_font",
+      "sev": "H",
+      "ev": "ml-box"
     },
     {
       "id": "sec.hsts",
@@ -540,7 +547,12 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "18201.214ms"
+      "ev": "17993.969999999998ms"
+    },
+    {
+      "id": "perf.weight",
+      "sev": "M",
+      "ev": "3.0MB"
     },
     {
       "id": "sec.xcto",
@@ -625,7 +637,7 @@
     {
       "d": "2026-12-03",
       "up": true,
-      "score": 60
+      "score": 56
     },
     {
       "d": "2026-12-02",
@@ -993,5 +1005,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

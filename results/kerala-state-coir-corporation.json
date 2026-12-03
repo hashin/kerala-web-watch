@@ -35,10 +35,15 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-02T17:04:05.962Z",
-    "run": "1796231006557",
+    "at": "2026-12-03T21:13:10.373Z",
+    "run": "1796332352432",
     "vantage": "gh-us",
-    "lighthouse": null,
+    "lighthouse": {
+      "performance": 33,
+      "accessibility": 75,
+      "best_practices": 88,
+      "seo": 69
+    },
     "axe": {
       "critical": 6,
       "serious": 26,
@@ -210,19 +215,23 @@
       },
       {
         "id": "a11y.lighthouse",
-        "r": "na"
+        "r": "pass",
+        "ev": "75/100"
       },
       {
         "id": "perf.lighthouse",
-        "r": "na"
+        "r": "pass",
+        "ev": "33/100"
       },
       {
         "id": "perf.lcp",
-        "r": "na"
+        "r": "fail",
+        "ev": "60959.32800000004ms"
       },
       {
         "id": "perf.cls",
-        "r": "na"
+        "r": "fail",
+        "ev": "0.47"
       },
       {
         "id": "perf.weight",
@@ -235,11 +244,11 @@
       },
       {
         "id": "perf.tap_targets",
-        "r": "na"
+        "r": "fail"
       },
       {
         "id": "perf.images",
-        "r": "na"
+        "r": "fail"
       },
       {
         "id": "content.copyright_year",
@@ -437,15 +446,15 @@
     ]
   },
   "score": {
-    "overall": 51,
+    "overall": 48,
     "security": 48,
     "accessibility": 40,
     "content": 42,
     "gigw": 36,
-    "performance": 90,
+    "performance": 62,
     "identity": 80
   },
-  "status": "needs-work",
+  "status": "poor",
   "issues": [
     {
       "id": "sec.vuln_js",
@@ -517,9 +526,18 @@
       "sev": "M"
     },
     {
+      "id": "perf.lcp",
+      "sev": "M",
+      "ev": "60959.32800000004ms"
+    },
+    {
       "id": "perf.weight",
       "sev": "M",
       "ev": "14.0MB"
+    },
+    {
+      "id": "perf.tap_targets",
+      "sev": "M"
     },
     {
       "id": "sec.csp",
@@ -582,6 +600,15 @@
       "sev": "L"
     },
     {
+      "id": "perf.cls",
+      "sev": "L",
+      "ev": "0.47"
+    },
+    {
+      "id": "perf.images",
+      "sev": "L"
+    },
+    {
       "id": "gigw.emblem",
       "sev": "I"
     },
@@ -595,7 +622,7 @@
     {
       "d": "2026-12-03",
       "up": true,
-      "score": 51
+      "score": 48
     },
     {
       "d": "2026-12-02",
@@ -923,5 +950,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

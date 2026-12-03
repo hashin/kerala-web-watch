@@ -35,15 +35,10 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-02T17:29:01.872Z",
-    "run": "1796232472780",
+    "at": "2026-12-03T21:34:44.071Z",
+    "run": "1796333629118",
     "vantage": "gh-us",
-    "lighthouse": {
-      "performance": 46,
-      "accessibility": 67,
-      "best_practices": 69,
-      "seo": 77
-    },
+    "lighthouse": null,
     "axe": {
       "critical": 7,
       "serious": 10,
@@ -95,7 +90,8 @@
       },
       {
         "id": "avail.ttfb",
-        "r": "pass"
+        "r": "warn",
+        "ev": "3115ms"
       },
       {
         "id": "avail.geo_blocked",
@@ -216,22 +212,19 @@
       },
       {
         "id": "a11y.lighthouse",
-        "r": "pass",
-        "ev": "67/100"
+        "r": "na"
       },
       {
         "id": "perf.lighthouse",
-        "r": "pass",
-        "ev": "46/100"
+        "r": "na"
       },
       {
         "id": "perf.lcp",
-        "r": "fail",
-        "ev": "21687.724ms"
+        "r": "na"
       },
       {
         "id": "perf.cls",
-        "r": "pass"
+        "r": "na"
       },
       {
         "id": "perf.weight",
@@ -244,11 +237,11 @@
       },
       {
         "id": "perf.tap_targets",
-        "r": "fail"
+        "r": "na"
       },
       {
         "id": "perf.images",
-        "r": "fail"
+        "r": "na"
       },
       {
         "id": "content.copyright_year",
@@ -503,15 +496,15 @@
     ]
   },
   "score": {
-    "overall": 48,
+    "overall": 51,
     "security": 52,
     "accessibility": 30,
     "content": 52,
     "gigw": 36,
-    "performance": 66,
+    "performance": 90,
     "identity": 80
   },
-  "status": "poor",
+  "status": "needs-work",
   "issues": [
     {
       "id": "sec.mixed_content",
@@ -537,6 +530,11 @@
       "id": "id.gov_domain",
       "sev": "H",
       "ev": "ksbcdc.com"
+    },
+    {
+      "id": "avail.ttfb",
+      "sev": "M",
+      "ev": "3115ms"
     },
     {
       "id": "sec.hsts",
@@ -583,18 +581,9 @@
       "sev": "M"
     },
     {
-      "id": "perf.lcp",
-      "sev": "M",
-      "ev": "21687.724ms"
-    },
-    {
       "id": "perf.weight",
       "sev": "M",
       "ev": "8.8MB"
-    },
-    {
-      "id": "perf.tap_targets",
-      "sev": "M"
     },
     {
       "id": "sec.xcto",
@@ -653,10 +642,6 @@
       "sev": "L"
     },
     {
-      "id": "perf.images",
-      "sev": "L"
-    },
-    {
       "id": "gigw.emblem",
       "sev": "I"
     }
@@ -665,7 +650,7 @@
     {
       "d": "2026-12-03",
       "up": true,
-      "score": 48
+      "score": 51
     },
     {
       "d": "2026-12-02",
@@ -1028,5 +1013,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }
