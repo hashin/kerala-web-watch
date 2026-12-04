@@ -35,28 +35,28 @@
     "suspect": true
   },
   "deep": {
-    "at": "2026-12-03T21:20:46.058Z",
-    "run": "1796332794802",
+    "at": "2026-12-04T10:55:37.852Z",
+    "run": "1796381687480",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 77,
-      "accessibility": 85,
-      "best_practices": 100,
-      "seo": 92
+      "performance": 39,
+      "accessibility": 82,
+      "best_practices": 92,
+      "seo": 69
     },
     "axe": {
-      "critical": 0,
-      "serious": 31,
-      "moderate": 3,
+      "critical": 8,
+      "serious": 15,
+      "moderate": 2,
       "minor": 0
     },
     "crawl": {
       "pages": 30,
-      "pdfs": 7,
+      "pdfs": 5,
       "broken": 0
     },
     "tech": {
-      "cms": "WordPress 6.5.15",
+      "cms": null,
       "server": "Apache",
       "jquery": null
     },
@@ -111,7 +111,7 @@
       },
       {
         "id": "sec.http_redirect",
-        "r": "fail"
+        "r": "pass"
       },
       {
         "id": "sec.cert_valid",
@@ -127,20 +127,20 @@
       },
       {
         "id": "sec.hsts",
-        "r": "fail"
+        "r": "pass"
       },
       {
         "id": "sec.mixed_content",
         "r": "fail",
-        "ev": "href=\"http://gmpg.org/xfn/11\""
+        "ev": "href=\"http://envfor.nic.in/\""
       },
       {
         "id": "sec.csp",
-        "r": "fail"
+        "r": "pass"
       },
       {
         "id": "sec.xfo",
-        "r": "fail"
+        "r": "pass"
       },
       {
         "id": "sec.xcto",
@@ -168,17 +168,18 @@
       },
       {
         "id": "a11y.axe_critical",
-        "r": "pass"
+        "r": "fail",
+        "ev": "8 critical violation(s)"
       },
       {
         "id": "a11y.axe_serious",
         "r": "fail",
-        "ev": "31 serious violation(s)"
+        "ev": "15 serious violation(s)"
       },
       {
         "id": "a11y.axe_moderate_minor",
         "r": "fail",
-        "ev": "3 moderate/minor violation(s)"
+        "ev": "2 moderate/minor violation(s)"
       },
       {
         "id": "a11y.lang",
@@ -186,17 +187,18 @@
       },
       {
         "id": "a11y.alt",
-        "r": "pass"
+        "r": "fail",
+        "ev": "8 image(s) missing alt text"
       },
       {
         "id": "a11y.contrast",
         "r": "fail",
-        "ev": "17 low-contrast element(s)"
+        "ev": "1 low-contrast element(s)"
       },
       {
         "id": "a11y.headings",
         "r": "fail",
-        "ev": "no <h1>"
+        "ev": "heading levels skipped"
       },
       {
         "id": "a11y.labels",
@@ -208,29 +210,33 @@
       },
       {
         "id": "a11y.keyboard",
-        "r": "pass"
+        "r": "warn",
+        "ev": "tabindex=\"-1\" alongside outline:none"
       },
       {
         "id": "a11y.lighthouse",
         "r": "pass",
-        "ev": "85/100"
+        "ev": "82/100"
       },
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "77/100"
+        "ev": "39/100"
       },
       {
         "id": "perf.lcp",
-        "r": "pass"
+        "r": "fail",
+        "ev": "7711.857ms"
       },
       {
         "id": "perf.cls",
-        "r": "pass"
+        "r": "fail",
+        "ev": "0.35"
       },
       {
         "id": "perf.weight",
-        "r": "pass"
+        "r": "warn",
+        "ev": "4.2MB"
       },
       {
         "id": "perf.viewport",
@@ -264,7 +270,7 @@
       {
         "id": "content.legacy_font",
         "r": "fail",
-        "ev": "ML-NILA"
+        "ev": "ml-shape"
       },
       {
         "id": "content.obsolete_tech",
@@ -284,7 +290,8 @@
       },
       {
         "id": "content.broken_images",
-        "r": "pass"
+        "r": "fail",
+        "ev": "1 broken image(s)"
       },
       {
         "id": "content.malayalam",
@@ -304,7 +311,8 @@
       },
       {
         "id": "content.console_errors",
-        "r": "pass"
+        "r": "fail",
+        "ev": "1 console error(s): Failed to load resource: the server responded with a status of 404 (Not Found)"
       },
       {
         "id": "gigw.contact",
@@ -404,8 +412,7 @@
       },
       {
         "id": "id.tech",
-        "r": "pass",
-        "ev": "WordPress 6.5.15"
+        "r": "pass"
       },
       {
         "id": "id.third_party",
@@ -415,59 +422,53 @@
     "screenshot": {
       "desktop": "envtkerala.webp",
       "mobile": "envtkerala-m.webp",
-      "phash": "ff7fc1890100009f"
+      "phash": "ffffffc103019d9d"
     },
     "outlinks": [
       {
-        "host": "facebook.com",
+        "host": "envfor.nic.in",
         "count": 1,
         "texts": []
       },
       {
-        "host": "youtube.com",
+        "host": "keralaczma.gov.in",
         "count": 1,
         "texts": []
       },
       {
-        "host": "arcgis.com",
+        "host": "seiaakerala.in",
         "count": 1,
         "texts": []
       },
       {
-        "host": "themegrill.com",
+        "host": "cdit.org",
         "count": 1,
         "texts": [
-          "ColorMag"
-        ]
-      },
-      {
-        "host": "wordpress.org",
-        "count": 1,
-        "texts": [
-          "WordPress"
+          "CDIT"
         ]
       }
     ]
   },
   "score": {
     "overall": 55,
-    "security": 28,
-    "accessibility": 72,
-    "content": 52,
+    "security": 72,
+    "accessibility": 40,
+    "content": 44,
     "gigw": 22,
-    "performance": 86,
+    "performance": 67,
     "identity": 100
   },
   "status": "needs-work",
   "issues": [
     {
-      "id": "sec.http_redirect",
-      "sev": "H"
-    },
-    {
       "id": "sec.mixed_content",
       "sev": "H",
-      "ev": "href=\"http://gmpg.org/xfn/11\""
+      "ev": "href=\"http://envfor.nic.in/\""
+    },
+    {
+      "id": "a11y.axe_critical",
+      "sev": "H",
+      "ev": "8 critical violation(s)"
     },
     {
       "id": "content.last_updated",
@@ -477,25 +478,22 @@
     {
       "id": "content.legacy_font",
       "sev": "H",
-      "ev": "ML-NILA"
-    },
-    {
-      "id": "sec.hsts",
-      "sev": "M"
-    },
-    {
-      "id": "sec.xfo",
-      "sev": "M"
+      "ev": "ml-shape"
     },
     {
       "id": "a11y.axe_serious",
       "sev": "M",
-      "ev": "31 serious violation(s)"
+      "ev": "15 serious violation(s)"
+    },
+    {
+      "id": "a11y.alt",
+      "sev": "M",
+      "ev": "8 image(s) missing alt text"
     },
     {
       "id": "a11y.contrast",
       "sev": "M",
-      "ev": "17 low-contrast element(s)"
+      "ev": "1 low-contrast element(s)"
     },
     {
       "id": "gigw.sitemap",
@@ -518,12 +516,18 @@
       "sev": "M"
     },
     {
-      "id": "perf.tap_targets",
-      "sev": "M"
+      "id": "perf.lcp",
+      "sev": "M",
+      "ev": "7711.857ms"
     },
     {
-      "id": "sec.csp",
-      "sev": "L"
+      "id": "perf.weight",
+      "sev": "M",
+      "ev": "4.2MB"
+    },
+    {
+      "id": "perf.tap_targets",
+      "sev": "M"
     },
     {
       "id": "sec.xcto",
@@ -536,12 +540,22 @@
     {
       "id": "a11y.axe_moderate_minor",
       "sev": "L",
-      "ev": "3 moderate/minor violation(s)"
+      "ev": "2 moderate/minor violation(s)"
     },
     {
       "id": "a11y.headings",
       "sev": "L",
-      "ev": "no <h1>"
+      "ev": "heading levels skipped"
+    },
+    {
+      "id": "a11y.keyboard",
+      "sev": "L",
+      "ev": "tabindex=\"-1\" alongside outline:none"
+    },
+    {
+      "id": "content.broken_images",
+      "sev": "L",
+      "ev": "1 broken image(s)"
     },
     {
       "id": "content.meta_desc",
@@ -550,6 +564,11 @@
     {
       "id": "content.favicon",
       "sev": "L"
+    },
+    {
+      "id": "content.console_errors",
+      "sev": "L",
+      "ev": "1 console error(s): Failed to load resource: the server responded with a status of 404 (Not Found)"
     },
     {
       "id": "gigw.feedback",
@@ -578,6 +597,11 @@
     {
       "id": "gigw.help",
       "sev": "L"
+    },
+    {
+      "id": "perf.cls",
+      "sev": "L",
+      "ev": "0.35"
     },
     {
       "id": "perf.images",
@@ -961,5 +985,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

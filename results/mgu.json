@@ -35,11 +35,11 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-03T21:16:31.531Z",
-    "run": "1796332519949",
+    "at": "2026-12-04T10:56:50.162Z",
+    "run": "1796381662085",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 73,
+      "performance": 71,
       "accessibility": 100,
       "best_practices": 92,
       "seo": 92
@@ -47,13 +47,13 @@
     "axe": {
       "critical": 8,
       "serious": 17,
-      "moderate": 56,
+      "moderate": 57,
       "minor": 0
     },
     "crawl": {
       "pages": 30,
       "pdfs": 5,
-      "broken": 0
+      "broken": 6
     },
     "tech": {
       "cms": null,
@@ -181,7 +181,7 @@
       {
         "id": "a11y.axe_moderate_minor",
         "r": "fail",
-        "ev": "56 moderate/minor violation(s)"
+        "ev": "57 moderate/minor violation(s)"
       },
       {
         "id": "a11y.lang",
@@ -221,12 +221,12 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "73/100"
+        "ev": "71/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "4539.432999999999ms"
+        "ev": "4487.447ms"
       },
       {
         "id": "perf.cls",
@@ -282,7 +282,8 @@
       },
       {
         "id": "content.broken_links",
-        "r": "pass"
+        "r": "fail",
+        "ev": "6/30 crawled link(s) broken (https://www.mgu.ac.in/about/overview/, https://www.mgu.ac.in/about/act-statutes/, https://www.mgu.ac.in/about/ranking-accreditation/, ...)"
       },
       {
         "id": "content.broken_pdfs",
@@ -417,7 +418,7 @@
       {
         "id": "id.third_party",
         "r": "warn",
-        "ev": "https://www.googletagmanager.com/gtag/js?id=G-WJMEB38L75&amp;cx=c&amp;gtm=4e6c20, https://www.googletagmanager.com/gtag/js?id=UA-108617030-1"
+        "ev": "https://www.googletagmanager.com/gtag/js?id=G-WJMEB38L75&amp;cx=c&amp;gtm=4e6c21, https://www.googletagmanager.com/gtag/js?id=UA-108617030-1"
       }
     ],
     "screenshot": {
@@ -499,15 +500,15 @@
     ]
   },
   "score": {
-    "overall": 51,
+    "overall": 48,
     "security": 32,
     "accessibility": 52,
-    "content": 38,
+    "content": 18,
     "gigw": 46,
     "performance": 76,
     "identity": 100
   },
-  "status": "needs-work",
+  "status": "poor",
   "issues": [
     {
       "id": "sec.http_redirect",
@@ -539,6 +540,11 @@
       "ev": "ml-"
     },
     {
+      "id": "content.broken_links",
+      "sev": "H",
+      "ev": "6/30 crawled link(s) broken (https://www.mgu.ac.in/about/overview/, https://www.mgu.ac.in/about/act-statutes/, https://www.mgu.ac.in/about/ranking-accreditation/, ...)"
+    },
+    {
       "id": "a11y.axe_serious",
       "sev": "M",
       "ev": "17 serious violation(s)"
@@ -568,7 +574,7 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "4539.432999999999ms"
+      "ev": "4487.447ms"
     },
     {
       "id": "perf.weight",
@@ -587,7 +593,7 @@
     {
       "id": "a11y.axe_moderate_minor",
       "sev": "L",
-      "ev": "56 moderate/minor violation(s)"
+      "ev": "57 moderate/minor violation(s)"
     },
     {
       "id": "a11y.headings",
@@ -643,14 +649,14 @@
     {
       "id": "id.third_party",
       "sev": "I",
-      "ev": "https://www.googletagmanager.com/gtag/js?id=G-WJMEB38L75&amp;cx=c&amp;gtm=4e6c20, https://www.googletagmanager.com/gtag/js?id=UA-108617030-1"
+      "ev": "https://www.googletagmanager.com/gtag/js?id=G-WJMEB38L75&amp;cx=c&amp;gtm=4e6c21, https://www.googletagmanager.com/gtag/js?id=UA-108617030-1"
     }
   ],
   "history": [
     {
       "d": "2026-12-04",
       "up": true,
-      "score": 51
+      "score": 48
     },
     {
       "d": "2026-12-03",
@@ -1013,5 +1019,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

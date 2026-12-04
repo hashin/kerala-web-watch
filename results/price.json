@@ -37,11 +37,11 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-03T21:32:05.036Z",
-    "run": "1796333480007",
+    "at": "2026-12-04T11:08:02.353Z",
+    "run": "1796382437048",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 86,
+      "performance": 79,
       "accessibility": 86,
       "best_practices": 88,
       "seo": 54
@@ -159,7 +159,7 @@
       {
         "id": "sec.vuln_js",
         "r": "fail",
-        "ev": "jquery-ui 1.12.1, jquery.datatables 1.10.22"
+        "ev": "jquery.datatables 1.10.22"
       },
       {
         "id": "sec.safe_browsing",
@@ -222,11 +222,12 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "86/100"
+        "ev": "79/100"
       },
       {
         "id": "perf.lcp",
-        "r": "pass"
+        "r": "fail",
+        "ev": "4096.224ms"
       },
       {
         "id": "perf.cls",
@@ -497,12 +498,12 @@
     ]
   },
   "score": {
-    "overall": 59,
+    "overall": 58,
     "security": 60,
     "accessibility": 70,
     "content": 22,
     "gigw": 30,
-    "performance": 96,
+    "performance": 86,
     "identity": 88
   },
   "status": "needs-work",
@@ -515,7 +516,7 @@
     {
       "id": "sec.vuln_js",
       "sev": "H",
-      "ev": "jquery-ui 1.12.1, jquery.datatables 1.10.22"
+      "ev": "jquery.datatables 1.10.22"
     },
     {
       "id": "content.last_updated",
@@ -562,6 +563,11 @@
     {
       "id": "gigw.last_updated",
       "sev": "M"
+    },
+    {
+      "id": "perf.lcp",
+      "sev": "M",
+      "ev": "4096.224ms"
     },
     {
       "id": "a11y.axe_moderate_minor",
@@ -639,7 +645,7 @@
     {
       "d": "2026-12-04",
       "up": true,
-      "score": 59
+      "score": 58
     },
     {
       "d": "2026-12-03",
@@ -1007,5 +1013,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

@@ -37,29 +37,29 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-03T21:39:59.848Z",
-    "run": "1796333926611",
+    "at": "2026-12-04T11:14:31.455Z",
+    "run": "1796382861053",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 53,
-      "accessibility": 85,
-      "best_practices": 73,
+      "performance": 95,
+      "accessibility": 96,
+      "best_practices": 96,
       "seo": 92
     },
     "axe": {
       "critical": 0,
-      "serious": 13,
-      "moderate": 12,
+      "serious": 1,
+      "moderate": 0,
       "minor": 0
     },
     "crawl": {
-      "pages": 30,
-      "pdfs": 4,
+      "pages": 0,
+      "pdfs": 0,
       "broken": 0
     },
     "tech": {
-      "cms": "WordPress 5.8.20",
-      "server": null,
+      "cms": null,
+      "server": "nginx",
       "jquery": null
     },
     "checks": [
@@ -133,8 +133,7 @@
       },
       {
         "id": "sec.mixed_content",
-        "r": "fail",
-        "ev": "href=\"http://gmpg.org/xfn/11\""
+        "r": "pass"
       },
       {
         "id": "sec.csp",
@@ -154,13 +153,11 @@
       },
       {
         "id": "sec.server_banner",
-        "r": "fail",
-        "ev": "PHP/7.4.33"
+        "r": "pass"
       },
       {
         "id": "sec.vuln_js",
-        "r": "fail",
-        "ev": "jquery-ui 1.12.1, bootstrap 3.4.1, bootstrap 3.3.7"
+        "r": "pass"
       },
       {
         "id": "sec.safe_browsing",
@@ -177,12 +174,11 @@
       {
         "id": "a11y.axe_serious",
         "r": "fail",
-        "ev": "13 serious violation(s)"
+        "ev": "1 serious violation(s)"
       },
       {
         "id": "a11y.axe_moderate_minor",
-        "r": "fail",
-        "ev": "12 moderate/minor violation(s)"
+        "r": "pass"
       },
       {
         "id": "a11y.lang",
@@ -194,8 +190,7 @@
       },
       {
         "id": "a11y.contrast",
-        "r": "fail",
-        "ev": "4 low-contrast element(s)"
+        "r": "pass"
       },
       {
         "id": "a11y.headings",
@@ -211,18 +206,17 @@
       },
       {
         "id": "a11y.keyboard",
-        "r": "warn",
-        "ev": "tabindex=\"-1\" alongside outline:none"
+        "r": "pass"
       },
       {
         "id": "a11y.lighthouse",
         "r": "pass",
-        "ev": "85/100"
+        "ev": "96/100"
       },
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "53/100"
+        "ev": "95/100"
       },
       {
         "id": "perf.lcp",
@@ -234,8 +228,7 @@
       },
       {
         "id": "perf.weight",
-        "r": "warn",
-        "ev": "7.5MB"
+        "r": "pass"
       },
       {
         "id": "perf.viewport",
@@ -243,16 +236,15 @@
       },
       {
         "id": "perf.tap_targets",
-        "r": "fail"
+        "r": "pass"
       },
       {
         "id": "perf.images",
-        "r": "fail"
+        "r": "pass"
       },
       {
         "id": "content.copyright_year",
-        "r": "fail",
-        "ev": "copyright year 2018"
+        "r": "pass"
       },
       {
         "id": "content.last_updated",
@@ -269,8 +261,7 @@
       },
       {
         "id": "content.legacy_font",
-        "r": "fail",
-        "ev": "ml-user"
+        "r": "pass"
       },
       {
         "id": "content.obsolete_tech",
@@ -306,20 +297,20 @@
       },
       {
         "id": "content.favicon",
-        "r": "pass"
+        "r": "fail"
       },
       {
         "id": "content.console_errors",
         "r": "fail",
-        "ev": "10 console error(s): jQuery is not defined"
+        "ev": "2 console error(s): Access to fetch at 'https://cdn.jsdelivr.net/npm/altcha/dist/altcha.min.js' from origin 'https://www.gptcnta.ac.in' has been blocked by CORS policy: Request header field x-captcha-request is not allowed by Access-Control-Allow-Headers in preflight response."
       },
       {
         "id": "gigw.contact",
-        "r": "pass"
+        "r": "fail"
       },
       {
         "id": "gigw.feedback",
-        "r": "pass"
+        "r": "fail"
       },
       {
         "id": "gigw.sitemap",
@@ -387,24 +378,24 @@
       },
       {
         "id": "id.www_consistency",
-        "r": "pass"
+        "r": "fail"
       },
       {
         "id": "id.robots",
-        "r": "pass"
+        "r": "na"
       },
       {
         "id": "id.sitemap_xml",
-        "r": "fail",
-        "ev": "sitemap.xml returned 404"
+        "r": "pass"
       },
       {
         "id": "id.soft_404",
-        "r": "pass"
+        "r": "fail",
+        "ev": "a nonexistent path returned 200"
       },
       {
         "id": "id.canonical",
-        "r": "pass"
+        "r": "fail"
       },
       {
         "id": "id.charset_doctype",
@@ -412,8 +403,7 @@
       },
       {
         "id": "id.tech",
-        "r": "warn",
-        "ev": "WordPress 5.8.20 (unsupported major version)"
+        "r": "pass"
       },
       {
         "id": "id.third_party",
@@ -423,91 +413,35 @@
     "screenshot": {
       "desktop": "government-polytechnic-college-neyyattinkara.webp",
       "mobile": "government-polytechnic-college-neyyattinkara-m.webp",
-      "phash": "ffff0018c3c30f0f"
+      "phash": "bf1f93b3f3f1e000"
     },
     "outlinks": [
       {
-        "host": "aicte-india.org",
-        "count": 2,
-        "texts": [
-          "| AICTE Feedback Facility",
-          "AICTE"
-        ]
-      },
-      {
-        "host": "dtekerala.gov.in",
+        "host": "altcha.org",
         "count": 1,
-        "texts": [
-          "DTE,Kerala"
-        ]
-      },
-      {
-        "host": "sitttrkerala.ac.in",
-        "count": 1,
-        "texts": [
-          "SITTTR,Kerala"
-        ]
-      },
-      {
-        "host": "tekerala.org",
-        "count": 1,
-        "texts": [
-          "TE,Kerala"
-        ]
-      },
-      {
-        "host": "polyadmission.org",
-        "count": 1,
-        "texts": [
-          "Poly Admission"
-        ]
-      },
-      {
-        "host": "gptcnta.org",
-        "count": 1,
-        "texts": [
-          "GPTC,Neyyattinkara"
-        ]
-      },
-      {
-        "host": "alp-ts.com",
-        "count": 1,
-        "texts": [
-          "Alp Turnkey Solutions Pvt Ltd."
-        ]
+        "texts": []
       }
     ]
   },
   "score": {
-    "overall": 49,
-    "security": 24,
-    "accessibility": 74,
-    "content": 46,
-    "gigw": 2,
-    "performance": 81,
-    "identity": 91
+    "overall": 70,
+    "security": 68,
+    "accessibility": 90,
+    "content": 72,
+    "gigw": 0,
+    "performance": 100,
+    "identity": 92
   },
-  "status": "poor",
+  "status": "needs-work",
   "issues": [
-    {
-      "id": "sec.mixed_content",
-      "sev": "H",
-      "ev": "href=\"http://gmpg.org/xfn/11\""
-    },
-    {
-      "id": "sec.vuln_js",
-      "sev": "H",
-      "ev": "jquery-ui 1.12.1, bootstrap 3.4.1, bootstrap 3.3.7"
-    },
     {
       "id": "content.last_updated",
       "sev": "H",
       "ev": "no \"last updated\" date found"
     },
     {
-      "id": "content.legacy_font",
-      "sev": "H",
-      "ev": "ml-user"
+      "id": "gigw.contact",
+      "sev": "H"
     },
     {
       "id": "gigw.rti",
@@ -524,17 +458,7 @@
     {
       "id": "a11y.axe_serious",
       "sev": "M",
-      "ev": "13 serious violation(s)"
-    },
-    {
-      "id": "a11y.contrast",
-      "sev": "M",
-      "ev": "4 low-contrast element(s)"
-    },
-    {
-      "id": "content.copyright_year",
-      "sev": "M",
-      "ev": "copyright year 2018"
+      "ev": "1 serious violation(s)"
     },
     {
       "id": "gigw.sitemap",
@@ -557,20 +481,6 @@
       "sev": "M"
     },
     {
-      "id": "perf.weight",
-      "sev": "M",
-      "ev": "7.5MB"
-    },
-    {
-      "id": "perf.tap_targets",
-      "sev": "M"
-    },
-    {
-      "id": "id.tech",
-      "sev": "M",
-      "ev": "WordPress 5.8.20 (unsupported major version)"
-    },
-    {
       "id": "sec.csp",
       "sev": "L"
     },
@@ -583,24 +493,17 @@
       "sev": "L"
     },
     {
-      "id": "sec.server_banner",
-      "sev": "L",
-      "ev": "PHP/7.4.33"
-    },
-    {
-      "id": "a11y.axe_moderate_minor",
-      "sev": "L",
-      "ev": "12 moderate/minor violation(s)"
-    },
-    {
-      "id": "a11y.keyboard",
-      "sev": "L",
-      "ev": "tabindex=\"-1\" alongside outline:none"
+      "id": "content.favicon",
+      "sev": "L"
     },
     {
       "id": "content.console_errors",
       "sev": "L",
-      "ev": "10 console error(s): jQuery is not defined"
+      "ev": "2 console error(s): Access to fetch at 'https://cdn.jsdelivr.net/npm/altcha/dist/altcha.min.js' from origin 'https://www.gptcnta.ac.in' has been blocked by CORS policy: Request header field x-captcha-request is not allowed by Access-Control-Allow-Headers in preflight response."
+    },
+    {
+      "id": "gigw.feedback",
+      "sev": "L"
     },
     {
       "id": "gigw.terms",
@@ -631,16 +534,20 @@
       "sev": "L"
     },
     {
-      "id": "perf.images",
+      "id": "id.www_consistency",
       "sev": "L"
     },
     {
-      "id": "id.sitemap_xml",
+      "id": "id.soft_404",
       "sev": "L",
-      "ev": "sitemap.xml returned 404"
+      "ev": "a nonexistent path returned 200"
     },
     {
       "id": "gigw.emblem",
+      "sev": "I"
+    },
+    {
+      "id": "id.canonical",
       "sev": "I"
     }
   ],
@@ -648,7 +555,7 @@
     {
       "d": "2026-12-04",
       "up": true,
-      "score": 49
+      "score": 70
     },
     {
       "d": "2026-12-03",
@@ -996,5 +903,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

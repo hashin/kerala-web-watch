@@ -35,18 +35,18 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-03T21:27:42.465Z",
-    "run": "1796333127958",
+    "at": "2026-12-04T11:02:38.479Z",
+    "run": "1796382002161",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 28,
+      "performance": 23,
       "accessibility": 79,
       "best_practices": 92,
       "seo": 73
     },
     "axe": {
       "critical": 8,
-      "serious": 26,
+      "serious": 27,
       "moderate": 95,
       "minor": 0
     },
@@ -95,7 +95,8 @@
       },
       {
         "id": "avail.ttfb",
-        "r": "pass"
+        "r": "fail",
+        "ev": "13324ms"
       },
       {
         "id": "avail.geo_blocked",
@@ -174,7 +175,7 @@
       {
         "id": "a11y.axe_serious",
         "r": "fail",
-        "ev": "26 serious violation(s)"
+        "ev": "27 serious violation(s)"
       },
       {
         "id": "a11y.axe_moderate_minor",
@@ -194,7 +195,7 @@
       {
         "id": "a11y.contrast",
         "r": "fail",
-        "ev": "7 low-contrast element(s)"
+        "ev": "8 low-contrast element(s)"
       },
       {
         "id": "a11y.headings",
@@ -221,12 +222,12 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "28/100"
+        "ev": "23/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "50330.16599999998ms"
+        "ev": "61427.34400000001ms"
       },
       {
         "id": "perf.cls",
@@ -236,7 +237,7 @@
       {
         "id": "perf.weight",
         "r": "fail",
-        "ev": "955.4MB"
+        "ev": "681.3MB"
       },
       {
         "id": "perf.viewport",
@@ -313,7 +314,7 @@
       {
         "id": "content.console_errors",
         "r": "fail",
-        "ev": "327 console error(s): Refused to apply style from 'https://fabkerala.gov.in/media/com_sppagebuilder/assets/iconfont/icoffzony/style.css?143fb2b8f5d98f82feb246ecc61db33d' because its MIME type ('text/html') is not a supported stylesheet MIME type, and strict MIME checking is enabled."
+        "ev": "331 console error(s): Refused to apply style from 'https://fabkerala.gov.in/media/com_sppagebuilder/assets/iconfont/icoffzony/style.css?143fb2b8f5d98f82feb246ecc61db33d' because its MIME type ('text/html') is not a supported stylesheet MIME type, and strict MIME checking is enabled."
       },
       {
         "id": "gigw.contact",
@@ -525,9 +526,14 @@
       "ev": "no \"last updated\" date found"
     },
     {
+      "id": "avail.ttfb",
+      "sev": "M",
+      "ev": "13324ms"
+    },
+    {
       "id": "a11y.axe_serious",
       "sev": "M",
-      "ev": "26 serious violation(s)"
+      "ev": "27 serious violation(s)"
     },
     {
       "id": "a11y.alt",
@@ -537,7 +543,7 @@
     {
       "id": "a11y.contrast",
       "sev": "M",
-      "ev": "7 low-contrast element(s)"
+      "ev": "8 low-contrast element(s)"
     },
     {
       "id": "content.copyright_year",
@@ -565,12 +571,12 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "50330.16599999998ms"
+      "ev": "61427.34400000001ms"
     },
     {
       "id": "perf.weight",
       "sev": "M",
-      "ev": "955.4MB"
+      "ev": "681.3MB"
     },
     {
       "id": "sec.csp",
@@ -593,7 +599,7 @@
     {
       "id": "content.console_errors",
       "sev": "L",
-      "ev": "327 console error(s): Refused to apply style from 'https://fabkerala.gov.in/media/com_sppagebuilder/assets/iconfont/icoffzony/style.css?143fb2b8f5d98f82feb246ecc61db33d' because its MIME type ('text/html') is not a supported stylesheet MIME type, and strict MIME checking is enabled."
+      "ev": "331 console error(s): Refused to apply style from 'https://fabkerala.gov.in/media/com_sppagebuilder/assets/iconfont/icoffzony/style.css?143fb2b8f5d98f82feb246ecc61db33d' because its MIME type ('text/html') is not a supported stylesheet MIME type, and strict MIME checking is enabled."
     },
     {
       "id": "gigw.feedback",
@@ -1019,5 +1025,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

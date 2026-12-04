@@ -37,15 +37,10 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-02T17:19:59.593Z",
-    "run": "1796231959725",
+    "at": "2026-12-04T11:00:40.587Z",
+    "run": "1796382000692",
     "vantage": "gh-us",
-    "lighthouse": {
-      "performance": 60,
-      "accessibility": 82,
-      "best_practices": 100,
-      "seo": 85
-    },
+    "lighthouse": null,
     "axe": {
       "critical": 0,
       "serious": 6,
@@ -55,7 +50,7 @@
     "crawl": {
       "pages": 30,
       "pdfs": 0,
-      "broken": 0
+      "broken": 1
     },
     "tech": {
       "cms": "Drupal 11",
@@ -215,27 +210,24 @@
       },
       {
         "id": "a11y.lighthouse",
-        "r": "pass",
-        "ev": "82/100"
+        "r": "na"
       },
       {
         "id": "perf.lighthouse",
-        "r": "pass",
-        "ev": "60/100"
+        "r": "na"
       },
       {
         "id": "perf.lcp",
-        "r": "fail",
-        "ev": "22771.706499999986ms"
+        "r": "na"
       },
       {
         "id": "perf.cls",
-        "r": "pass"
+        "r": "na"
       },
       {
         "id": "perf.weight",
         "r": "fail",
-        "ev": "12.7MB"
+        "ev": "14.0MB"
       },
       {
         "id": "perf.viewport",
@@ -243,11 +235,11 @@
       },
       {
         "id": "perf.tap_targets",
-        "r": "pass"
+        "r": "na"
       },
       {
         "id": "perf.images",
-        "r": "fail"
+        "r": "na"
       },
       {
         "id": "content.copyright_year",
@@ -281,7 +273,8 @@
       },
       {
         "id": "content.broken_links",
-        "r": "pass"
+        "r": "warn",
+        "ev": "1/30 crawled link(s) broken (https://perumbavoormunicipality.lsgkerala.gov.in/ml/.well-known/traffic-advice)"
       },
       {
         "id": "content.broken_pdfs",
@@ -546,9 +539,9 @@
     "overall": 68,
     "security": 76,
     "accessibility": 70,
-    "content": 56,
+    "content": 46,
     "gigw": 40,
-    "performance": 76,
+    "performance": 90,
     "identity": 96
   },
   "status": "needs-work",
@@ -567,6 +560,11 @@
       "id": "content.legacy_font",
       "sev": "H",
       "ev": "ml-user"
+    },
+    {
+      "id": "content.broken_links",
+      "sev": "H",
+      "ev": "1/30 crawled link(s) broken (https://perumbavoormunicipality.lsgkerala.gov.in/ml/.well-known/traffic-advice)"
     },
     {
       "id": "a11y.axe_serious",
@@ -595,14 +593,9 @@
       "sev": "M"
     },
     {
-      "id": "perf.lcp",
-      "sev": "M",
-      "ev": "22771.706499999986ms"
-    },
-    {
       "id": "perf.weight",
       "sev": "M",
-      "ev": "12.7MB"
+      "ev": "14.0MB"
     },
     {
       "id": "sec.csp",
@@ -645,10 +638,6 @@
     },
     {
       "id": "gigw.screen_reader",
-      "sev": "L"
-    },
-    {
-      "id": "perf.images",
       "sev": "L"
     },
     {
@@ -1024,5 +1013,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

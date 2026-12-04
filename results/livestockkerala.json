@@ -35,19 +35,19 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-03T21:37:14.822Z",
-    "run": "1796333759804",
+    "at": "2026-12-04T11:14:55.642Z",
+    "run": "1796382810458",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 50,
+      "performance": 54,
       "accessibility": 82,
       "best_practices": 96,
       "seo": 67
     },
     "axe": {
       "critical": 10,
-      "serious": 34,
-      "moderate": 15,
+      "serious": 35,
+      "moderate": 16,
       "minor": 0
     },
     "crawl": {
@@ -95,7 +95,8 @@
       },
       {
         "id": "avail.ttfb",
-        "r": "pass"
+        "r": "warn",
+        "ev": "4708ms"
       },
       {
         "id": "avail.geo_blocked",
@@ -175,12 +176,12 @@
       {
         "id": "a11y.axe_serious",
         "r": "fail",
-        "ev": "34 serious violation(s)"
+        "ev": "35 serious violation(s)"
       },
       {
         "id": "a11y.axe_moderate_minor",
         "r": "fail",
-        "ev": "15 moderate/minor violation(s)"
+        "ev": "16 moderate/minor violation(s)"
       },
       {
         "id": "a11y.lang",
@@ -193,7 +194,7 @@
       {
         "id": "a11y.contrast",
         "r": "fail",
-        "ev": "34 low-contrast element(s)"
+        "ev": "35 low-contrast element(s)"
       },
       {
         "id": "a11y.headings",
@@ -220,12 +221,12 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "50/100"
+        "ev": "54/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "40344.2365ms"
+        "ev": "40785.883000000016ms"
       },
       {
         "id": "perf.cls",
@@ -234,7 +235,7 @@
       {
         "id": "perf.weight",
         "r": "fail",
-        "ev": "10.5MB"
+        "ev": "10.0MB"
       },
       {
         "id": "perf.viewport",
@@ -478,14 +479,19 @@
       "ev": "ml-user"
     },
     {
+      "id": "avail.ttfb",
+      "sev": "M",
+      "ev": "4708ms"
+    },
+    {
       "id": "a11y.axe_serious",
       "sev": "M",
-      "ev": "34 serious violation(s)"
+      "ev": "35 serious violation(s)"
     },
     {
       "id": "a11y.contrast",
       "sev": "M",
-      "ev": "34 low-contrast element(s)"
+      "ev": "35 low-contrast element(s)"
     },
     {
       "id": "content.copyright_year",
@@ -515,12 +521,12 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "40344.2365ms"
+      "ev": "40785.883000000016ms"
     },
     {
       "id": "perf.weight",
       "sev": "M",
-      "ev": "10.5MB"
+      "ev": "10.0MB"
     },
     {
       "id": "perf.tap_targets",
@@ -529,7 +535,7 @@
     {
       "id": "a11y.axe_moderate_minor",
       "sev": "L",
-      "ev": "15 moderate/minor violation(s)"
+      "ev": "16 moderate/minor violation(s)"
     },
     {
       "id": "a11y.keyboard",
@@ -954,5 +960,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }
