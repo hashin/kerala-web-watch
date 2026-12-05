@@ -29,13 +29,13 @@
     "suspect": true
   },
   "deep": {
-    "at": "2026-11-30T03:06:37.968Z",
-    "run": "1796007942740",
+    "at": "2026-12-05T03:11:56.762Z",
+    "run": "1796440270530",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 64,
+      "performance": 65,
       "accessibility": 81,
-      "best_practices": 73,
+      "best_practices": 69,
       "seo": 83
     },
     "axe": {
@@ -213,12 +213,12 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "64/100"
+        "ev": "65/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "5304.7325ms"
+        "ev": "5027.558359999999ms"
       },
       {
         "id": "perf.cls",
@@ -301,7 +301,7 @@
       {
         "id": "content.console_errors",
         "r": "fail",
-        "ev": "6 console error(s): Access to fetch at 'https://www.youtube.com/s/player/b485e332/www-player.css' from origin 'https://keralabiodiversity.org' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource."
+        "ev": "7 console error(s): Creating a worker from 'blob:https://keralabiodiversity.org/955ef2c2-aa05-4e05-9fd9-d7c6f07e74a8' violates the following Content Security Policy directive: \"child-src 'self' https://www.google.com https://maps.google.com https://www.youtube.com https://www.youtube-nocookie.com\". Note that 'worker-src' was not explicitly set, so 'child-src' is used as a fallback. The action has been blocked."
       },
       {
         "id": "gigw.contact",
@@ -510,7 +510,7 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "5304.7325ms"
+      "ev": "5027.558359999999ms"
     },
     {
       "id": "perf.weight",
@@ -534,7 +534,7 @@
     {
       "id": "content.console_errors",
       "sev": "L",
-      "ev": "6 console error(s): Access to fetch at 'https://www.youtube.com/s/player/b485e332/www-player.css' from origin 'https://keralabiodiversity.org' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource."
+      "ev": "7 console error(s): Creating a worker from 'blob:https://keralabiodiversity.org/955ef2c2-aa05-4e05-9fd9-d7c6f07e74a8' violates the following Content Security Policy directive: \"child-src 'self' https://www.google.com https://maps.google.com https://www.youtube.com https://www.youtube-nocookie.com\". Note that 'worker-src' was not explicitly set, so 'child-src' is used as a fallback. The action has been blocked."
     },
     {
       "id": "gigw.feedback",
@@ -580,6 +580,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-05",
+      "up": true,
+      "score": 62
+    },
     {
       "d": "2026-12-04",
       "up": true,
@@ -956,5 +961,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

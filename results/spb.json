@@ -29,13 +29,13 @@
     "suspect": true
   },
   "deep": {
-    "at": "2026-12-04T10:54:25.476Z",
-    "run": "1796381523763",
+    "at": "2026-12-05T03:10:57.043Z",
+    "run": "1796440119846",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 44,
-      "accessibility": 90,
-      "best_practices": 88,
+      "performance": 36,
+      "accessibility": 81,
+      "best_practices": 92,
       "seo": 69
     },
     "axe": {
@@ -90,7 +90,7 @@
       {
         "id": "avail.ttfb",
         "r": "warn",
-        "ev": "4284ms"
+        "ev": "4450ms"
       },
       {
         "id": "avail.geo_blocked",
@@ -114,7 +114,8 @@
       },
       {
         "id": "sec.cert_expiry",
-        "r": "pass"
+        "r": "warn",
+        "ev": "29 days left"
       },
       {
         "id": "sec.tls_version",
@@ -212,17 +213,17 @@
       {
         "id": "a11y.lighthouse",
         "r": "pass",
-        "ev": "90/100"
+        "ev": "81/100"
       },
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "44/100"
+        "ev": "36/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "31338.66850000002ms"
+        "ev": "44646.3245ms"
       },
       {
         "id": "perf.cls",
@@ -231,7 +232,7 @@
       {
         "id": "perf.weight",
         "r": "fail",
-        "ev": "19.1MB"
+        "ev": "19.2MB"
       },
       {
         "id": "perf.viewport",
@@ -239,7 +240,7 @@
       },
       {
         "id": "perf.tap_targets",
-        "r": "pass"
+        "r": "fail"
       },
       {
         "id": "perf.images",
@@ -308,7 +309,7 @@
       {
         "id": "content.console_errors",
         "r": "fail",
-        "ev": "13 console error(s): Failed to load resource: the server responded with a status of 403 (Forbidden)"
+        "ev": "12 console error(s): Failed to load resource: the server responded with a status of 403 (Forbidden)"
       },
       {
         "id": "gigw.contact",
@@ -473,12 +474,12 @@
     ]
   },
   "score": {
-    "overall": 46,
-    "security": 32,
+    "overall": 42,
+    "security": 22,
     "accessibility": 40,
     "content": 34,
     "gigw": 32,
-    "performance": 76,
+    "performance": 66,
     "identity": 100
   },
   "status": "poor",
@@ -486,6 +487,11 @@
     {
       "id": "sec.http_redirect",
       "sev": "H"
+    },
+    {
+      "id": "sec.cert_expiry",
+      "sev": "H",
+      "ev": "29 days left"
     },
     {
       "id": "sec.mixed_content",
@@ -520,7 +526,7 @@
     {
       "id": "avail.ttfb",
       "sev": "M",
-      "ev": "4284ms"
+      "ev": "4450ms"
     },
     {
       "id": "a11y.axe_serious",
@@ -556,12 +562,16 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "31338.66850000002ms"
+      "ev": "44646.3245ms"
     },
     {
       "id": "perf.weight",
       "sev": "M",
-      "ev": "19.1MB"
+      "ev": "19.2MB"
+    },
+    {
+      "id": "perf.tap_targets",
+      "sev": "M"
     },
     {
       "id": "sec.xcto",
@@ -602,7 +612,7 @@
     {
       "id": "content.console_errors",
       "sev": "L",
-      "ev": "13 console error(s): Failed to load resource: the server responded with a status of 403 (Forbidden)"
+      "ev": "12 console error(s): Failed to load resource: the server responded with a status of 403 (Forbidden)"
     },
     {
       "id": "gigw.feedback",
@@ -638,6 +648,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-05",
+      "up": true,
+      "score": 42
+    },
     {
       "d": "2026-12-04",
       "up": true,
@@ -1009,5 +1024,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

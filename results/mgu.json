@@ -35,11 +35,11 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-04T10:56:50.162Z",
-    "run": "1796381662085",
+    "at": "2026-12-05T03:12:28.106Z",
+    "run": "1796440278422",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 71,
+      "performance": 65,
       "accessibility": 100,
       "best_practices": 92,
       "seo": 92
@@ -53,7 +53,7 @@
     "crawl": {
       "pages": 30,
       "pdfs": 5,
-      "broken": 6
+      "broken": 1
     },
     "tech": {
       "cms": null,
@@ -221,12 +221,12 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "71/100"
+        "ev": "65/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "4487.447ms"
+        "ev": "5692.526999999999ms"
       },
       {
         "id": "perf.cls",
@@ -282,8 +282,8 @@
       },
       {
         "id": "content.broken_links",
-        "r": "fail",
-        "ev": "6/30 crawled link(s) broken (https://www.mgu.ac.in/about/overview/, https://www.mgu.ac.in/about/act-statutes/, https://www.mgu.ac.in/about/ranking-accreditation/, ...)"
+        "r": "warn",
+        "ev": "1/30 crawled link(s) broken (https://iqac.mgu.ac.in/ssr/)"
       },
       {
         "id": "content.broken_pdfs",
@@ -500,15 +500,15 @@
     ]
   },
   "score": {
-    "overall": 48,
+    "overall": 50,
     "security": 32,
     "accessibility": 52,
-    "content": 18,
+    "content": 28,
     "gigw": 46,
     "performance": 76,
     "identity": 100
   },
-  "status": "poor",
+  "status": "needs-work",
   "issues": [
     {
       "id": "sec.http_redirect",
@@ -542,7 +542,7 @@
     {
       "id": "content.broken_links",
       "sev": "H",
-      "ev": "6/30 crawled link(s) broken (https://www.mgu.ac.in/about/overview/, https://www.mgu.ac.in/about/act-statutes/, https://www.mgu.ac.in/about/ranking-accreditation/, ...)"
+      "ev": "1/30 crawled link(s) broken (https://iqac.mgu.ac.in/ssr/)"
     },
     {
       "id": "a11y.axe_serious",
@@ -574,7 +574,7 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "4487.447ms"
+      "ev": "5692.526999999999ms"
     },
     {
       "id": "perf.weight",
@@ -653,6 +653,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-05",
+      "up": true,
+      "score": 50
+    },
     {
       "d": "2026-12-04",
       "up": true,
@@ -1019,5 +1024,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

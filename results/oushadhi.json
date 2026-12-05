@@ -35,11 +35,11 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-04T11:01:21.149Z",
-    "run": "1796382040588",
+    "at": "2026-12-05T03:15:40.366Z",
+    "run": "1796440463686",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 34,
+      "performance": 33,
       "accessibility": 37,
       "best_practices": 77,
       "seo": 67
@@ -53,7 +53,7 @@
     "crawl": {
       "pages": 30,
       "pdfs": 0,
-      "broken": 0
+      "broken": 2
     },
     "tech": {
       "cms": null,
@@ -219,12 +219,12 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "34/100"
+        "ev": "33/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "24734.300499999998ms"
+        "ev": "28981.238500000014ms"
       },
       {
         "id": "perf.cls",
@@ -281,7 +281,8 @@
       },
       {
         "id": "content.broken_links",
-        "r": "pass"
+        "r": "warn",
+        "ev": "2/30 crawled link(s) broken (https://www.oushadhi.org/product/ayush-kwath, https://www.oushadhi.org/blog/healthy-living-in-karkidakam)"
       },
       {
         "id": "content.broken_pdfs",
@@ -454,10 +455,10 @@
     ]
   },
   "score": {
-    "overall": 45,
+    "overall": 44,
     "security": 48,
     "accessibility": 46,
-    "content": 38,
+    "content": 28,
     "gigw": 18,
     "performance": 62,
     "identity": 72
@@ -483,6 +484,11 @@
       "id": "content.legacy_font",
       "sev": "H",
       "ev": "ml-user"
+    },
+    {
+      "id": "content.broken_links",
+      "sev": "H",
+      "ev": "2/30 crawled link(s) broken (https://www.oushadhi.org/product/ayush-kwath, https://www.oushadhi.org/blog/healthy-living-in-karkidakam)"
     },
     {
       "id": "id.gov_domain",
@@ -540,7 +546,7 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "24734.300499999998ms"
+      "ev": "28981.238500000014ms"
     },
     {
       "id": "perf.weight",
@@ -647,6 +653,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-05",
+      "up": true,
+      "score": 44
+    },
     {
       "d": "2026-12-04",
       "up": true,
@@ -1018,5 +1029,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

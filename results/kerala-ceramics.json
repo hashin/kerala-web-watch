@@ -29,8 +29,8 @@
     "suspect": true
   },
   "deep": {
-    "at": "2026-12-04T10:53:51.988Z",
-    "run": "1796381536774",
+    "at": "2026-12-05T03:03:20.120Z",
+    "run": "1796439723446",
     "vantage": "gh-us",
     "lighthouse": {
       "performance": 41,
@@ -89,7 +89,8 @@
       },
       {
         "id": "avail.ttfb",
-        "r": "pass"
+        "r": "warn",
+        "ev": "5128ms"
       },
       {
         "id": "avail.geo_blocked",
@@ -113,7 +114,8 @@
       },
       {
         "id": "sec.cert_expiry",
-        "r": "pass"
+        "r": "warn",
+        "ev": "29 days left"
       },
       {
         "id": "sec.tls_version",
@@ -221,7 +223,7 @@
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "38244.913ms"
+        "ev": "24354.5ms"
       },
       {
         "id": "perf.cls",
@@ -439,8 +441,8 @@
     ]
   },
   "score": {
-    "overall": 42,
-    "security": 32,
+    "overall": 40,
+    "security": 22,
     "accessibility": 30,
     "content": 52,
     "gigw": 32,
@@ -452,6 +454,11 @@
     {
       "id": "sec.http_redirect",
       "sev": "H"
+    },
+    {
+      "id": "sec.cert_expiry",
+      "sev": "H",
+      "ev": "29 days left"
     },
     {
       "id": "sec.mixed_content",
@@ -477,6 +484,11 @@
       "id": "id.gov_domain",
       "sev": "H",
       "ev": "keralaceramics.com"
+    },
+    {
+      "id": "avail.ttfb",
+      "sev": "M",
+      "ev": "5128ms"
     },
     {
       "id": "sec.hsts",
@@ -525,7 +537,7 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "38244.913ms"
+      "ev": "24354.5ms"
     },
     {
       "id": "perf.weight",
@@ -621,6 +633,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-05",
+      "up": true,
+      "score": 40
+    },
     {
       "d": "2026-12-04",
       "up": true,
@@ -952,5 +969,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

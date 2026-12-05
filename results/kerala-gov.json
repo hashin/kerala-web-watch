@@ -35,11 +35,11 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-04T10:52:31.892Z",
-    "run": "1796381456390",
+    "at": "2026-12-05T03:08:35.587Z",
+    "run": "1796440047910",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 40,
+      "performance": 48,
       "accessibility": 75,
       "best_practices": 92,
       "seo": 73
@@ -48,7 +48,7 @@
       "critical": 4,
       "serious": 12,
       "moderate": 76,
-      "minor": 0
+      "minor": 1
     },
     "crawl": {
       "pages": 30,
@@ -179,7 +179,7 @@
       {
         "id": "a11y.axe_moderate_minor",
         "r": "fail",
-        "ev": "76 moderate/minor violation(s)"
+        "ev": "77 moderate/minor violation(s)"
       },
       {
         "id": "a11y.lang",
@@ -219,12 +219,12 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "40/100"
+        "ev": "48/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "20191.499499999998ms"
+        "ev": "18016.315000000002ms"
       },
       {
         "id": "perf.cls",
@@ -233,7 +233,7 @@
       {
         "id": "perf.weight",
         "r": "fail",
-        "ev": "23.4MB"
+        "ev": "11.8MB"
       },
       {
         "id": "perf.viewport",
@@ -310,7 +310,7 @@
       {
         "id": "content.console_errors",
         "r": "fail",
-        "ev": "6 console error(s): Connecting to 'https://www.youtube.com/s/player/05692067/www-player.css' violates the following Content Security Policy directive: \"connect-src 'self' blob: data: https://cdn.userway.org https://*.userway.org https://kchat1.kerala.gov.in https://*.google-analytics.com\". The action has been blocked."
+        "ev": "6 console error(s): Connecting to 'https://www.youtube.com/s/player/8c8ccc68/www-player.css' violates the following Content Security Policy directive: \"connect-src 'self' blob: data: https://cdn.userway.org https://*.userway.org https://kchat1.kerala.gov.in https://*.google-analytics.com\". The action has been blocked."
       },
       {
         "id": "gigw.contact",
@@ -346,7 +346,7 @@
       },
       {
         "id": "gigw.accessibility_statement",
-        "r": "fail"
+        "r": "pass"
       },
       {
         "id": "gigw.screen_reader",
@@ -515,11 +515,11 @@
     ]
   },
   "score": {
-    "overall": 61,
+    "overall": 62,
     "security": 80,
     "accessibility": 60,
     "content": 32,
-    "gigw": 34,
+    "gigw": 44,
     "performance": 66,
     "identity": 92
   },
@@ -565,10 +565,6 @@
       "ev": "missing <title>"
     },
     {
-      "id": "gigw.accessibility_statement",
-      "sev": "M"
-    },
-    {
       "id": "gigw.ownership",
       "sev": "M"
     },
@@ -579,12 +575,12 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "20191.499499999998ms"
+      "ev": "18016.315000000002ms"
     },
     {
       "id": "perf.weight",
       "sev": "M",
-      "ev": "23.4MB"
+      "ev": "11.8MB"
     },
     {
       "id": "perf.tap_targets",
@@ -593,7 +589,7 @@
     {
       "id": "a11y.axe_moderate_minor",
       "sev": "L",
-      "ev": "76 moderate/minor violation(s)"
+      "ev": "77 moderate/minor violation(s)"
     },
     {
       "id": "a11y.headings",
@@ -612,7 +608,7 @@
     {
       "id": "content.console_errors",
       "sev": "L",
-      "ev": "6 console error(s): Connecting to 'https://www.youtube.com/s/player/05692067/www-player.css' violates the following Content Security Policy directive: \"connect-src 'self' blob: data: https://cdn.userway.org https://*.userway.org https://kchat1.kerala.gov.in https://*.google-analytics.com\". The action has been blocked."
+      "ev": "6 console error(s): Connecting to 'https://www.youtube.com/s/player/8c8ccc68/www-player.css' violates the following Content Security Policy directive: \"connect-src 'self' blob: data: https://cdn.userway.org https://*.userway.org https://kchat1.kerala.gov.in https://*.google-analytics.com\". The action has been blocked."
     },
     {
       "id": "gigw.terms",
@@ -654,6 +650,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-05",
+      "up": true,
+      "score": 62
+    },
     {
       "d": "2026-12-04",
       "up": true,
@@ -1025,5 +1026,5 @@
       "score": 61
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

@@ -29,11 +29,11 @@
     "suspect": true
   },
   "deep": {
-    "at": "2026-11-27T04:13:54.380Z",
-    "run": "1795752765249",
+    "at": "2026-12-05T03:26:03.750Z",
+    "run": "1796441117345",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 60,
+      "performance": 62,
       "accessibility": 83,
       "best_practices": 88,
       "seo": 92
@@ -47,7 +47,7 @@
     "crawl": {
       "pages": 30,
       "pdfs": 0,
-      "broken": 1
+      "broken": 0
     },
     "tech": {
       "cms": null,
@@ -89,7 +89,8 @@
       },
       {
         "id": "avail.ttfb",
-        "r": "pass"
+        "r": "warn",
+        "ev": "3992ms"
       },
       {
         "id": "avail.geo_blocked",
@@ -212,12 +213,12 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "60/100"
+        "ev": "62/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "5838.111000000001ms"
+        "ev": "9221.927ms"
       },
       {
         "id": "perf.cls",
@@ -272,8 +273,7 @@
       },
       {
         "id": "content.broken_links",
-        "r": "warn",
-        "ev": "1/30 crawled link(s) broken (https://www.keralasoils.gov.in/#main-content)"
+        "r": "pass"
       },
       {
         "id": "content.broken_pdfs",
@@ -472,10 +472,10 @@
     ]
   },
   "score": {
-    "overall": 66,
+    "overall": 68,
     "security": 62,
     "accessibility": 74,
-    "content": 48,
+    "content": 58,
     "gigw": 52,
     "performance": 81,
     "identity": 92
@@ -493,9 +493,9 @@
       "ev": "ml-icon"
     },
     {
-      "id": "content.broken_links",
-      "sev": "H",
-      "ev": "1/30 crawled link(s) broken (https://www.keralasoils.gov.in/#main-content)"
+      "id": "avail.ttfb",
+      "sev": "M",
+      "ev": "3992ms"
     },
     {
       "id": "sec.hsts",
@@ -527,7 +527,7 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "5838.111000000001ms"
+      "ev": "9221.927ms"
     },
     {
       "id": "perf.weight",
@@ -613,6 +613,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-05",
+      "up": true,
+      "score": 68
+    },
     {
       "d": "2026-12-04",
       "up": true,
@@ -979,5 +984,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

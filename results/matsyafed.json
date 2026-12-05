@@ -35,25 +35,25 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-03T21:26:40.351Z",
-    "run": "1796333160362",
+    "at": "2026-12-05T03:14:23.684Z",
+    "run": "1796440419058",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 44,
-      "accessibility": 64,
-      "best_practices": 65,
-      "seo": 83
+      "performance": 46,
+      "accessibility": 88,
+      "best_practices": 96,
+      "seo": 100
     },
     "axe": {
-      "critical": 17,
-      "serious": 3,
+      "critical": 0,
+      "serious": 9,
       "moderate": 19,
-      "minor": 0
+      "minor": 1
     },
     "crawl": {
       "pages": 30,
       "pdfs": 0,
-      "broken": 29
+      "broken": 0
     },
     "tech": {
       "cms": null,
@@ -131,7 +131,8 @@
       },
       {
         "id": "sec.mixed_content",
-        "r": "pass"
+        "r": "fail",
+        "ev": "href=\"http://webmail.matsyafed.in/\""
       },
       {
         "id": "sec.csp",
@@ -143,7 +144,7 @@
       },
       {
         "id": "sec.xcto",
-        "r": "fail"
+        "r": "pass"
       },
       {
         "id": "sec.referrer",
@@ -151,11 +152,13 @@
       },
       {
         "id": "sec.server_banner",
-        "r": "pass"
+        "r": "fail",
+        "ev": "PHP/7.4.33"
       },
       {
         "id": "sec.vuln_js",
-        "r": "pass"
+        "r": "fail",
+        "ev": "jquery 1.12.4-joomla, jquery 1.12.4, bootstrap 3.2.0, mootools 1.4.5, bootstrap 4.1.0"
       },
       {
         "id": "sec.safe_browsing",
@@ -167,32 +170,30 @@
       },
       {
         "id": "a11y.axe_critical",
-        "r": "fail",
-        "ev": "17 critical violation(s)"
+        "r": "pass"
       },
       {
         "id": "a11y.axe_serious",
         "r": "fail",
-        "ev": "3 serious violation(s)"
+        "ev": "9 serious violation(s)"
       },
       {
         "id": "a11y.axe_moderate_minor",
         "r": "fail",
-        "ev": "19 moderate/minor violation(s)"
+        "ev": "20 moderate/minor violation(s)"
       },
       {
         "id": "a11y.lang",
-        "r": "pass"
+        "r": "fail",
+        "ev": "<html lang=\"en-gb\"> vs. 162% Malayalam content"
       },
       {
         "id": "a11y.alt",
-        "r": "fail",
-        "ev": "14 image(s) missing alt text"
+        "r": "pass"
       },
       {
         "id": "a11y.contrast",
-        "r": "fail",
-        "ev": "1 low-contrast element(s)"
+        "r": "pass"
       },
       {
         "id": "a11y.headings",
@@ -201,8 +202,7 @@
       },
       {
         "id": "a11y.labels",
-        "r": "fail",
-        "ev": "1 form control(s) without a label"
+        "r": "pass"
       },
       {
         "id": "a11y.skip_link",
@@ -215,17 +215,17 @@
       {
         "id": "a11y.lighthouse",
         "r": "pass",
-        "ev": "64/100"
+        "ev": "88/100"
       },
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "44/100"
+        "ev": "46/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "11671.170000000002ms"
+        "ev": "15442.206ms"
       },
       {
         "id": "perf.cls",
@@ -233,7 +233,8 @@
       },
       {
         "id": "perf.weight",
-        "r": "pass"
+        "r": "fail",
+        "ev": "11.5MB"
       },
       {
         "id": "perf.viewport",
@@ -249,7 +250,8 @@
       },
       {
         "id": "content.copyright_year",
-        "r": "na"
+        "r": "fail",
+        "ev": "copyright year 2022"
       },
       {
         "id": "content.last_updated",
@@ -266,11 +268,13 @@
       },
       {
         "id": "content.legacy_font",
-        "r": "pass"
+        "r": "fail",
+        "ev": "ml-"
       },
       {
         "id": "content.obsolete_tech",
-        "r": "pass"
+        "r": "fail",
+        "ev": "<marquee"
       },
       {
         "id": "content.best_viewed",
@@ -278,8 +282,7 @@
       },
       {
         "id": "content.broken_links",
-        "r": "fail",
-        "ev": "29/30 crawled link(s) broken (https://www.matsyafed.in/t-shirts, https://www.matsyafed.in/order/status, https://www.matsyafed.in/contact, ...)"
+        "r": "pass"
       },
       {
         "id": "content.broken_pdfs",
@@ -287,8 +290,7 @@
       },
       {
         "id": "content.broken_images",
-        "r": "fail",
-        "ev": "1 broken image(s)"
+        "r": "pass"
       },
       {
         "id": "content.malayalam",
@@ -309,7 +311,7 @@
       {
         "id": "content.console_errors",
         "r": "fail",
-        "ev": "10 console error(s): Failed to load resource: the server responded with a status of 404 ()"
+        "ev": "2 console error(s): Access to XMLHttpRequest at 'https://matsyafed.in/components/com_layer_slider/base/static/layerslider/skins/numbers/skin.css' from origin 'https://www.matsyafed.in' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource."
       },
       {
         "id": "gigw.contact",
@@ -341,7 +343,7 @@
       },
       {
         "id": "gigw.disclaimer",
-        "r": "fail"
+        "r": "pass"
       },
       {
         "id": "gigw.accessibility_statement",
@@ -357,11 +359,11 @@
       },
       {
         "id": "gigw.rti",
-        "r": "fail"
+        "r": "pass"
       },
       {
         "id": "gigw.search",
-        "r": "pass"
+        "r": "fail"
       },
       {
         "id": "gigw.ownership",
@@ -390,8 +392,7 @@
       },
       {
         "id": "id.robots",
-        "r": "fail",
-        "ev": "robots.txt returned 404"
+        "r": "pass"
       },
       {
         "id": "id.sitemap_xml",
@@ -408,8 +409,7 @@
       },
       {
         "id": "id.charset_doctype",
-        "r": "fail",
-        "ev": "missing UTF-8 charset"
+        "r": "pass"
       },
       {
         "id": "id.tech",
@@ -417,83 +417,54 @@
       },
       {
         "id": "id.third_party",
-        "r": "warn",
-        "ev": "https://www.google-analytics.com/gtm/js?id=GTM-KL7BC3L&amp;cid=1461905977.1796333164, https://www.google-analytics.com/gtm/js?id=GTM-KL7BC3L&amp;cid=175952452.1796169600, https://www.google-analytics.com/gtm/js?id=GTM-KL7BC3L&amp;cid=175952452.1796083200, https://www.google-analytics.com/gtm/js?id=GTM-KL7BC3L&amp;cid=175952452.1796083200, https://www.google-analytics.com/gtm/js?id=GTM-KL7BC3L&amp;cid=1287792247.1795996800, https://www.google-analytics.com/analytics.js, https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+        "r": "pass"
       }
     ],
     "screenshot": {
       "desktop": "matsyafed.webp",
       "mobile": "matsyafed-m.webp",
-      "phash": "0000ef0f8787cfdf"
+      "phash": "ffff00f3c2e2e777"
     },
     "outlinks": [
       {
-        "host": "petarungisback.help",
+        "host": "india.gov.in",
+        "count": 1,
+        "texts": []
+      },
+      {
+        "host": "dof.gov.in",
+        "count": 1,
+        "texts": []
+      },
+      {
+        "host": "kerala.gov.in",
+        "count": 2,
+        "texts": []
+      },
+      {
+        "host": "vinaora.com",
         "count": 1,
         "texts": [
-          "DAFTAR AKUN"
+          "Visitors Counter"
         ]
       },
       {
-        "host": "teepublic.com",
-        "count": 2,
+        "host": "keltron.org",
+        "count": 1,
         "texts": [
-          "Design Guide"
-        ]
-      },
-      {
-        "host": "facebook.com",
-        "count": 1,
-        "texts": []
-      },
-      {
-        "host": "instagram.com",
-        "count": 1,
-        "texts": []
-      },
-      {
-        "host": "pinterest.com",
-        "count": 1,
-        "texts": []
-      },
-      {
-        "host": "reddit.com",
-        "count": 1,
-        "texts": []
-      },
-      {
-        "host": "tiktok.com",
-        "count": 1,
-        "texts": []
-      },
-      {
-        "host": "twitter.com",
-        "count": 1,
-        "texts": []
-      },
-      {
-        "host": "bbb.org",
-        "count": 1,
-        "texts": []
-      },
-      {
-        "host": "zendesk.com",
-        "count": 2,
-        "texts": [
-          "Product Safety",
-          "FAQ"
+          "കെല്‍ട്രോണ്‍"
         ]
       }
     ]
   },
   "score": {
-    "overall": 49,
-    "security": 58,
-    "accessibility": 32,
-    "content": 52,
-    "gigw": 22,
-    "performance": 86,
-    "identity": 64
+    "overall": 47,
+    "security": 18,
+    "accessibility": 62,
+    "content": 36,
+    "gigw": 42,
+    "performance": 76,
+    "identity": 72
   },
   "status": "poor",
   "issues": [
@@ -502,9 +473,19 @@
       "sev": "H"
     },
     {
-      "id": "a11y.axe_critical",
+      "id": "sec.mixed_content",
       "sev": "H",
-      "ev": "17 critical violation(s)"
+      "ev": "href=\"http://webmail.matsyafed.in/\""
+    },
+    {
+      "id": "sec.vuln_js",
+      "sev": "H",
+      "ev": "jquery 1.12.4-joomla, jquery 1.12.4, bootstrap 3.2.0, mootools 1.4.5, bootstrap 4.1.0"
+    },
+    {
+      "id": "a11y.lang",
+      "sev": "H",
+      "ev": "<html lang=\"en-gb\"> vs. 162% Malayalam content"
     },
     {
       "id": "content.last_updated",
@@ -512,13 +493,9 @@
       "ev": "no \"last updated\" date found"
     },
     {
-      "id": "content.broken_links",
+      "id": "content.legacy_font",
       "sev": "H",
-      "ev": "29/30 crawled link(s) broken (https://www.matsyafed.in/t-shirts, https://www.matsyafed.in/order/status, https://www.matsyafed.in/contact, ...)"
-    },
-    {
-      "id": "gigw.rti",
-      "sev": "H"
+      "ev": "ml-"
     },
     {
       "id": "id.gov_domain",
@@ -532,22 +509,17 @@
     {
       "id": "a11y.axe_serious",
       "sev": "M",
-      "ev": "3 serious violation(s)"
+      "ev": "9 serious violation(s)"
     },
     {
-      "id": "a11y.alt",
+      "id": "content.copyright_year",
       "sev": "M",
-      "ev": "14 image(s) missing alt text"
+      "ev": "copyright year 2022"
     },
     {
-      "id": "a11y.contrast",
+      "id": "content.obsolete_tech",
       "sev": "M",
-      "ev": "1 low-contrast element(s)"
-    },
-    {
-      "id": "a11y.labels",
-      "sev": "M",
-      "ev": "1 form control(s) without a label"
+      "ev": "<marquee"
     },
     {
       "id": "gigw.sitemap",
@@ -564,14 +536,15 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "11671.170000000002ms"
+      "ev": "15442.206ms"
+    },
+    {
+      "id": "perf.weight",
+      "sev": "M",
+      "ev": "11.5MB"
     },
     {
       "id": "sec.csp",
-      "sev": "L"
-    },
-    {
-      "id": "sec.xcto",
       "sev": "L"
     },
     {
@@ -579,9 +552,14 @@
       "sev": "L"
     },
     {
+      "id": "sec.server_banner",
+      "sev": "L",
+      "ev": "PHP/7.4.33"
+    },
+    {
       "id": "a11y.axe_moderate_minor",
       "sev": "L",
-      "ev": "19 moderate/minor violation(s)"
+      "ev": "20 moderate/minor violation(s)"
     },
     {
       "id": "a11y.headings",
@@ -589,14 +567,9 @@
       "ev": "heading levels skipped"
     },
     {
-      "id": "content.broken_images",
-      "sev": "L",
-      "ev": "1 broken image(s)"
-    },
-    {
       "id": "content.console_errors",
       "sev": "L",
-      "ev": "10 console error(s): Failed to load resource: the server responded with a status of 404 ()"
+      "ev": "2 console error(s): Access to XMLHttpRequest at 'https://matsyafed.in/components/com_layer_slider/base/static/layerslider/skins/numbers/skin.css' from origin 'https://www.matsyafed.in' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource."
     },
     {
       "id": "gigw.feedback",
@@ -615,15 +588,15 @@
       "sev": "L"
     },
     {
-      "id": "gigw.disclaimer",
-      "sev": "L"
-    },
-    {
       "id": "gigw.screen_reader",
       "sev": "L"
     },
     {
       "id": "gigw.help",
+      "sev": "L"
+    },
+    {
+      "id": "gigw.search",
       "sev": "L"
     },
     {
@@ -635,31 +608,21 @@
       "sev": "L"
     },
     {
-      "id": "id.robots",
-      "sev": "L",
-      "ev": "robots.txt returned 404"
-    },
-    {
       "id": "id.sitemap_xml",
       "sev": "L",
       "ev": "sitemap.xml returned 404"
     },
     {
-      "id": "id.charset_doctype",
-      "sev": "L",
-      "ev": "missing UTF-8 charset"
-    },
-    {
       "id": "gigw.emblem",
       "sev": "I"
-    },
-    {
-      "id": "id.third_party",
-      "sev": "I",
-      "ev": "https://www.google-analytics.com/gtm/js?id=GTM-KL7BC3L&amp;cid=1461905977.1796333164, https://www.google-analytics.com/gtm/js?id=GTM-KL7BC3L&amp;cid=175952452.1796169600, https://www.google-analytics.com/gtm/js?id=GTM-KL7BC3L&amp;cid=175952452.1796083200, https://www.google-analytics.com/gtm/js?id=GTM-KL7BC3L&amp;cid=175952452.1796083200, https://www.google-analytics.com/gtm/js?id=GTM-KL7BC3L&amp;cid=1287792247.1795996800, https://www.google-analytics.com/analytics.js, https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
     }
   ],
   "history": [
+    {
+      "d": "2026-12-05",
+      "up": true,
+      "score": 47
+    },
     {
       "d": "2026-12-04",
       "up": true,
@@ -1031,5 +994,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }
