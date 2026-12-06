@@ -35,8 +35,8 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-05T03:03:37.608Z",
-    "run": "1796439743711",
+    "at": "2026-12-06T02:39:35.951Z",
+    "run": "1796524696740",
     "vantage": "gh-us",
     "lighthouse": {
       "performance": 39,
@@ -119,8 +119,7 @@
       },
       {
         "id": "sec.cert_expiry",
-        "r": "warn",
-        "ev": "29 days left"
+        "r": "pass"
       },
       {
         "id": "sec.tls_version",
@@ -228,7 +227,7 @@
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "96559.5805ms"
+        "ev": "60635.92999999999ms"
       },
       {
         "id": "perf.cls",
@@ -443,8 +442,8 @@
     ]
   },
   "score": {
-    "overall": 53,
-    "security": 66,
+    "overall": 56,
+    "security": 76,
     "accessibility": 30,
     "content": 52,
     "gigw": 36,
@@ -453,11 +452,6 @@
   },
   "status": "needs-work",
   "issues": [
-    {
-      "id": "sec.cert_expiry",
-      "sev": "H",
-      "ev": "29 days left"
-    },
     {
       "id": "sec.mixed_content",
       "sev": "H",
@@ -517,7 +511,7 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "96559.5805ms"
+      "ev": "60635.92999999999ms"
     },
     {
       "id": "perf.weight",
@@ -595,6 +589,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-06",
+      "up": true,
+      "score": 56
+    },
     {
       "d": "2026-12-05",
       "up": true,
@@ -971,5 +970,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

@@ -37,11 +37,11 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-04T11:04:41.858Z",
-    "run": "1796382220773",
+    "at": "2026-12-06T02:53:11.931Z",
+    "run": "1796525529263",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 60,
+      "performance": 61,
       "accessibility": 82,
       "best_practices": 100,
       "seo": 85
@@ -55,7 +55,7 @@
     "crawl": {
       "pages": 30,
       "pdfs": 20,
-      "broken": 0
+      "broken": 1
     },
     "tech": {
       "cms": "Drupal 11",
@@ -221,12 +221,12 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "60/100"
+        "ev": "61/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "31350.950999999983ms"
+        "ev": "68084.26350000003ms"
       },
       {
         "id": "perf.cls",
@@ -281,7 +281,8 @@
       },
       {
         "id": "content.broken_links",
-        "r": "pass"
+        "r": "warn",
+        "ev": "1/30 crawled link(s) broken (https://kodungalloormunicipality.lsgkerala.gov.in/ml/.well-known/traffic-advice)"
       },
       {
         "id": "content.broken_pdfs",
@@ -564,10 +565,10 @@
     ]
   },
   "score": {
-    "overall": 68,
+    "overall": 67,
     "security": 76,
     "accessibility": 70,
-    "content": 56,
+    "content": 46,
     "gigw": 40,
     "performance": 76,
     "identity": 96
@@ -588,6 +589,11 @@
       "id": "content.legacy_font",
       "sev": "H",
       "ev": "ml-"
+    },
+    {
+      "id": "content.broken_links",
+      "sev": "H",
+      "ev": "1/30 crawled link(s) broken (https://kodungalloormunicipality.lsgkerala.gov.in/ml/.well-known/traffic-advice)"
     },
     {
       "id": "a11y.axe_serious",
@@ -618,7 +624,7 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "31350.950999999983ms"
+      "ev": "68084.26350000003ms"
     },
     {
       "id": "perf.weight",
@@ -679,6 +685,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-06",
+      "up": true,
+      "score": 67
+    },
     {
       "d": "2026-12-05",
       "up": true,
@@ -1050,5 +1061,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

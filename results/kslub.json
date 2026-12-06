@@ -35,11 +35,11 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-05T03:25:51.989Z",
-    "run": "1796441102849",
+    "at": "2026-12-06T03:03:38.595Z",
+    "run": "1796526174455",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 34,
+      "performance": 33,
       "accessibility": 82,
       "best_practices": 69,
       "seo": 85
@@ -95,8 +95,7 @@
       },
       {
         "id": "avail.ttfb",
-        "r": "warn",
-        "ev": "4557ms"
+        "r": "pass"
       },
       {
         "id": "avail.geo_blocked",
@@ -222,12 +221,12 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "34/100"
+        "ev": "33/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "6925.262000000001ms"
+        "ev": "12017.618000000006ms"
       },
       {
         "id": "perf.cls",
@@ -312,7 +311,7 @@
       {
         "id": "content.console_errors",
         "r": "fail",
-        "ev": "1 console error(s): Creating a worker from 'blob:https://kslub.kerala.gov.in/0fb21e7d-a1f6-4f5f-9f09-06d442bf585a' violates the following Content Security Policy directive: \"child-src 'self' https://www.google.com https://maps.google.com https://www.youtube.com https://www.youtube-nocookie.com\". Note that 'worker-src' was not explicitly set, so 'child-src' is used as a fallback. The action has been blocked."
+        "ev": "1 console error(s): Creating a worker from 'blob:https://kslub.kerala.gov.in/676bfdb7-fd91-4b81-9c6c-4e8ef6c23dae' violates the following Content Security Policy directive: \"child-src 'self' https://www.google.com https://maps.google.com https://www.youtube.com https://www.youtube-nocookie.com\". Note that 'worker-src' was not explicitly set, so 'child-src' is used as a fallback. The action has been blocked."
       },
       {
         "id": "gigw.contact",
@@ -496,11 +495,6 @@
       "ev": "ml-IN"
     },
     {
-      "id": "avail.ttfb",
-      "sev": "M",
-      "ev": "4557ms"
-    },
-    {
       "id": "a11y.axe_serious",
       "sev": "M",
       "ev": "11 serious violation(s)"
@@ -538,7 +532,7 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "6925.262000000001ms"
+      "ev": "12017.618000000006ms"
     },
     {
       "id": "perf.weight",
@@ -571,7 +565,7 @@
     {
       "id": "content.console_errors",
       "sev": "L",
-      "ev": "1 console error(s): Creating a worker from 'blob:https://kslub.kerala.gov.in/0fb21e7d-a1f6-4f5f-9f09-06d442bf585a' violates the following Content Security Policy directive: \"child-src 'self' https://www.google.com https://maps.google.com https://www.youtube.com https://www.youtube-nocookie.com\". Note that 'worker-src' was not explicitly set, so 'child-src' is used as a fallback. The action has been blocked."
+      "ev": "1 console error(s): Creating a worker from 'blob:https://kslub.kerala.gov.in/676bfdb7-fd91-4b81-9c6c-4e8ef6c23dae' violates the following Content Security Policy directive: \"child-src 'self' https://www.google.com https://maps.google.com https://www.youtube.com https://www.youtube-nocookie.com\". Note that 'worker-src' was not explicitly set, so 'child-src' is used as a fallback. The action has been blocked."
     },
     {
       "id": "gigw.feedback",
@@ -620,6 +614,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-06",
+      "up": true,
+      "score": 58
+    },
     {
       "d": "2026-12-05",
       "up": true,
@@ -991,5 +990,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

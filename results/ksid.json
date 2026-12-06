@@ -37,8 +37,8 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-05T03:11:47.507Z",
-    "run": "1796440260663",
+    "at": "2026-12-06T02:51:19.958Z",
+    "run": "1796525431138",
     "vantage": "gh-us",
     "lighthouse": {
       "performance": 32,
@@ -98,7 +98,7 @@
       {
         "id": "avail.ttfb",
         "r": "warn",
-        "ev": "4156ms"
+        "ev": "3048ms"
       },
       {
         "id": "avail.geo_blocked",
@@ -122,8 +122,7 @@
       },
       {
         "id": "sec.cert_expiry",
-        "r": "warn",
-        "ev": "29 days left"
+        "r": "pass"
       },
       {
         "id": "sec.tls_version",
@@ -230,12 +229,12 @@
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "17653.73049999999ms"
+        "ev": "17938.589ms"
       },
       {
         "id": "perf.cls",
         "r": "fail",
-        "ev": "0.97"
+        "ev": "1.00"
       },
       {
         "id": "perf.weight",
@@ -471,8 +470,8 @@
     ]
   },
   "score": {
-    "overall": 46,
-    "security": 52,
+    "overall": 49,
+    "security": 62,
     "accessibility": 40,
     "content": 34,
     "gigw": 2,
@@ -481,11 +480,6 @@
   },
   "status": "poor",
   "issues": [
-    {
-      "id": "sec.cert_expiry",
-      "sev": "H",
-      "ev": "29 days left"
-    },
     {
       "id": "sec.mixed_content",
       "sev": "H",
@@ -518,7 +512,7 @@
     {
       "id": "avail.ttfb",
       "sev": "M",
-      "ev": "4156ms"
+      "ev": "3048ms"
     },
     {
       "id": "sec.hsts",
@@ -562,7 +556,7 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "17653.73049999999ms"
+      "ev": "17938.589ms"
     },
     {
       "id": "perf.weight",
@@ -641,7 +635,7 @@
     {
       "id": "perf.cls",
       "sev": "L",
-      "ev": "0.97"
+      "ev": "1.00"
     },
     {
       "id": "perf.images",
@@ -653,6 +647,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-06",
+      "up": true,
+      "score": 49
+    },
     {
       "d": "2026-12-05",
       "up": true,
@@ -1029,5 +1028,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

@@ -35,14 +35,14 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-05T03:30:17.847Z",
-    "run": "1796441349435",
+    "at": "2026-12-06T03:04:29.647Z",
+    "run": "1796526197454",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 46,
+      "performance": 41,
       "accessibility": 67,
       "best_practices": 69,
-      "seo": 77
+      "seo": 69
     },
     "axe": {
       "critical": 7,
@@ -95,8 +95,7 @@
       },
       {
         "id": "avail.ttfb",
-        "r": "warn",
-        "ev": "3236ms"
+        "r": "pass"
       },
       {
         "id": "avail.geo_blocked",
@@ -120,8 +119,7 @@
       },
       {
         "id": "sec.cert_expiry",
-        "r": "warn",
-        "ev": "29 days left"
+        "r": "pass"
       },
       {
         "id": "sec.tls_version",
@@ -224,21 +222,22 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "46/100"
+        "ev": "41/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "22970.91700000001ms"
+        "ev": "23014.072999999997ms"
       },
       {
         "id": "perf.cls",
-        "r": "pass"
+        "r": "fail",
+        "ev": "0.26"
       },
       {
         "id": "perf.weight",
         "r": "fail",
-        "ev": "8.7MB"
+        "ev": "8.1MB"
       },
       {
         "id": "perf.viewport",
@@ -505,21 +504,16 @@
     ]
   },
   "score": {
-    "overall": 46,
-    "security": 42,
+    "overall": 48,
+    "security": 52,
     "accessibility": 30,
     "content": 52,
     "gigw": 36,
-    "performance": 66,
+    "performance": 62,
     "identity": 80
   },
   "status": "poor",
   "issues": [
-    {
-      "id": "sec.cert_expiry",
-      "sev": "H",
-      "ev": "29 days left"
-    },
     {
       "id": "sec.mixed_content",
       "sev": "H",
@@ -544,11 +538,6 @@
       "id": "id.gov_domain",
       "sev": "H",
       "ev": "ksbcdc.com"
-    },
-    {
-      "id": "avail.ttfb",
-      "sev": "M",
-      "ev": "3236ms"
     },
     {
       "id": "sec.hsts",
@@ -597,12 +586,12 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "22970.91700000001ms"
+      "ev": "23014.072999999997ms"
     },
     {
       "id": "perf.weight",
       "sev": "M",
-      "ev": "8.7MB"
+      "ev": "8.1MB"
     },
     {
       "id": "perf.tap_targets",
@@ -665,6 +654,11 @@
       "sev": "L"
     },
     {
+      "id": "perf.cls",
+      "sev": "L",
+      "ev": "0.26"
+    },
+    {
       "id": "perf.images",
       "sev": "L"
     },
@@ -674,6 +668,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-06",
+      "up": true,
+      "score": 48
+    },
     {
       "d": "2026-12-05",
       "up": true,
@@ -1050,5 +1049,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

@@ -35,11 +35,11 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-05T03:19:01.141Z",
-    "run": "1796440604746",
+    "at": "2026-12-06T02:55:50.469Z",
+    "run": "1796525603882",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 61,
+      "performance": 58,
       "accessibility": 74,
       "best_practices": 96,
       "seo": 85
@@ -53,7 +53,7 @@
     "crawl": {
       "pages": 30,
       "pdfs": 6,
-      "broken": 8
+      "broken": 9
     },
     "tech": {
       "cms": null,
@@ -132,7 +132,7 @@
       {
         "id": "sec.mixed_content",
         "r": "fail",
-        "ev": "href=\"http://keralanews.gov.in\""
+        "ev": "href=\"http://www.niyamasabha.org/codes/members.htm\""
       },
       {
         "id": "sec.csp",
@@ -221,12 +221,12 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "61/100"
+        "ev": "58/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "8761.798000000003ms"
+        "ev": "7397.436000000001ms"
       },
       {
         "id": "perf.cls",
@@ -281,7 +281,7 @@
       {
         "id": "content.broken_links",
         "r": "warn",
-        "ev": "2/30 crawled link(s) broken (https://prd.kerala.gov.in/district-offices/ndl, https://prd.kerala.gov.in/sections)"
+        "ev": "3/30 crawled link(s) broken (https://prd.kerala.gov.in/district-offices/wyd, https://prd.kerala.gov.in/district-offices/knr, https://prd.kerala.gov.in/district-offices/kgd)"
       },
       {
         "id": "content.broken_pdfs",
@@ -426,6 +426,20 @@
     },
     "outlinks": [
       {
+        "host": "cditproject.org",
+        "count": 1,
+        "texts": [
+          "മുഖ്യമന്ത്രി"
+        ]
+      },
+      {
+        "host": "niyamasabha.org",
+        "count": 1,
+        "texts": [
+          "നിയമസഭ അംഗങ്ങൾ"
+        ]
+      },
+      {
         "host": "keralanews.gov.in",
         "count": 2,
         "texts": [
@@ -504,7 +518,7 @@
     {
       "id": "sec.mixed_content",
       "sev": "H",
-      "ev": "href=\"http://keralanews.gov.in\""
+      "ev": "href=\"http://www.niyamasabha.org/codes/members.htm\""
     },
     {
       "id": "a11y.axe_critical",
@@ -519,7 +533,7 @@
     {
       "id": "content.broken_links",
       "sev": "H",
-      "ev": "2/30 crawled link(s) broken (https://prd.kerala.gov.in/district-offices/ndl, https://prd.kerala.gov.in/sections)"
+      "ev": "3/30 crawled link(s) broken (https://prd.kerala.gov.in/district-offices/wyd, https://prd.kerala.gov.in/district-offices/knr, https://prd.kerala.gov.in/district-offices/kgd)"
     },
     {
       "id": "a11y.axe_serious",
@@ -560,7 +574,7 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "8761.798000000003ms"
+      "ev": "7397.436000000001ms"
     },
     {
       "id": "perf.weight",
@@ -622,6 +636,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-06",
+      "up": true,
+      "score": 56
+    },
     {
       "d": "2026-12-05",
       "up": true,
@@ -998,5 +1017,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

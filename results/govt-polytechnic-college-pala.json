@@ -38,11 +38,11 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-04T11:06:47.563Z",
-    "run": "1796382325170",
+    "at": "2026-12-06T03:02:00.890Z",
+    "run": "1796526036266",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 56,
+      "performance": 49,
       "accessibility": 80,
       "best_practices": 46,
       "seo": 69
@@ -98,7 +98,8 @@
       },
       {
         "id": "avail.ttfb",
-        "r": "pass"
+        "r": "warn",
+        "ev": "3047ms"
       },
       {
         "id": "avail.geo_blocked",
@@ -225,12 +226,12 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "56/100"
+        "ev": "49/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "13941.241999999998ms"
+        "ev": "13894.021ms"
       },
       {
         "id": "perf.cls",
@@ -239,7 +240,7 @@
       {
         "id": "perf.weight",
         "r": "fail",
-        "ev": "11.9MB"
+        "ev": "12.3MB"
       },
       {
         "id": "perf.viewport",
@@ -389,7 +390,7 @@
       {
         "id": "id.domain_expiry",
         "r": "fail",
-        "ev": "58 days left"
+        "ev": "56 days left"
       },
       {
         "id": "id.www_consistency",
@@ -428,7 +429,7 @@
     "screenshot": {
       "desktop": "govt-polytechnic-college-pala.webp",
       "mobile": "govt-polytechnic-college-pala-m.webp",
-      "phash": "ff006cf9f1fe0000"
+      "phash": "ff3c3c3c3c3c3c3c"
     },
     "outlinks": [
       {
@@ -534,7 +535,12 @@
     {
       "id": "id.domain_expiry",
       "sev": "H",
-      "ev": "58 days left"
+      "ev": "56 days left"
+    },
+    {
+      "id": "avail.ttfb",
+      "sev": "M",
+      "ev": "3047ms"
     },
     {
       "id": "sec.hsts",
@@ -592,12 +598,12 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "13941.241999999998ms"
+      "ev": "13894.021ms"
     },
     {
       "id": "perf.weight",
       "sev": "M",
-      "ev": "11.9MB"
+      "ev": "12.3MB"
     },
     {
       "id": "perf.tap_targets",
@@ -677,6 +683,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-06",
+      "up": true,
+      "score": 41
+    },
     {
       "d": "2026-12-05",
       "up": true,
@@ -1033,5 +1044,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

@@ -35,10 +35,15 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-05T03:31:03.470Z",
-    "run": "1796441418941",
+    "at": "2026-12-06T03:03:21.070Z",
+    "run": "1796526155537",
     "vantage": "gh-us",
-    "lighthouse": null,
+    "lighthouse": {
+      "performance": 40,
+      "accessibility": 86,
+      "best_practices": 88,
+      "seo": 77
+    },
     "axe": {
       "critical": 0,
       "serious": 11,
@@ -208,19 +213,22 @@
       },
       {
         "id": "a11y.lighthouse",
-        "r": "na"
+        "r": "pass",
+        "ev": "86/100"
       },
       {
         "id": "perf.lighthouse",
-        "r": "na"
+        "r": "pass",
+        "ev": "40/100"
       },
       {
         "id": "perf.lcp",
-        "r": "na"
+        "r": "fail",
+        "ev": "27615.8575ms"
       },
       {
         "id": "perf.cls",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "perf.weight",
@@ -233,11 +241,11 @@
       },
       {
         "id": "perf.tap_targets",
-        "r": "na"
+        "r": "fail"
       },
       {
         "id": "perf.images",
-        "r": "na"
+        "r": "fail"
       },
       {
         "id": "content.copyright_year",
@@ -427,7 +435,7 @@
         "host": "deliveringdemand.com",
         "count": 1,
         "texts": [
-          "ബന്ധപ്പെടുക"
+          "വാര്ത്താവിനിമയം"
         ]
       },
       {
@@ -494,12 +502,12 @@
     ]
   },
   "score": {
-    "overall": 58,
+    "overall": 56,
     "security": 48,
     "accessibility": 70,
     "content": 48,
     "gigw": 12,
-    "performance": 95,
+    "performance": 71,
     "identity": 100
   },
   "status": "needs-work",
@@ -558,9 +566,18 @@
       "sev": "M"
     },
     {
+      "id": "perf.lcp",
+      "sev": "M",
+      "ev": "27615.8575ms"
+    },
+    {
       "id": "perf.weight",
       "sev": "M",
       "ev": "5.0MB"
+    },
+    {
+      "id": "perf.tap_targets",
+      "sev": "M"
     },
     {
       "id": "sec.csp",
@@ -632,6 +649,10 @@
       "sev": "L"
     },
     {
+      "id": "perf.images",
+      "sev": "L"
+    },
+    {
       "id": "gigw.emblem",
       "sev": "I"
     },
@@ -642,6 +663,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-06",
+      "up": true,
+      "score": 56
+    },
     {
       "d": "2026-12-05",
       "up": true,
@@ -1018,5 +1044,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

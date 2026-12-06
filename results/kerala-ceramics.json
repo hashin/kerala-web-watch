@@ -35,11 +35,11 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-05T03:03:20.120Z",
-    "run": "1796439723446",
+    "at": "2026-12-06T02:43:34.046Z",
+    "run": "1796524943095",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 41,
+      "performance": 44,
       "accessibility": 78,
       "best_practices": 92,
       "seo": 58
@@ -96,7 +96,7 @@
       {
         "id": "avail.ttfb",
         "r": "warn",
-        "ev": "5128ms"
+        "ev": "3381ms"
       },
       {
         "id": "avail.geo_blocked",
@@ -120,8 +120,7 @@
       },
       {
         "id": "sec.cert_expiry",
-        "r": "warn",
-        "ev": "29 days left"
+        "r": "pass"
       },
       {
         "id": "sec.tls_version",
@@ -224,17 +223,16 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "41/100"
+        "ev": "44/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "24354.5ms"
+        "ev": "40222.71100000001ms"
       },
       {
         "id": "perf.cls",
-        "r": "fail",
-        "ev": "0.29"
+        "r": "pass"
       },
       {
         "id": "perf.weight",
@@ -447,12 +445,12 @@
     ]
   },
   "score": {
-    "overall": 40,
-    "security": 22,
+    "overall": 42,
+    "security": 32,
     "accessibility": 30,
     "content": 52,
     "gigw": 32,
-    "performance": 67,
+    "performance": 71,
     "identity": 72
   },
   "status": "poor",
@@ -460,11 +458,6 @@
     {
       "id": "sec.http_redirect",
       "sev": "H"
-    },
-    {
-      "id": "sec.cert_expiry",
-      "sev": "H",
-      "ev": "29 days left"
     },
     {
       "id": "sec.mixed_content",
@@ -494,7 +487,7 @@
     {
       "id": "avail.ttfb",
       "sev": "M",
-      "ev": "5128ms"
+      "ev": "3381ms"
     },
     {
       "id": "sec.hsts",
@@ -543,7 +536,7 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "24354.5ms"
+      "ev": "40222.71100000001ms"
     },
     {
       "id": "perf.weight",
@@ -615,11 +608,6 @@
       "sev": "L"
     },
     {
-      "id": "perf.cls",
-      "sev": "L",
-      "ev": "0.29"
-    },
-    {
       "id": "perf.images",
       "sev": "L"
     },
@@ -639,6 +627,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-06",
+      "up": true,
+      "score": 42
+    },
     {
       "d": "2026-12-05",
       "up": true,
@@ -975,5 +968,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

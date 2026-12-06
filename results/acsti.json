@@ -35,18 +35,18 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-05T03:18:56.046Z",
-    "run": "1796440694028",
+    "at": "2026-12-06T03:00:41.786Z",
+    "run": "1796525959843",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 52,
+      "performance": 62,
       "accessibility": 77,
       "best_practices": 96,
       "seo": 75
     },
     "axe": {
       "critical": 1,
-      "serious": 27,
+      "serious": 28,
       "moderate": 54,
       "minor": 0
     },
@@ -174,7 +174,7 @@
       {
         "id": "a11y.axe_serious",
         "r": "fail",
-        "ev": "27 serious violation(s)"
+        "ev": "28 serious violation(s)"
       },
       {
         "id": "a11y.axe_moderate_minor",
@@ -221,12 +221,12 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "52/100"
+        "ev": "62/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "10132.3745ms"
+        "ev": "8036.51ms"
       },
       {
         "id": "perf.cls",
@@ -234,7 +234,8 @@
       },
       {
         "id": "perf.weight",
-        "r": "pass"
+        "r": "warn",
+        "ev": "3.8MB"
       },
       {
         "id": "perf.viewport",
@@ -310,7 +311,7 @@
       {
         "id": "content.console_errors",
         "r": "fail",
-        "ev": "3 console error(s): jQuery is not defined"
+        "ev": "4 console error(s): jQuery is not defined"
       },
       {
         "id": "gigw.contact",
@@ -433,7 +434,7 @@
     "accessibility": 40,
     "content": 46,
     "gigw": 12,
-    "performance": 86,
+    "performance": 81,
     "identity": 76
   },
   "status": "poor",
@@ -474,7 +475,7 @@
     {
       "id": "a11y.axe_serious",
       "sev": "M",
-      "ev": "27 serious violation(s)"
+      "ev": "28 serious violation(s)"
     },
     {
       "id": "a11y.alt",
@@ -510,7 +511,12 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "10132.3745ms"
+      "ev": "8036.51ms"
+    },
+    {
+      "id": "perf.weight",
+      "sev": "M",
+      "ev": "3.8MB"
     },
     {
       "id": "sec.csp",
@@ -542,7 +548,7 @@
     {
       "id": "content.console_errors",
       "sev": "L",
-      "ev": "3 console error(s): jQuery is not defined"
+      "ev": "4 console error(s): jQuery is not defined"
     },
     {
       "id": "gigw.feedback",
@@ -592,6 +598,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-06",
+      "up": true,
+      "score": 49
+    },
     {
       "d": "2026-12-05",
       "up": true,
@@ -938,5 +949,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

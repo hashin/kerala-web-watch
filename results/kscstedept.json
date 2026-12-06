@@ -37,11 +37,11 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-05T03:21:28.714Z",
-    "run": "1796440787223",
+    "at": "2026-12-06T02:53:52.548Z",
+    "run": "1796525539177",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 51,
+      "performance": 53,
       "accessibility": 81,
       "best_practices": 88,
       "seo": 77
@@ -98,7 +98,7 @@
       {
         "id": "avail.ttfb",
         "r": "warn",
-        "ev": "4060ms"
+        "ev": "3462ms"
       },
       {
         "id": "avail.geo_blocked",
@@ -122,8 +122,7 @@
       },
       {
         "id": "sec.cert_expiry",
-        "r": "warn",
-        "ev": "29 days left"
+        "r": "pass"
       },
       {
         "id": "sec.tls_version",
@@ -225,12 +224,12 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "51/100"
+        "ev": "53/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "16510.354499999994ms"
+        "ev": "16652.164500000003ms"
       },
       {
         "id": "perf.cls",
@@ -477,8 +476,8 @@
     ]
   },
   "score": {
-    "overall": 52,
-    "security": 42,
+    "overall": 54,
+    "security": 52,
     "accessibility": 50,
     "content": 42,
     "gigw": 40,
@@ -487,11 +486,6 @@
   },
   "status": "needs-work",
   "issues": [
-    {
-      "id": "sec.cert_expiry",
-      "sev": "H",
-      "ev": "29 days left"
-    },
     {
       "id": "sec.mixed_content",
       "sev": "H",
@@ -525,7 +519,7 @@
     {
       "id": "avail.ttfb",
       "sev": "M",
-      "ev": "4060ms"
+      "ev": "3462ms"
     },
     {
       "id": "a11y.axe_serious",
@@ -556,7 +550,7 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "16510.354499999994ms"
+      "ev": "16652.164500000003ms"
     },
     {
       "id": "perf.weight",
@@ -630,6 +624,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-06",
+      "up": true,
+      "score": 54
+    },
     {
       "d": "2026-12-05",
       "up": true,
@@ -1001,5 +1000,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

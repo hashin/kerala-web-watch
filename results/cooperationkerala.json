@@ -35,25 +35,25 @@
     "suspect": true
   },
   "deep": {
-    "at": "2026-12-05T03:09:13.614Z",
-    "run": "1796440046510",
+    "at": "2026-12-06T02:46:34.182Z",
+    "run": "1796525165216",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 41,
-      "accessibility": 81,
-      "best_practices": 73,
-      "seo": 75
+      "performance": 0,
+      "accessibility": 0,
+      "best_practices": 0,
+      "seo": 0
     },
     "axe": {
-      "critical": 2,
-      "serious": 11,
-      "moderate": 4,
+      "critical": 0,
+      "serious": 1,
+      "moderate": 2,
       "minor": 0
     },
     "crawl": {
-      "pages": 30,
-      "pdfs": 12,
-      "broken": 6
+      "pages": 0,
+      "pdfs": 0,
+      "broken": 0
     },
     "tech": {
       "cms": null,
@@ -71,7 +71,8 @@
       },
       {
         "id": "avail.status",
-        "r": "pass"
+        "r": "fail",
+        "ev": "final response was 500"
       },
       {
         "id": "avail.redirect_offsite",
@@ -87,7 +88,8 @@
       },
       {
         "id": "avail.blank",
-        "r": "pass"
+        "r": "fail",
+        "ev": "40 visible characters"
       },
       {
         "id": "avail.under_construction",
@@ -131,16 +133,15 @@
       },
       {
         "id": "sec.mixed_content",
-        "r": "fail",
-        "ev": "href=\"http://gmpg.org/xfn/11\""
+        "r": "pass"
       },
       {
         "id": "sec.csp",
-        "r": "pass"
+        "r": "fail"
       },
       {
         "id": "sec.xfo",
-        "r": "pass"
+        "r": "fail"
       },
       {
         "id": "sec.xcto",
@@ -157,8 +158,7 @@
       },
       {
         "id": "sec.vuln_js",
-        "r": "fail",
-        "ev": "bootstrap 3.3.7, bootstrap 3.4.1"
+        "r": "pass"
       },
       {
         "id": "sec.safe_browsing",
@@ -170,18 +170,17 @@
       },
       {
         "id": "a11y.axe_critical",
-        "r": "fail",
-        "ev": "2 critical violation(s)"
+        "r": "pass"
       },
       {
         "id": "a11y.axe_serious",
         "r": "fail",
-        "ev": "11 serious violation(s)"
+        "ev": "1 serious violation(s)"
       },
       {
         "id": "a11y.axe_moderate_minor",
         "r": "fail",
-        "ev": "4 moderate/minor violation(s)"
+        "ev": "2 moderate/minor violation(s)"
       },
       {
         "id": "a11y.lang",
@@ -193,8 +192,7 @@
       },
       {
         "id": "a11y.contrast",
-        "r": "fail",
-        "ev": "1 low-contrast element(s)"
+        "r": "pass"
       },
       {
         "id": "a11y.headings",
@@ -210,32 +208,29 @@
       },
       {
         "id": "a11y.keyboard",
-        "r": "warn",
-        "ev": "tabindex=\"-1\" alongside outline:none"
+        "r": "pass"
       },
       {
         "id": "a11y.lighthouse",
         "r": "pass",
-        "ev": "81/100"
+        "ev": "0/100"
       },
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "41/100"
+        "ev": "0/100"
       },
       {
         "id": "perf.lcp",
-        "r": "fail",
-        "ev": "223385.30549999973ms"
+        "r": "na"
       },
       {
         "id": "perf.cls",
-        "r": "pass"
+        "r": "na"
       },
       {
         "id": "perf.weight",
-        "r": "fail",
-        "ev": "83.3MB"
+        "r": "pass"
       },
       {
         "id": "perf.viewport",
@@ -268,13 +263,11 @@
       },
       {
         "id": "content.legacy_font",
-        "r": "fail",
-        "ev": "ml-IN"
+        "r": "pass"
       },
       {
         "id": "content.obsolete_tech",
-        "r": "fail",
-        "ev": "<marquee"
+        "r": "pass"
       },
       {
         "id": "content.best_viewed",
@@ -282,22 +275,20 @@
       },
       {
         "id": "content.broken_links",
-        "r": "warn",
-        "ev": "2/30 crawled link(s) broken (https://eofficercs.kerala.gov.in/, http://prism.kerala.gov.in/)"
+        "r": "pass"
       },
       {
         "id": "content.broken_pdfs",
-        "r": "fail",
-        "ev": "4 linked PDF(s) 404: https://cooperation.kerala.gov.in/coop/wp-content/uploads/2018/10/citizen-charter.pdf, https://cooperation.kerala.gov.in/coop/wp-content/uploads/2018/10/coop-directory.pdf, https://cooperation.kerala.gov.in/wp-content/uploads/2019/10/cug.pdf, https://cooperation.kerala.gov.in/coop/wp-content/uploads/2018/10/website_faq_28_03.pdf"
+        "r": "pass"
       },
       {
         "id": "content.broken_images",
-        "r": "fail",
-        "ev": "5 broken image(s)"
+        "r": "pass"
       },
       {
         "id": "content.malayalam",
-        "r": "pass"
+        "r": "fail",
+        "ev": "Malayalam ratio 0.00, no language toggle found"
       },
       {
         "id": "content.title",
@@ -309,16 +300,16 @@
       },
       {
         "id": "content.favicon",
-        "r": "pass"
+        "r": "fail"
       },
       {
         "id": "content.console_errors",
         "r": "fail",
-        "ev": "13 console error(s): Failed to load resource: the server responded with a status of 404 (Not Found)"
+        "ev": "1 console error(s): Failed to load resource: the server responded with a status of 500 (Internal Server Error)"
       },
       {
         "id": "gigw.contact",
-        "r": "pass"
+        "r": "fail"
       },
       {
         "id": "gigw.feedback",
@@ -350,7 +341,7 @@
       },
       {
         "id": "gigw.accessibility_statement",
-        "r": "pass"
+        "r": "fail"
       },
       {
         "id": "gigw.screen_reader",
@@ -378,7 +369,7 @@
       },
       {
         "id": "gigw.emblem",
-        "r": "pass"
+        "r": "warn"
       },
       {
         "id": "id.gov_domain",
@@ -390,7 +381,7 @@
       },
       {
         "id": "id.www_consistency",
-        "r": "pass"
+        "r": "fail"
       },
       {
         "id": "id.robots",
@@ -408,7 +399,7 @@
       },
       {
         "id": "id.canonical",
-        "r": "pass"
+        "r": "fail"
       },
       {
         "id": "id.charset_doctype",
@@ -420,64 +411,32 @@
       },
       {
         "id": "id.third_party",
-        "r": "warn",
-        "ev": "https://www.googletagmanager.com/gtag/js?id=G-L1XGWRVKHS&amp;cx=c&amp;gtm=4e6c21, https://www.googletagmanager.com/gtag/js?id=UA-103783083-39"
+        "r": "pass"
       }
     ],
     "screenshot": {
       "desktop": "cooperationkerala.webp",
       "mobile": "cooperationkerala-m.webp",
-      "phash": "0c6fffbdf9ff2000"
+      "phash": "7e7e380000000000"
     },
-    "outlinks": [
-      {
-        "host": "spark.gov.in",
-        "count": 1,
-        "texts": [
-          "സ്പാർക്"
-        ]
-      },
-      {
-        "host": "facebook.com",
-        "count": 1,
-        "texts": []
-      },
-      {
-        "host": "youtube.com",
-        "count": 1,
-        "texts": []
-      }
-    ]
+    "outlinks": []
   },
-  "score": {
-    "overall": 38,
-    "security": 18,
-    "accessibility": 54,
-    "content": 18,
-    "gigw": 8,
-    "performance": 66,
-    "identity": 92
-  },
-  "status": "poor",
+  "score": null,
+  "status": "broken",
   "issues": [
+    {
+      "id": "avail.status",
+      "sev": "C",
+      "ev": "final response was 500"
+    },
+    {
+      "id": "avail.blank",
+      "sev": "C",
+      "ev": "40 visible characters"
+    },
     {
       "id": "sec.http_redirect",
       "sev": "H"
-    },
-    {
-      "id": "sec.mixed_content",
-      "sev": "H",
-      "ev": "href=\"http://gmpg.org/xfn/11\""
-    },
-    {
-      "id": "sec.vuln_js",
-      "sev": "H",
-      "ev": "bootstrap 3.3.7, bootstrap 3.4.1"
-    },
-    {
-      "id": "a11y.axe_critical",
-      "sev": "H",
-      "ev": "2 critical violation(s)"
     },
     {
       "id": "content.last_updated",
@@ -485,14 +444,8 @@
       "ev": "no \"last updated\" date found"
     },
     {
-      "id": "content.legacy_font",
-      "sev": "H",
-      "ev": "ml-IN"
-    },
-    {
-      "id": "content.broken_links",
-      "sev": "H",
-      "ev": "2/30 crawled link(s) broken (https://eofficercs.kerala.gov.in/, http://prism.kerala.gov.in/)"
+      "id": "gigw.contact",
+      "sev": "H"
     },
     {
       "id": "gigw.rti",
@@ -503,24 +456,18 @@
       "sev": "M"
     },
     {
+      "id": "sec.xfo",
+      "sev": "M"
+    },
+    {
       "id": "a11y.axe_serious",
       "sev": "M",
-      "ev": "11 serious violation(s)"
+      "ev": "1 serious violation(s)"
     },
     {
-      "id": "a11y.contrast",
+      "id": "content.malayalam",
       "sev": "M",
-      "ev": "1 low-contrast element(s)"
-    },
-    {
-      "id": "content.obsolete_tech",
-      "sev": "M",
-      "ev": "<marquee"
-    },
-    {
-      "id": "content.broken_pdfs",
-      "sev": "M",
-      "ev": "4 linked PDF(s) 404: https://cooperation.kerala.gov.in/coop/wp-content/uploads/2018/10/citizen-charter.pdf, https://cooperation.kerala.gov.in/coop/wp-content/uploads/2018/10/coop-directory.pdf, https://cooperation.kerala.gov.in/wp-content/uploads/2019/10/cug.pdf, https://cooperation.kerala.gov.in/coop/wp-content/uploads/2018/10/website_faq_28_03.pdf"
+      "ev": "Malayalam ratio 0.00, no language toggle found"
     },
     {
       "id": "gigw.sitemap",
@@ -528,6 +475,10 @@
     },
     {
       "id": "gigw.privacy",
+      "sev": "M"
+    },
+    {
+      "id": "gigw.accessibility_statement",
       "sev": "M"
     },
     {
@@ -539,18 +490,12 @@
       "sev": "M"
     },
     {
-      "id": "perf.lcp",
-      "sev": "M",
-      "ev": "223385.30549999973ms"
-    },
-    {
-      "id": "perf.weight",
-      "sev": "M",
-      "ev": "83.3MB"
-    },
-    {
       "id": "perf.tap_targets",
       "sev": "M"
+    },
+    {
+      "id": "sec.csp",
+      "sev": "L"
     },
     {
       "id": "sec.xcto",
@@ -568,26 +513,20 @@
     {
       "id": "a11y.axe_moderate_minor",
       "sev": "L",
-      "ev": "4 moderate/minor violation(s)"
-    },
-    {
-      "id": "a11y.keyboard",
-      "sev": "L",
-      "ev": "tabindex=\"-1\" alongside outline:none"
-    },
-    {
-      "id": "content.broken_images",
-      "sev": "L",
-      "ev": "5 broken image(s)"
+      "ev": "2 moderate/minor violation(s)"
     },
     {
       "id": "content.meta_desc",
       "sev": "L"
     },
     {
+      "id": "content.favicon",
+      "sev": "L"
+    },
+    {
       "id": "content.console_errors",
       "sev": "L",
-      "ev": "13 console error(s): Failed to load resource: the server responded with a status of 404 (Not Found)"
+      "ev": "1 console error(s): Failed to load resource: the server responded with a status of 500 (Internal Server Error)"
     },
     {
       "id": "gigw.feedback",
@@ -626,6 +565,10 @@
       "sev": "L"
     },
     {
+      "id": "id.www_consistency",
+      "sev": "L"
+    },
+    {
       "id": "id.robots",
       "sev": "L",
       "ev": "robots.txt returned 404"
@@ -636,12 +579,20 @@
       "ev": "sitemap.xml returned 404"
     },
     {
-      "id": "id.third_party",
-      "sev": "I",
-      "ev": "https://www.googletagmanager.com/gtag/js?id=G-L1XGWRVKHS&amp;cx=c&amp;gtm=4e6c21, https://www.googletagmanager.com/gtag/js?id=UA-103783083-39"
+      "id": "gigw.emblem",
+      "sev": "I"
+    },
+    {
+      "id": "id.canonical",
+      "sev": "I"
     }
   ],
   "history": [
+    {
+      "d": "2026-12-06",
+      "up": false,
+      "score": null
+    },
     {
       "d": "2026-12-05",
       "up": true,
@@ -1018,5 +969,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

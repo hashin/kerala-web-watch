@@ -35,11 +35,11 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-05T03:06:08.511Z",
-    "run": "1796439916226",
+    "at": "2026-12-06T02:42:23.093Z",
+    "run": "1796524862539",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 43,
+      "performance": 42,
       "accessibility": 84,
       "best_practices": 88,
       "seo": 73
@@ -47,7 +47,7 @@
     "axe": {
       "critical": 13,
       "serious": 13,
-      "moderate": 22,
+      "moderate": 19,
       "minor": 0
     },
     "crawl": {
@@ -180,7 +180,7 @@
       {
         "id": "a11y.axe_moderate_minor",
         "r": "fail",
-        "ev": "22 moderate/minor violation(s)"
+        "ev": "19 moderate/minor violation(s)"
       },
       {
         "id": "a11y.lang",
@@ -219,21 +219,22 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "43/100"
+        "ev": "42/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "64449.066999999995ms"
+        "ev": "66394.22099999992ms"
       },
       {
         "id": "perf.cls",
-        "r": "pass"
+        "r": "fail",
+        "ev": "0.28"
       },
       {
         "id": "perf.weight",
         "r": "fail",
-        "ev": "36.8MB"
+        "ev": "54.5MB"
       },
       {
         "id": "perf.viewport",
@@ -287,7 +288,7 @@
       {
         "id": "content.broken_images",
         "r": "fail",
-        "ev": "1 broken image(s)"
+        "ev": "2 broken image(s)"
       },
       {
         "id": "content.malayalam",
@@ -308,7 +309,7 @@
       {
         "id": "content.console_errors",
         "r": "fail",
-        "ev": "6 console error(s): Failed to load resource: the server responded with a status of 404 ()"
+        "ev": "8 console error(s): Failed to load resource: the server responded with a status of 404 ()"
       },
       {
         "id": "gigw.contact",
@@ -352,7 +353,7 @@
       },
       {
         "id": "gigw.help",
-        "r": "pass"
+        "r": "fail"
       },
       {
         "id": "gigw.rti",
@@ -513,12 +514,12 @@
     ]
   },
   "score": {
-    "overall": 66,
+    "overall": 65,
     "security": 56,
     "accessibility": 56,
     "content": 78,
-    "gigw": 68,
-    "performance": 76,
+    "gigw": 64,
+    "performance": 72,
     "identity": 88
   },
   "status": "needs-work",
@@ -564,12 +565,12 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "64449.066999999995ms"
+      "ev": "66394.22099999992ms"
     },
     {
       "id": "perf.weight",
       "sev": "M",
-      "ev": "36.8MB"
+      "ev": "54.5MB"
     },
     {
       "id": "sec.csp",
@@ -578,12 +579,12 @@
     {
       "id": "a11y.axe_moderate_minor",
       "sev": "L",
-      "ev": "22 moderate/minor violation(s)"
+      "ev": "19 moderate/minor violation(s)"
     },
     {
       "id": "content.broken_images",
       "sev": "L",
-      "ev": "1 broken image(s)"
+      "ev": "2 broken image(s)"
     },
     {
       "id": "content.meta_desc",
@@ -592,7 +593,7 @@
     {
       "id": "content.console_errors",
       "sev": "L",
-      "ev": "6 console error(s): Failed to load resource: the server responded with a status of 404 ()"
+      "ev": "8 console error(s): Failed to load resource: the server responded with a status of 404 ()"
     },
     {
       "id": "gigw.feedback",
@@ -603,8 +604,17 @@
       "sev": "L"
     },
     {
+      "id": "gigw.help",
+      "sev": "L"
+    },
+    {
       "id": "gigw.search",
       "sev": "L"
+    },
+    {
+      "id": "perf.cls",
+      "sev": "L",
+      "ev": "0.28"
     },
     {
       "id": "perf.images",
@@ -634,6 +644,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-06",
+      "up": true,
+      "score": 65
+    },
     {
       "d": "2026-12-05",
       "up": true,
@@ -1010,5 +1025,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }
