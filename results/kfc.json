@@ -35,19 +35,19 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-06T02:48:38.774Z",
-    "run": "1796525278570",
+    "at": "2026-12-07T03:00:38.421Z",
+    "run": "1796612395414",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 32,
-      "accessibility": 87,
-      "best_practices": 77,
+      "performance": 95,
+      "accessibility": 90,
+      "best_practices": 100,
       "seo": 85
     },
     "axe": {
       "critical": 0,
-      "serious": 16,
-      "moderate": 6,
+      "serious": 10,
+      "moderate": 4,
       "minor": 0
     },
     "crawl": {
@@ -172,12 +172,12 @@
       {
         "id": "a11y.axe_serious",
         "r": "fail",
-        "ev": "16 serious violation(s)"
+        "ev": "10 serious violation(s)"
       },
       {
         "id": "a11y.axe_moderate_minor",
         "r": "fail",
-        "ev": "6 moderate/minor violation(s)"
+        "ev": "4 moderate/minor violation(s)"
       },
       {
         "id": "a11y.lang",
@@ -213,22 +213,20 @@
       {
         "id": "a11y.lighthouse",
         "r": "pass",
-        "ev": "87/100"
+        "ev": "90/100"
       },
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "32/100"
+        "ev": "95/100"
       },
       {
         "id": "perf.lcp",
-        "r": "fail",
-        "ev": "9815.774999999998ms"
+        "r": "pass"
       },
       {
         "id": "perf.cls",
-        "r": "fail",
-        "ev": "0.60"
+        "r": "pass"
       },
       {
         "id": "perf.weight",
@@ -306,8 +304,7 @@
       },
       {
         "id": "content.console_errors",
-        "r": "fail",
-        "ev": "9 console error(s): requestStorageAccess: Permission denied."
+        "r": "pass"
       },
       {
         "id": "gigw.contact",
@@ -445,14 +442,6 @@
         ]
       },
       {
-        "host": "nextline.in",
-        "count": 2,
-        "texts": [
-          "Help Lines",
-          "Employee Login"
-        ]
-      },
-      {
         "host": "apple.com",
         "count": 1,
         "texts": []
@@ -475,12 +464,12 @@
     ]
   },
   "score": {
-    "overall": 72,
+    "overall": 74,
     "security": 100,
     "accessibility": 70,
-    "content": 56,
+    "content": 60,
     "gigw": 42,
-    "performance": 72,
+    "performance": 86,
     "identity": 80
   },
   "status": "needs-work",
@@ -503,7 +492,7 @@
     {
       "id": "a11y.axe_serious",
       "sev": "M",
-      "ev": "16 serious violation(s)"
+      "ev": "10 serious violation(s)"
     },
     {
       "id": "a11y.contrast",
@@ -523,18 +512,13 @@
       "sev": "M"
     },
     {
-      "id": "perf.lcp",
-      "sev": "M",
-      "ev": "9815.774999999998ms"
-    },
-    {
       "id": "perf.tap_targets",
       "sev": "M"
     },
     {
       "id": "a11y.axe_moderate_minor",
       "sev": "L",
-      "ev": "6 moderate/minor violation(s)"
+      "ev": "4 moderate/minor violation(s)"
     },
     {
       "id": "a11y.headings",
@@ -545,11 +529,6 @@
       "id": "a11y.keyboard",
       "sev": "L",
       "ev": "tabindex=\"-1\" alongside outline:none"
-    },
-    {
-      "id": "content.console_errors",
-      "sev": "L",
-      "ev": "9 console error(s): requestStorageAccess: Permission denied."
     },
     {
       "id": "gigw.feedback",
@@ -580,11 +559,6 @@
       "sev": "L"
     },
     {
-      "id": "perf.cls",
-      "sev": "L",
-      "ev": "0.60"
-    },
-    {
       "id": "perf.images",
       "sev": "L"
     },
@@ -594,6 +568,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-07",
+      "up": true,
+      "score": 74
+    },
     {
       "d": "2026-12-06",
       "up": true,
@@ -975,5 +954,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

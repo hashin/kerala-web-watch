@@ -35,14 +35,14 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-06T03:02:41.903Z",
-    "run": "1796526098295",
+    "at": "2026-12-07T03:07:43.463Z",
+    "run": "1796612804061",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 27,
-      "accessibility": 73,
+      "performance": 42,
+      "accessibility": 77,
       "best_practices": 92,
-      "seo": 75
+      "seo": 83
     },
     "axe": {
       "critical": 10,
@@ -218,21 +218,22 @@
       {
         "id": "a11y.lighthouse",
         "r": "pass",
-        "ev": "73/100"
+        "ev": "77/100"
       },
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "27/100"
+        "ev": "42/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "7059.321000000001ms"
+        "ev": "6705.132000000003ms"
       },
       {
         "id": "perf.cls",
-        "r": "pass"
+        "r": "fail",
+        "ev": "0.26"
       },
       {
         "id": "perf.weight",
@@ -479,7 +480,7 @@
     "accessibility": 20,
     "content": 42,
     "gigw": 26,
-    "performance": 81,
+    "performance": 77,
     "identity": 100
   },
   "status": "poor",
@@ -553,7 +554,7 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "7059.321000000001ms"
+      "ev": "6705.132000000003ms"
     },
     {
       "id": "perf.weight",
@@ -614,6 +615,11 @@
       "sev": "L"
     },
     {
+      "id": "perf.cls",
+      "sev": "L",
+      "ev": "0.26"
+    },
+    {
       "id": "perf.images",
       "sev": "L"
     },
@@ -627,6 +633,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-07",
+      "up": true,
+      "score": 47
+    },
     {
       "d": "2026-12-06",
       "up": true,
@@ -1003,5 +1014,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

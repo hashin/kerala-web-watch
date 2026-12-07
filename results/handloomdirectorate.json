@@ -35,11 +35,11 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-06T02:51:31.441Z",
-    "run": "1796525424642",
+    "at": "2026-12-07T02:59:55.412Z",
+    "run": "1796612321781",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 31,
+      "performance": 30,
       "accessibility": 89,
       "best_practices": 73,
       "seo": 62
@@ -95,7 +95,8 @@
       },
       {
         "id": "avail.ttfb",
-        "r": "pass"
+        "r": "warn",
+        "ev": "4880ms"
       },
       {
         "id": "avail.geo_blocked",
@@ -220,12 +221,12 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "31/100"
+        "ev": "30/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "22696.6685ms"
+        "ev": "31568.633500000004ms"
       },
       {
         "id": "perf.cls",
@@ -235,7 +236,7 @@
       {
         "id": "perf.weight",
         "r": "warn",
-        "ev": "5.9MB"
+        "ev": "6.0MB"
       },
       {
         "id": "perf.viewport",
@@ -502,6 +503,11 @@
       "ev": "2/30 crawled link(s) broken (https://handsum.kerala.gov.in/, https://dhtschemes.kerala.gov.in/)"
     },
     {
+      "id": "avail.ttfb",
+      "sev": "M",
+      "ev": "4880ms"
+    },
+    {
       "id": "sec.hsts",
       "sev": "M"
     },
@@ -543,12 +549,12 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "22696.6685ms"
+      "ev": "31568.633500000004ms"
     },
     {
       "id": "perf.weight",
       "sev": "M",
-      "ev": "5.9MB"
+      "ev": "6.0MB"
     },
     {
       "id": "sec.xcto",
@@ -624,6 +630,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-07",
+      "up": true,
+      "score": 48
+    },
     {
       "d": "2026-12-06",
       "up": true,
@@ -1005,5 +1016,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

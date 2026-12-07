@@ -35,11 +35,11 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-06T02:51:08.134Z",
-    "run": "1796525378362",
+    "at": "2026-12-07T02:58:28.959Z",
+    "run": "1796612248240",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 31,
+      "performance": 33,
       "accessibility": 81,
       "best_practices": 88,
       "seo": 62
@@ -95,8 +95,7 @@
       },
       {
         "id": "avail.ttfb",
-        "r": "warn",
-        "ev": "6290ms"
+        "r": "pass"
       },
       {
         "id": "avail.geo_blocked",
@@ -222,22 +221,22 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "31/100"
+        "ev": "33/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "11310.001999999999ms"
+        "ev": "10932.838ms"
       },
       {
         "id": "perf.cls",
         "r": "fail",
-        "ev": "1.07"
+        "ev": "0.70"
       },
       {
         "id": "perf.weight",
-        "r": "fail",
-        "ev": "13.8MB"
+        "r": "warn",
+        "ev": "7.4MB"
       },
       {
         "id": "perf.viewport",
@@ -313,7 +312,7 @@
       {
         "id": "content.console_errors",
         "r": "fail",
-        "ev": "4 console error(s): Creating a worker from 'blob:https://ksotto.kerala.gov.in/9f3a4ae7-1fde-4f01-a816-ee0e1d166dfe' violates the following Content Security Policy directive: \"child-src 'self' https://www.google.com https://maps.google.com https://www.youtube.com https://www.youtube-nocookie.com\". Note that 'worker-src' was not explicitly set, so 'child-src' is used as a fallback. The action has been blocked."
+        "ev": "2 console error(s): Creating a worker from 'blob:https://ksotto.kerala.gov.in/9bdb8860-3bd3-48e3-b047-a4af228b63c6' violates the following Content Security Policy directive: \"child-src 'self' https://www.google.com https://maps.google.com https://www.youtube.com https://www.youtube-nocookie.com\". Note that 'worker-src' was not explicitly set, so 'child-src' is used as a fallback. The action has been blocked."
       },
       {
         "id": "gigw.contact",
@@ -477,12 +476,12 @@
     ]
   },
   "score": {
-    "overall": 52,
+    "overall": 53,
     "security": 62,
     "accessibility": 40,
     "content": 42,
     "gigw": 22,
-    "performance": 72,
+    "performance": 77,
     "identity": 100
   },
   "status": "needs-work",
@@ -511,11 +510,6 @@
       "id": "content.broken_links",
       "sev": "H",
       "ev": "1/30 crawled link(s) broken (https://www.portal.ksotto.kerala.gov.in/)"
-    },
-    {
-      "id": "avail.ttfb",
-      "sev": "M",
-      "ev": "6290ms"
     },
     {
       "id": "sec.xfo",
@@ -559,12 +553,12 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "11310.001999999999ms"
+      "ev": "10932.838ms"
     },
     {
       "id": "perf.weight",
       "sev": "M",
-      "ev": "13.8MB"
+      "ev": "7.4MB"
     },
     {
       "id": "sec.xcto",
@@ -596,7 +590,7 @@
     {
       "id": "content.console_errors",
       "sev": "L",
-      "ev": "4 console error(s): Creating a worker from 'blob:https://ksotto.kerala.gov.in/9f3a4ae7-1fde-4f01-a816-ee0e1d166dfe' violates the following Content Security Policy directive: \"child-src 'self' https://www.google.com https://maps.google.com https://www.youtube.com https://www.youtube-nocookie.com\". Note that 'worker-src' was not explicitly set, so 'child-src' is used as a fallback. The action has been blocked."
+      "ev": "2 console error(s): Creating a worker from 'blob:https://ksotto.kerala.gov.in/9bdb8860-3bd3-48e3-b047-a4af228b63c6' violates the following Content Security Policy directive: \"child-src 'self' https://www.google.com https://maps.google.com https://www.youtube.com https://www.youtube-nocookie.com\". Note that 'worker-src' was not explicitly set, so 'child-src' is used as a fallback. The action has been blocked."
     },
     {
       "id": "gigw.feedback",
@@ -629,7 +623,7 @@
     {
       "id": "perf.cls",
       "sev": "L",
-      "ev": "1.07"
+      "ev": "0.70"
     },
     {
       "id": "perf.images",
@@ -646,6 +640,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-07",
+      "up": true,
+      "score": 53
+    },
     {
       "d": "2026-12-06",
       "up": true,
@@ -1032,5 +1031,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

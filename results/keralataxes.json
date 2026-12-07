@@ -35,11 +35,11 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-06T02:43:49.835Z",
-    "run": "1796524949956",
+    "at": "2026-12-07T02:51:03.067Z",
+    "run": "1796611783908",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 28,
+      "performance": 30,
       "accessibility": 74,
       "best_practices": 88,
       "seo": 92
@@ -95,7 +95,8 @@
       },
       {
         "id": "avail.ttfb",
-        "r": "pass"
+        "r": "warn",
+        "ev": "3099ms"
       },
       {
         "id": "avail.geo_blocked",
@@ -219,17 +220,17 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "28/100"
+        "ev": "30/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "9450.9485ms"
+        "ev": "8606.691499999999ms"
       },
       {
         "id": "perf.cls",
         "r": "fail",
-        "ev": "0.78"
+        "ev": "0.80"
       },
       {
         "id": "perf.weight",
@@ -311,7 +312,7 @@
       {
         "id": "content.console_errors",
         "r": "fail",
-        "ev": "4 console error(s): Failed to load resource: the server responded with a status of 404 ()"
+        "ev": "4 console error(s): $(...).live is not a function"
       },
       {
         "id": "gigw.contact",
@@ -593,6 +594,11 @@
       "sev": "H"
     },
     {
+      "id": "avail.ttfb",
+      "sev": "M",
+      "ev": "3099ms"
+    },
+    {
       "id": "sec.hsts",
       "sev": "M"
     },
@@ -630,7 +636,7 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "9450.9485ms"
+      "ev": "8606.691499999999ms"
     },
     {
       "id": "perf.weight",
@@ -662,7 +668,7 @@
     {
       "id": "content.console_errors",
       "sev": "L",
-      "ev": "4 console error(s): Failed to load resource: the server responded with a status of 404 ()"
+      "ev": "4 console error(s): $(...).live is not a function"
     },
     {
       "id": "gigw.feedback",
@@ -699,7 +705,7 @@
     {
       "id": "perf.cls",
       "sev": "L",
-      "ev": "0.78"
+      "ev": "0.80"
     },
     {
       "id": "perf.images",
@@ -721,6 +727,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-07",
+      "up": true,
+      "score": 52
+    },
     {
       "d": "2026-12-06",
       "up": true,
@@ -1107,5 +1118,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }
