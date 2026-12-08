@@ -37,11 +37,11 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-07T02:55:23.991Z",
-    "run": "1796612036028",
+    "at": "2026-12-08T07:31:36.192Z",
+    "run": "1796714958374",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 48,
+      "performance": 55,
       "accessibility": 83,
       "best_practices": 92,
       "seo": 77
@@ -55,7 +55,7 @@
     "crawl": {
       "pages": 30,
       "pdfs": 0,
-      "broken": 0
+      "broken": 6
     },
     "tech": {
       "cms": null,
@@ -225,12 +225,12 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "48/100"
+        "ev": "55/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "35676.197750000014ms"
+        "ev": "28007.4315ms"
       },
       {
         "id": "perf.cls",
@@ -285,7 +285,8 @@
       },
       {
         "id": "content.broken_links",
-        "r": "pass"
+        "r": "fail",
+        "ev": "6/30 crawled link(s) broken (https://cdit.kerala.gov.in/fonts/, https://cdit.kerala.gov.in/contact-cdit/, https://cdit.kerala.gov.in/post-1786705042/, ...)"
       },
       {
         "id": "content.broken_pdfs",
@@ -388,7 +389,7 @@
       {
         "id": "id.domain_expiry",
         "r": "fail",
-        "ev": "24 days left"
+        "ev": "23 days left"
       },
       {
         "id": "id.www_consistency",
@@ -505,6 +506,11 @@
       "ev": "ml-state"
     },
     {
+      "id": "content.broken_links",
+      "sev": "H",
+      "ev": "6/30 crawled link(s) broken (https://cdit.kerala.gov.in/fonts/, https://cdit.kerala.gov.in/contact-cdit/, https://cdit.kerala.gov.in/post-1786705042/, ...)"
+    },
+    {
       "id": "id.gov_domain",
       "sev": "H",
       "ev": "cdit.org"
@@ -512,7 +518,7 @@
     {
       "id": "id.domain_expiry",
       "sev": "H",
-      "ev": "24 days left"
+      "ev": "23 days left"
     },
     {
       "id": "a11y.axe_serious",
@@ -553,7 +559,7 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "35676.197750000014ms"
+      "ev": "28007.4315ms"
     },
     {
       "id": "perf.weight",
@@ -1027,5 +1033,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

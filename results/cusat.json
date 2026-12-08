@@ -35,29 +35,29 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-05T03:03:26.697Z",
-    "run": "1796439671814",
+    "at": "2026-12-08T07:16:47.874Z",
+    "run": "1796714106481",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 45,
-      "accessibility": 72,
+      "performance": 12,
+      "accessibility": 68,
       "best_practices": 85,
-      "seo": 73
+      "seo": 67
     },
     "axe": {
       "critical": 15,
       "serious": 48,
-      "moderate": 55,
+      "moderate": 56,
       "minor": 6
     },
     "crawl": {
       "pages": 30,
       "pdfs": 9,
-      "broken": 13
+      "broken": 38
     },
     "tech": {
       "cms": null,
-      "server": "nginx/1.18.0 (Ubuntu)",
+      "server": null,
       "jquery": null
     },
     "checks": [
@@ -67,15 +67,16 @@
       },
       {
         "id": "avail.connect",
-        "r": "pass"
+        "r": "fail",
+        "ev": "connect_fail"
       },
       {
         "id": "avail.status",
-        "r": "pass"
+        "r": "na"
       },
       {
         "id": "avail.redirect_offsite",
-        "r": "pass"
+        "r": "na"
       },
       {
         "id": "avail.parked",
@@ -95,7 +96,7 @@
       },
       {
         "id": "avail.ttfb",
-        "r": "pass"
+        "r": "na"
       },
       {
         "id": "avail.geo_blocked",
@@ -107,7 +108,7 @@
       },
       {
         "id": "sec.https",
-        "r": "pass"
+        "r": "na"
       },
       {
         "id": "sec.http_redirect",
@@ -115,7 +116,8 @@
       },
       {
         "id": "sec.cert_valid",
-        "r": "pass"
+        "r": "fail",
+        "ev": "certificate chain invalid, expired, or hostname mismatch"
       },
       {
         "id": "sec.cert_expiry",
@@ -131,8 +133,7 @@
       },
       {
         "id": "sec.mixed_content",
-        "r": "fail",
-        "ev": "href=\"http://oir.cusat.ac.in\""
+        "r": "na"
       },
       {
         "id": "sec.csp",
@@ -181,7 +182,7 @@
       {
         "id": "a11y.axe_moderate_minor",
         "r": "fail",
-        "ev": "61 moderate/minor violation(s)"
+        "ev": "62 moderate/minor violation(s)"
       },
       {
         "id": "a11y.lang",
@@ -217,26 +218,27 @@
       {
         "id": "a11y.lighthouse",
         "r": "pass",
-        "ev": "72/100"
+        "ev": "68/100"
       },
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "45/100"
+        "ev": "12/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "21757.8525ms"
+        "ev": "38210.0275ms"
       },
       {
         "id": "perf.cls",
-        "r": "pass"
+        "r": "fail",
+        "ev": "0.81"
       },
       {
         "id": "perf.weight",
         "r": "fail",
-        "ev": "14.1MB"
+        "ev": "15.0MB"
       },
       {
         "id": "perf.viewport",
@@ -244,7 +246,7 @@
       },
       {
         "id": "perf.tap_targets",
-        "r": "pass"
+        "r": "fail"
       },
       {
         "id": "perf.images",
@@ -284,11 +286,12 @@
       {
         "id": "content.broken_links",
         "r": "fail",
-        "ev": "13/30 crawled link(s) broken (http://oir.cusat.ac.in/, https://www.cusat.ac.in/student, https://www.cusat.ac.in/faculty, ...)"
+        "ev": "29/30 crawled link(s) broken (https://www.cusat.ac.in/#!, https://www.cusat.ac.in/index#!, http://oir.cusat.ac.in/, ...)"
       },
       {
         "id": "content.broken_pdfs",
-        "r": "pass"
+        "r": "fail",
+        "ev": "9 linked PDF(s) 404: https://www.cusat.ac.in/uploads/FINAL.pdf, https://www.cusat.ac.in/iqac/MASTER_PLAN_AGENDA_2030.pdf, https://www.cusat.ac.in/iqac/CUSAT-IIQA.pdf, https://www.cusat.ac.in/iqac/CUSAT%20Declaration.pdf, https://www.cusat.ac.in/iqac/CUSAT-Atal%20Ranking%202021-Updated%20Report.pdf, https://www.cusat.ac.in/uploads/Etender_procedures.pdf, https://www.cusat.ac.in/uploads/CUSAT-PL(B).SO-78993-2024-1.pdf, https://cusat.ac.in/iqac/MASTER_PLAN_AGENDA_2030.pdf, https://www.cusat.ac.in/uploads/CUSAT_%20IT_Policy.pdf"
       },
       {
         "id": "content.broken_images",
@@ -377,7 +380,7 @@
       },
       {
         "id": "gigw.emblem",
-        "r": "warn"
+        "r": "pass"
       },
       {
         "id": "id.gov_domain",
@@ -389,21 +392,19 @@
       },
       {
         "id": "id.www_consistency",
-        "r": "fail"
+        "r": "na"
       },
       {
         "id": "id.robots",
-        "r": "fail",
-        "ev": "robots.txt returned 404"
+        "r": "na"
       },
       {
         "id": "id.sitemap_xml",
-        "r": "fail",
-        "ev": "sitemap.xml returned 404"
+        "r": "na"
       },
       {
         "id": "id.soft_404",
-        "r": "pass"
+        "r": "na"
       },
       {
         "id": "id.canonical",
@@ -421,7 +422,7 @@
       {
         "id": "id.third_party",
         "r": "warn",
-        "ev": "https://www.googletagmanager.com/gtag/js?id=G-EMZ51MZYMX&amp;cx=c&amp;gtm=4e6c21, https://www.googletagmanager.com/gtag/js?id=UA-107202370-1&amp;cx=c&amp;gtm=4e6c21, https://www.googletagmanager.com/gtag/js?id=G-M9S46V4SPV, https://www.googletagmanager.com/gtag/js?id=G-5H355DLSZT, https://www.googletagmanager.com/gtag/js?id=UA-107202370-1"
+        "ev": "https://www.googletagmanager.com/gtag/js?id=G-EMZ51MZYMX&amp;cx=c&amp;gtm=4e6c70h2, https://www.googletagmanager.com/gtag/js?id=UA-107202370-1&amp;cx=c&amp;gtm=4e6c70h2, https://www.googletagmanager.com/gtag/js?id=G-M9S46V4SPV, https://www.googletagmanager.com/gtag/js?id=G-5H355DLSZT, https://www.googletagmanager.com/gtag/js?id=UA-107202370-1"
       }
     ],
     "screenshot": {
@@ -572,25 +573,22 @@
       }
     ]
   },
-  "score": {
-    "overall": 35,
-    "security": 4,
-    "accessibility": 42,
-    "content": 26,
-    "gigw": 26,
-    "performance": 76,
-    "identity": 84
-  },
+  "score": null,
   "status": "broken",
   "issues": [
     {
-      "id": "sec.http_redirect",
-      "sev": "H"
+      "id": "avail.connect",
+      "sev": "C",
+      "ev": "connect_fail"
     },
     {
-      "id": "sec.mixed_content",
-      "sev": "H",
-      "ev": "href=\"http://oir.cusat.ac.in\""
+      "id": "sec.cert_valid",
+      "sev": "C",
+      "ev": "certificate chain invalid, expired, or hostname mismatch"
+    },
+    {
+      "id": "sec.http_redirect",
+      "sev": "H"
     },
     {
       "id": "sec.vuln_js",
@@ -615,7 +613,7 @@
     {
       "id": "content.broken_links",
       "sev": "H",
-      "ev": "13/30 crawled link(s) broken (http://oir.cusat.ac.in/, https://www.cusat.ac.in/student, https://www.cusat.ac.in/faculty, ...)"
+      "ev": "29/30 crawled link(s) broken (https://www.cusat.ac.in/#!, https://www.cusat.ac.in/index#!, http://oir.cusat.ac.in/, ...)"
     },
     {
       "id": "sec.hsts",
@@ -646,6 +644,11 @@
       "ev": "copyright year 2021"
     },
     {
+      "id": "content.broken_pdfs",
+      "sev": "M",
+      "ev": "9 linked PDF(s) 404: https://www.cusat.ac.in/uploads/FINAL.pdf, https://www.cusat.ac.in/iqac/MASTER_PLAN_AGENDA_2030.pdf, https://www.cusat.ac.in/iqac/CUSAT-IIQA.pdf, https://www.cusat.ac.in/iqac/CUSAT%20Declaration.pdf, https://www.cusat.ac.in/iqac/CUSAT-Atal%20Ranking%202021-Updated%20Report.pdf, https://www.cusat.ac.in/uploads/Etender_procedures.pdf, https://www.cusat.ac.in/uploads/CUSAT-PL(B).SO-78993-2024-1.pdf, https://cusat.ac.in/iqac/MASTER_PLAN_AGENDA_2030.pdf, https://www.cusat.ac.in/uploads/CUSAT_%20IT_Policy.pdf"
+    },
+    {
       "id": "gigw.sitemap",
       "sev": "M"
     },
@@ -668,12 +671,16 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "21757.8525ms"
+      "ev": "38210.0275ms"
     },
     {
       "id": "perf.weight",
       "sev": "M",
-      "ev": "14.1MB"
+      "ev": "15.0MB"
+    },
+    {
+      "id": "perf.tap_targets",
+      "sev": "M"
     },
     {
       "id": "sec.csp",
@@ -695,7 +702,7 @@
     {
       "id": "a11y.axe_moderate_minor",
       "sev": "L",
-      "ev": "61 moderate/minor violation(s)"
+      "ev": "62 moderate/minor violation(s)"
     },
     {
       "id": "a11y.headings",
@@ -732,31 +739,18 @@
       "sev": "L"
     },
     {
+      "id": "perf.cls",
+      "sev": "L",
+      "ev": "0.81"
+    },
+    {
       "id": "perf.images",
       "sev": "L"
-    },
-    {
-      "id": "id.www_consistency",
-      "sev": "L"
-    },
-    {
-      "id": "id.robots",
-      "sev": "L",
-      "ev": "robots.txt returned 404"
-    },
-    {
-      "id": "id.sitemap_xml",
-      "sev": "L",
-      "ev": "sitemap.xml returned 404"
     },
     {
       "id": "id.charset_doctype",
       "sev": "L",
       "ev": "missing HTML5 doctype"
-    },
-    {
-      "id": "gigw.emblem",
-      "sev": "I"
     },
     {
       "id": "id.canonical",
@@ -765,14 +759,14 @@
     {
       "id": "id.third_party",
       "sev": "I",
-      "ev": "https://www.googletagmanager.com/gtag/js?id=G-EMZ51MZYMX&amp;cx=c&amp;gtm=4e6c21, https://www.googletagmanager.com/gtag/js?id=UA-107202370-1&amp;cx=c&amp;gtm=4e6c21, https://www.googletagmanager.com/gtag/js?id=G-M9S46V4SPV, https://www.googletagmanager.com/gtag/js?id=G-5H355DLSZT, https://www.googletagmanager.com/gtag/js?id=UA-107202370-1"
+      "ev": "https://www.googletagmanager.com/gtag/js?id=G-EMZ51MZYMX&amp;cx=c&amp;gtm=4e6c70h2, https://www.googletagmanager.com/gtag/js?id=UA-107202370-1&amp;cx=c&amp;gtm=4e6c70h2, https://www.googletagmanager.com/gtag/js?id=G-M9S46V4SPV, https://www.googletagmanager.com/gtag/js?id=G-5H355DLSZT, https://www.googletagmanager.com/gtag/js?id=UA-107202370-1"
     }
   ],
   "history": [
     {
       "d": "2026-12-08",
       "up": false,
-      "score": 35
+      "score": null
     },
     {
       "d": "2026-12-07",
@@ -1155,5 +1149,5 @@
       "score": 34
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

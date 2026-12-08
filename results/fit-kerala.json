@@ -29,14 +29,14 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-01T10:11:59.623Z",
-    "run": "1796119871470",
+    "at": "2026-12-08T07:17:54.614Z",
+    "run": "1796714203384",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 58,
-      "accessibility": 82,
+      "performance": 56,
+      "accessibility": 81,
       "best_practices": 96,
-      "seo": 82
+      "seo": 75
     },
     "axe": {
       "critical": 1,
@@ -47,11 +47,11 @@
     "crawl": {
       "pages": 28,
       "pdfs": 0,
-      "broken": 5
+      "broken": 8
     },
     "tech": {
       "cms": null,
-      "server": "LiteSpeed",
+      "server": null,
       "jquery": null
     },
     "checks": [
@@ -61,15 +61,16 @@
       },
       {
         "id": "avail.connect",
-        "r": "pass"
+        "r": "fail",
+        "ev": "timeout"
       },
       {
         "id": "avail.status",
-        "r": "pass"
+        "r": "na"
       },
       {
         "id": "avail.redirect_offsite",
-        "r": "pass"
+        "r": "na"
       },
       {
         "id": "avail.parked",
@@ -89,7 +90,7 @@
       },
       {
         "id": "avail.ttfb",
-        "r": "pass"
+        "r": "na"
       },
       {
         "id": "avail.geo_blocked",
@@ -101,23 +102,23 @@
       },
       {
         "id": "sec.https",
-        "r": "pass"
+        "r": "na"
       },
       {
         "id": "sec.http_redirect",
-        "r": "pass"
+        "r": "fail"
       },
       {
         "id": "sec.cert_valid",
-        "r": "pass"
+        "r": "na"
       },
       {
         "id": "sec.cert_expiry",
-        "r": "pass"
+        "r": "na"
       },
       {
         "id": "sec.tls_version",
-        "r": "pass"
+        "r": "na"
       },
       {
         "id": "sec.hsts",
@@ -125,7 +126,7 @@
       },
       {
         "id": "sec.mixed_content",
-        "r": "pass"
+        "r": "na"
       },
       {
         "id": "sec.csp",
@@ -208,17 +209,17 @@
       {
         "id": "a11y.lighthouse",
         "r": "pass",
-        "ev": "82/100"
+        "ev": "81/100"
       },
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "58/100"
+        "ev": "56/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "12192.282ms"
+        "ev": "13735.039500000003ms"
       },
       {
         "id": "perf.cls",
@@ -226,8 +227,8 @@
       },
       {
         "id": "perf.weight",
-        "r": "warn",
-        "ev": "4.3MB"
+        "r": "fail",
+        "ev": "8.6MB"
       },
       {
         "id": "perf.viewport",
@@ -274,7 +275,7 @@
       {
         "id": "content.broken_links",
         "r": "fail",
-        "ev": "5/28 crawled link(s) broken (https://fitkerala.co.in/img/product/hamper2.jpg, https://fitkerala.co.in/img/product/teapoy.jpg, https://fitkerala.co.in/img/product/dressing.jpg, ...)"
+        "ev": "8/28 crawled link(s) broken (https://fitkerala.co.in/index.php, https://fitkerala.co.in/, https://fitkerala.co.in/about.php, ...)"
       },
       {
         "id": "content.broken_pdfs",
@@ -283,7 +284,7 @@
       {
         "id": "content.broken_images",
         "r": "fail",
-        "ev": "5 broken image(s)"
+        "ev": "10 broken image(s)"
       },
       {
         "id": "content.malayalam",
@@ -304,7 +305,7 @@
       {
         "id": "content.console_errors",
         "r": "fail",
-        "ev": "5 console error(s): Failed to load resource: the server responded with a status of 404 ()"
+        "ev": "10 console error(s): Failed to load resource: the server responded with a status of 404 ()"
       },
       {
         "id": "gigw.contact",
@@ -385,17 +386,15 @@
       },
       {
         "id": "id.robots",
-        "r": "fail",
-        "ev": "robots.txt returned 404"
+        "r": "na"
       },
       {
         "id": "id.sitemap_xml",
-        "r": "fail",
-        "ev": "sitemap.xml returned 404"
+        "r": "na"
       },
       {
         "id": "id.soft_404",
-        "r": "pass"
+        "r": "na"
       },
       {
         "id": "id.canonical",
@@ -444,17 +443,18 @@
       }
     ]
   },
-  "score": {
-    "overall": 49,
-    "security": 48,
-    "accessibility": 60,
-    "content": 24,
-    "gigw": 18,
-    "performance": 81,
-    "identity": 72
-  },
-  "status": "poor",
+  "score": null,
+  "status": "down",
   "issues": [
+    {
+      "id": "avail.connect",
+      "sev": "C",
+      "ev": "timeout"
+    },
+    {
+      "id": "sec.http_redirect",
+      "sev": "H"
+    },
     {
       "id": "sec.vuln_js",
       "sev": "H",
@@ -478,7 +478,7 @@
     {
       "id": "content.broken_links",
       "sev": "H",
-      "ev": "5/28 crawled link(s) broken (https://fitkerala.co.in/img/product/hamper2.jpg, https://fitkerala.co.in/img/product/teapoy.jpg, https://fitkerala.co.in/img/product/dressing.jpg, ...)"
+      "ev": "8/28 crawled link(s) broken (https://fitkerala.co.in/index.php, https://fitkerala.co.in/, https://fitkerala.co.in/about.php, ...)"
     },
     {
       "id": "id.gov_domain",
@@ -521,12 +521,12 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "12192.282ms"
+      "ev": "13735.039500000003ms"
     },
     {
       "id": "perf.weight",
       "sev": "M",
-      "ev": "4.3MB"
+      "ev": "8.6MB"
     },
     {
       "id": "sec.csp",
@@ -558,7 +558,7 @@
     {
       "id": "content.broken_images",
       "sev": "L",
-      "ev": "5 broken image(s)"
+      "ev": "10 broken image(s)"
     },
     {
       "id": "content.meta_desc",
@@ -571,7 +571,7 @@
     {
       "id": "content.console_errors",
       "sev": "L",
-      "ev": "5 console error(s): Failed to load resource: the server responded with a status of 404 ()"
+      "ev": "10 console error(s): Failed to load resource: the server responded with a status of 404 ()"
     },
     {
       "id": "gigw.feedback",
@@ -610,16 +610,6 @@
       "sev": "L"
     },
     {
-      "id": "id.robots",
-      "sev": "L",
-      "ev": "robots.txt returned 404"
-    },
-    {
-      "id": "id.sitemap_xml",
-      "sev": "L",
-      "ev": "sitemap.xml returned 404"
-    },
-    {
       "id": "gigw.emblem",
       "sev": "I"
     },
@@ -631,8 +621,8 @@
   "history": [
     {
       "d": "2026-12-08",
-      "up": true,
-      "score": 49
+      "up": false,
+      "score": null
     },
     {
       "d": "2026-12-07",
@@ -975,5 +965,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

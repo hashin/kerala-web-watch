@@ -34,15 +34,660 @@
     "vantage": "gh-us",
     "suspect": false
   },
-  "deep": null,
-  "score": null,
-  "status": "unaudited",
-  "issues": [],
+  "deep": {
+    "at": "2026-12-08T07:29:53.046Z",
+    "run": "1796714943120",
+    "vantage": "gh-us",
+    "lighthouse": {
+      "performance": 14,
+      "accessibility": 92,
+      "best_practices": 69,
+      "seo": 92
+    },
+    "axe": {
+      "critical": 0,
+      "serious": 4,
+      "moderate": 0,
+      "minor": 0
+    },
+    "crawl": {
+      "pages": 30,
+      "pdfs": 2,
+      "broken": 2
+    },
+    "tech": {
+      "cms": null,
+      "server": "Apache",
+      "jquery": "4.0.0"
+    },
+    "checks": [
+      {
+        "id": "avail.dns",
+        "r": "pass"
+      },
+      {
+        "id": "avail.connect",
+        "r": "pass"
+      },
+      {
+        "id": "avail.status",
+        "r": "pass"
+      },
+      {
+        "id": "avail.redirect_offsite",
+        "r": "pass"
+      },
+      {
+        "id": "avail.parked",
+        "r": "pass"
+      },
+      {
+        "id": "avail.default_page",
+        "r": "pass"
+      },
+      {
+        "id": "avail.blank",
+        "r": "pass"
+      },
+      {
+        "id": "avail.under_construction",
+        "r": "pass"
+      },
+      {
+        "id": "avail.ttfb",
+        "r": "pass"
+      },
+      {
+        "id": "avail.geo_blocked",
+        "r": "pass"
+      },
+      {
+        "id": "avail.flapping",
+        "r": "na"
+      },
+      {
+        "id": "sec.https",
+        "r": "pass"
+      },
+      {
+        "id": "sec.http_redirect",
+        "r": "pass"
+      },
+      {
+        "id": "sec.cert_valid",
+        "r": "pass"
+      },
+      {
+        "id": "sec.cert_expiry",
+        "r": "pass"
+      },
+      {
+        "id": "sec.tls_version",
+        "r": "pass"
+      },
+      {
+        "id": "sec.hsts",
+        "r": "pass"
+      },
+      {
+        "id": "sec.mixed_content",
+        "r": "fail",
+        "ev": "href=\"http://ksrec.in/asan\""
+      },
+      {
+        "id": "sec.csp",
+        "r": "pass"
+      },
+      {
+        "id": "sec.xfo",
+        "r": "pass"
+      },
+      {
+        "id": "sec.xcto",
+        "r": "pass"
+      },
+      {
+        "id": "sec.referrer",
+        "r": "pass"
+      },
+      {
+        "id": "sec.server_banner",
+        "r": "pass"
+      },
+      {
+        "id": "sec.vuln_js",
+        "r": "pass"
+      },
+      {
+        "id": "sec.safe_browsing",
+        "r": "na"
+      },
+      {
+        "id": "sec.injected_links",
+        "r": "pass"
+      },
+      {
+        "id": "a11y.axe_critical",
+        "r": "pass"
+      },
+      {
+        "id": "a11y.axe_serious",
+        "r": "fail",
+        "ev": "4 serious violation(s)"
+      },
+      {
+        "id": "a11y.axe_moderate_minor",
+        "r": "pass"
+      },
+      {
+        "id": "a11y.lang",
+        "r": "pass"
+      },
+      {
+        "id": "a11y.alt",
+        "r": "pass"
+      },
+      {
+        "id": "a11y.contrast",
+        "r": "fail",
+        "ev": "4 low-contrast element(s)"
+      },
+      {
+        "id": "a11y.headings",
+        "r": "pass"
+      },
+      {
+        "id": "a11y.labels",
+        "r": "pass"
+      },
+      {
+        "id": "a11y.skip_link",
+        "r": "pass"
+      },
+      {
+        "id": "a11y.keyboard",
+        "r": "warn",
+        "ev": "tabindex=\"-1\" alongside outline:none"
+      },
+      {
+        "id": "a11y.lighthouse",
+        "r": "pass",
+        "ev": "92/100"
+      },
+      {
+        "id": "perf.lighthouse",
+        "r": "pass",
+        "ev": "14/100"
+      },
+      {
+        "id": "perf.lcp",
+        "r": "fail",
+        "ev": "15875.068ms"
+      },
+      {
+        "id": "perf.cls",
+        "r": "fail",
+        "ev": "1.16"
+      },
+      {
+        "id": "perf.weight",
+        "r": "fail",
+        "ev": "11.8MB"
+      },
+      {
+        "id": "perf.viewport",
+        "r": "pass"
+      },
+      {
+        "id": "perf.tap_targets",
+        "r": "pass"
+      },
+      {
+        "id": "perf.images",
+        "r": "fail"
+      },
+      {
+        "id": "content.copyright_year",
+        "r": "pass"
+      },
+      {
+        "id": "content.last_updated",
+        "r": "fail",
+        "ev": "no \"last updated\" date found"
+      },
+      {
+        "id": "content.stale_news",
+        "r": "na"
+      },
+      {
+        "id": "content.placeholder",
+        "r": "pass"
+      },
+      {
+        "id": "content.legacy_font",
+        "r": "fail",
+        "ev": "ml-margin"
+      },
+      {
+        "id": "content.obsolete_tech",
+        "r": "pass"
+      },
+      {
+        "id": "content.best_viewed",
+        "r": "pass"
+      },
+      {
+        "id": "content.broken_links",
+        "r": "pass"
+      },
+      {
+        "id": "content.broken_pdfs",
+        "r": "fail",
+        "ev": "2 linked PDF(s) 404: https://kspcb.kerala.gov.in/assets/uploads/widget/wm_files/malayalam_posters.pdf, https://kspcb.kerala.gov.in/assets/uploads/widget/wm_files/english_posters.pdf"
+      },
+      {
+        "id": "content.broken_images",
+        "r": "pass"
+      },
+      {
+        "id": "content.malayalam",
+        "r": "na"
+      },
+      {
+        "id": "content.title",
+        "r": "pass"
+      },
+      {
+        "id": "content.meta_desc",
+        "r": "pass"
+      },
+      {
+        "id": "content.favicon",
+        "r": "pass"
+      },
+      {
+        "id": "content.console_errors",
+        "r": "fail",
+        "ev": "12 console error(s): Connecting to 'https://stats.g.doubleclick.net/g/collect?v=2&ngs=1&ibt=1&tid=G-9YS1GLTGKC&cid=1219027364.1796714951&gtm=45je6c41v879233354za208zd879233354xf1&rcb=18&aip=1&dma=0&gcd=13l3l3l3l1l1&npa=0&frm=0&tag_exp=115938465~115938469~120213116~120385422~124324574~124324582~124334914~124664543' violates the following Content Security Policy directive: \"default-src 'self' 'unsafe-inline' *.arsofts.com *.arsofts.in keralapcb.glensserver.com code.jquery.com *.googleapis.com *.google.com *.google.co.in *.gstatic.com *.datatables.net *.ckeditor.com *.youtube.com *.facebook.com *.google.com *.googletagmanager.com *.googleapis.com *.google-analytics.com *.jsdelivr.net *.acoem.com *.cloudflare.com\". Note that 'connect-src' was not explicitly set, so 'default-src' is used as a fallback. The action has been blocked."
+      },
+      {
+        "id": "gigw.contact",
+        "r": "pass"
+      },
+      {
+        "id": "gigw.feedback",
+        "r": "fail"
+      },
+      {
+        "id": "gigw.sitemap",
+        "r": "fail"
+      },
+      {
+        "id": "gigw.privacy",
+        "r": "pass"
+      },
+      {
+        "id": "gigw.terms",
+        "r": "fail"
+      },
+      {
+        "id": "gigw.copyright_policy",
+        "r": "fail"
+      },
+      {
+        "id": "gigw.hyperlink_policy",
+        "r": "pass"
+      },
+      {
+        "id": "gigw.disclaimer",
+        "r": "pass"
+      },
+      {
+        "id": "gigw.accessibility_statement",
+        "r": "fail"
+      },
+      {
+        "id": "gigw.screen_reader",
+        "r": "fail"
+      },
+      {
+        "id": "gigw.help",
+        "r": "fail"
+      },
+      {
+        "id": "gigw.rti",
+        "r": "pass"
+      },
+      {
+        "id": "gigw.search",
+        "r": "fail"
+      },
+      {
+        "id": "gigw.ownership",
+        "r": "fail"
+      },
+      {
+        "id": "gigw.last_updated",
+        "r": "fail"
+      },
+      {
+        "id": "gigw.emblem",
+        "r": "pass"
+      },
+      {
+        "id": "id.gov_domain",
+        "r": "pass"
+      },
+      {
+        "id": "id.domain_expiry",
+        "r": "na"
+      },
+      {
+        "id": "id.www_consistency",
+        "r": "na"
+      },
+      {
+        "id": "id.robots",
+        "r": "pass"
+      },
+      {
+        "id": "id.sitemap_xml",
+        "r": "pass"
+      },
+      {
+        "id": "id.soft_404",
+        "r": "pass"
+      },
+      {
+        "id": "id.canonical",
+        "r": "fail"
+      },
+      {
+        "id": "id.charset_doctype",
+        "r": "pass"
+      },
+      {
+        "id": "id.tech",
+        "r": "pass"
+      },
+      {
+        "id": "id.third_party",
+        "r": "warn",
+        "ev": "https://www.googletagmanager.com/gtag/js?id=G-9YS1GLTGKC"
+      }
+    ],
+    "screenshot": {
+      "desktop": "kspcb.webp",
+      "mobile": "kspcb-m.webp",
+      "phash": "ff9900ffe7ff1007"
+    },
+    "outlinks": [
+      {
+        "host": "kmml.com",
+        "count": 1,
+        "texts": [
+          "KMML"
+        ]
+      },
+      {
+        "host": "moef.gov.in",
+        "count": 1,
+        "texts": [
+          "Ministry of Environment and Forests"
+        ]
+      },
+      {
+        "host": "cpcb.gov.in",
+        "count": 3,
+        "texts": [
+          "Central Pollution Control Board",
+          "എസ്‌യുപി പൊതുജന പരാതി പരിഹാര ആപ്പ്",
+          "പിഡബ്ല്യുഎം നിയമങ്ങൾ പ്രകാരം പിഐബിഒകളുടെയും പിഡബ്ല്യുപികളുടെയും രജിസ്ട്രേഷൻ"
+        ]
+      },
+      {
+        "host": "ksrec.in",
+        "count": 5,
+        "texts": [
+          "Sanitation survey connected with River Karamana",
+          "Well water Quality Monitoring in flood affected wells(Wellcare)",
+          "A - SAN"
+        ]
+      },
+      {
+        "host": "keralaenviro.com",
+        "count": 1,
+        "texts": [
+          "Escrow Account of KEIL"
+        ]
+      },
+      {
+        "host": "youtu.be",
+        "count": 1,
+        "texts": []
+      },
+      {
+        "host": "google.com",
+        "count": 5,
+        "texts": [
+          "ട്രാൻസ്പോർട്ടർ ആപ്പ്",
+          "എൻഫോഴ്‌സ്‌മെന്റ് അതോറിറ്റി ആപ്പ്",
+          "Translate"
+        ]
+      },
+      {
+        "host": "keralapcbonline.com",
+        "count": 2,
+        "texts": [
+          "ഓൺലൈൻ സേവനങ്ങൾ",
+          "ഓൺലൈൻ കൺസെന്റ് മാനേജ്മെന്റ് സിസ്റ്റങ്ങൾ"
+        ]
+      },
+      {
+        "host": "cpcbplastic.in",
+        "count": 1,
+        "texts": [
+          "എസ്‌യുപി പാലിക്കുന്നതിനുള്ള സിപിസിബി മോണിറ്ററിംഗ് മൊഡ്യൂൾ"
+        ]
+      },
+      {
+        "host": "eprbatterycpcb.in",
+        "count": 1,
+        "texts": [
+          "ബാറ്ററി WM നിയമങ്ങൾ പ്രകാരം നിർമ്മാതാക്കളുടെയും/നിർമ്മാതാക്കളുടെയും രജിസ്ട്രേഷൻ"
+        ]
+      },
+      {
+        "host": "glensserver.com",
+        "count": 1,
+        "texts": [
+          "ഓൺലൈൻ മോണിറ്ററിംഗ് ഡാറ്റ"
+        ]
+      },
+      {
+        "host": "ksrrc.in",
+        "count": 1,
+        "texts": [
+          "നദി പുനരുജ്ജീവന സമിതി"
+        ]
+      },
+      {
+        "host": "lsgkerala.gov.in",
+        "count": 1,
+        "texts": [
+          "വാർ റൂം എൽഎസ്ജി കേരള"
+        ]
+      },
+      {
+        "host": "geo.nic.in",
+        "count": 1,
+        "texts": [
+          "ദേശീയ അപകടകര മാലിന്യ ട്രാക്കിംഗ് സംവിധാനം (NHWTS)"
+        ]
+      },
+      {
+        "host": "eprtyrescpcb.in",
+        "count": 1,
+        "texts": [
+          "ടയറിന്റെ EPR രജിസ്ട്രേഷൻ"
+        ]
+      },
+      {
+        "host": "eprewastecpcb.in",
+        "count": 1,
+        "texts": [
+          "ഇ-മാലിന്യത്തിനായുള്ള ഇപിആർ രജിസ്ട്രേഷൻ"
+        ]
+      },
+      {
+        "host": "youtube.com",
+        "count": 1,
+        "texts": []
+      },
+      {
+        "host": "digitalindia.gov.in",
+        "count": 1,
+        "texts": []
+      },
+      {
+        "host": "data.gov.in",
+        "count": 1,
+        "texts": []
+      },
+      {
+        "host": "arsofts.com",
+        "count": 1,
+        "texts": [
+          "AR Softs Solutions"
+        ]
+      }
+    ]
+  },
+  "score": {
+    "overall": 69,
+    "security": 80,
+    "accessibility": 78,
+    "content": 46,
+    "gigw": 36,
+    "performance": 72,
+    "identity": 100
+  },
+  "status": "needs-work",
+  "issues": [
+    {
+      "id": "sec.mixed_content",
+      "sev": "H",
+      "ev": "href=\"http://ksrec.in/asan\""
+    },
+    {
+      "id": "content.last_updated",
+      "sev": "H",
+      "ev": "no \"last updated\" date found"
+    },
+    {
+      "id": "content.legacy_font",
+      "sev": "H",
+      "ev": "ml-margin"
+    },
+    {
+      "id": "a11y.axe_serious",
+      "sev": "M",
+      "ev": "4 serious violation(s)"
+    },
+    {
+      "id": "a11y.contrast",
+      "sev": "M",
+      "ev": "4 low-contrast element(s)"
+    },
+    {
+      "id": "content.broken_pdfs",
+      "sev": "M",
+      "ev": "2 linked PDF(s) 404: https://kspcb.kerala.gov.in/assets/uploads/widget/wm_files/malayalam_posters.pdf, https://kspcb.kerala.gov.in/assets/uploads/widget/wm_files/english_posters.pdf"
+    },
+    {
+      "id": "gigw.sitemap",
+      "sev": "M"
+    },
+    {
+      "id": "gigw.accessibility_statement",
+      "sev": "M"
+    },
+    {
+      "id": "gigw.ownership",
+      "sev": "M"
+    },
+    {
+      "id": "gigw.last_updated",
+      "sev": "M"
+    },
+    {
+      "id": "perf.lcp",
+      "sev": "M",
+      "ev": "15875.068ms"
+    },
+    {
+      "id": "perf.weight",
+      "sev": "M",
+      "ev": "11.8MB"
+    },
+    {
+      "id": "a11y.keyboard",
+      "sev": "L",
+      "ev": "tabindex=\"-1\" alongside outline:none"
+    },
+    {
+      "id": "content.console_errors",
+      "sev": "L",
+      "ev": "12 console error(s): Connecting to 'https://stats.g.doubleclick.net/g/collect?v=2&ngs=1&ibt=1&tid=G-9YS1GLTGKC&cid=1219027364.1796714951&gtm=45je6c41v879233354za208zd879233354xf1&rcb=18&aip=1&dma=0&gcd=13l3l3l3l1l1&npa=0&frm=0&tag_exp=115938465~115938469~120213116~120385422~124324574~124324582~124334914~124664543' violates the following Content Security Policy directive: \"default-src 'self' 'unsafe-inline' *.arsofts.com *.arsofts.in keralapcb.glensserver.com code.jquery.com *.googleapis.com *.google.com *.google.co.in *.gstatic.com *.datatables.net *.ckeditor.com *.youtube.com *.facebook.com *.google.com *.googletagmanager.com *.googleapis.com *.google-analytics.com *.jsdelivr.net *.acoem.com *.cloudflare.com\". Note that 'connect-src' was not explicitly set, so 'default-src' is used as a fallback. The action has been blocked."
+    },
+    {
+      "id": "gigw.feedback",
+      "sev": "L"
+    },
+    {
+      "id": "gigw.terms",
+      "sev": "L"
+    },
+    {
+      "id": "gigw.copyright_policy",
+      "sev": "L"
+    },
+    {
+      "id": "gigw.screen_reader",
+      "sev": "L"
+    },
+    {
+      "id": "gigw.help",
+      "sev": "L"
+    },
+    {
+      "id": "gigw.search",
+      "sev": "L"
+    },
+    {
+      "id": "perf.cls",
+      "sev": "L",
+      "ev": "1.16"
+    },
+    {
+      "id": "perf.images",
+      "sev": "L"
+    },
+    {
+      "id": "id.canonical",
+      "sev": "I"
+    },
+    {
+      "id": "id.third_party",
+      "sev": "I",
+      "ev": "https://www.googletagmanager.com/gtag/js?id=G-9YS1GLTGKC"
+    }
+  ],
   "history": [
     {
       "d": "2026-12-08",
       "up": true,
-      "score": null
+      "score": 69
     },
     {
       "d": "2026-12-07",
@@ -425,5 +1070,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

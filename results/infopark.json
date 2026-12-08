@@ -35,30 +35,25 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-07T02:50:37.358Z",
-    "run": "1796611796337",
+    "at": "2026-12-08T07:21:19.295Z",
+    "run": "1796714434799",
     "vantage": "gh-us",
-    "lighthouse": {
-      "performance": 45,
-      "accessibility": 100,
-      "best_practices": 73,
-      "seo": 100
-    },
+    "lighthouse": null,
     "axe": {
       "critical": 0,
       "serious": 0,
-      "moderate": 0,
-      "minor": 0
+      "moderate": 1,
+      "minor": 15
     },
     "crawl": {
       "pages": 30,
       "pdfs": 0,
-      "broken": 0
+      "broken": 1
     },
     "tech": {
       "cms": null,
       "server": "Apache",
-      "jquery": null
+      "jquery": "3.7.1"
     },
     "checks": [
       {
@@ -120,7 +115,7 @@
       {
         "id": "sec.cert_expiry",
         "r": "warn",
-        "ev": "27 days left"
+        "ev": "26 days left"
       },
       {
         "id": "sec.tls_version",
@@ -177,7 +172,8 @@
       },
       {
         "id": "a11y.axe_moderate_minor",
-        "r": "pass"
+        "r": "fail",
+        "ev": "16 moderate/minor violation(s)"
       },
       {
         "id": "a11y.lang",
@@ -210,27 +206,24 @@
       },
       {
         "id": "a11y.lighthouse",
-        "r": "pass",
-        "ev": "100/100"
+        "r": "na"
       },
       {
         "id": "perf.lighthouse",
-        "r": "pass",
-        "ev": "45/100"
+        "r": "na"
       },
       {
         "id": "perf.lcp",
-        "r": "fail",
-        "ev": "9873.552499999998ms"
+        "r": "na"
       },
       {
         "id": "perf.cls",
-        "r": "pass"
+        "r": "na"
       },
       {
         "id": "perf.weight",
         "r": "warn",
-        "ev": "7.8MB"
+        "ev": "5.5MB"
       },
       {
         "id": "perf.viewport",
@@ -238,11 +231,11 @@
       },
       {
         "id": "perf.tap_targets",
-        "r": "pass"
+        "r": "na"
       },
       {
         "id": "perf.images",
-        "r": "fail"
+        "r": "na"
       },
       {
         "id": "content.copyright_year",
@@ -255,7 +248,7 @@
       },
       {
         "id": "content.stale_news",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "content.placeholder",
@@ -276,7 +269,8 @@
       },
       {
         "id": "content.broken_links",
-        "r": "pass"
+        "r": "warn",
+        "ev": "1/30 crawled link(s) broken (https://infopark.in/infopark-company-portal/login)"
       },
       {
         "id": "content.broken_pdfs",
@@ -305,7 +299,7 @@
       {
         "id": "content.console_errors",
         "r": "fail",
-        "ev": "2 console error(s): Access to fetch at 'https://googleads.g.doubleclick.net/pagead/viewthroughconversion/17077454049/?random=1796611800545&amp;cv=11&amp;fst=1796611800545&amp;bg=ffffff&amp;guid=ON&amp;async=1&amp;en=gtag.config&amp;gtm=45be6c21v9220468976za20ozb9198657779zd9198657779xecxf1&amp;gcd=13l3l3l3l1l1&amp;dma=0&amp;tag_exp=115938466~115938469~119404697~120213116~120385423~123322201~124324574~124324582~124689245&amp;u_w=1280&amp;u_h=800&amp;url=https%3A%2F%2Finfopark.in%2F&amp;rcb=16&amp;frm=0&amp;tiba=Infoparks%20Kerala%20%E2%80%93%20Leading%20IT%20Park%20%7C%20Innovative%20IT%20Hub&amp;hn=www.googleadservices.com&amp;npa=0&amp;pscdl=noapi&amp;auid=1070393662.1796611801&amp;uaa=x86&amp;uab=64&amp;uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&amp;uamb=0&amp;uam=&amp;uap=Windows&amp;uapv=&amp;uaw=0&amp;data=event%3Dgtag.config&amp;ept=9&amp;rfmt=3&amp;fmt=4' from origin 'https://infopark.in' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource."
+        "ev": "2 console error(s): Access to fetch at 'https://googleads.g.doubleclick.net/pagead/viewthroughconversion/17077454049/?random=1796714442545&amp;cv=11&amp;fst=1796714442545&amp;bg=ffffff&amp;guid=ON&amp;async=1&amp;en=gtag.config&amp;gtm=45be6c41v9220468976za20ozb9198657779zd9198657779xecxf1&amp;gcd=13l3l3l3l1l1&amp;dma=0&amp;tag_exp=115938465~115938468~117776796~118131809~120213116~120385423~123322203~124324574~124324582~124664542~124689244&amp;u_w=1280&amp;u_h=800&amp;url=https%3A%2F%2Finfopark.in%2F&amp;rcb=10&amp;frm=0&amp;tiba=Infoparks%20Kerala%20%E2%80%93%20Leading%20IT%20Park%20%7C%20Innovative%20IT%20Hub&amp;hn=www.googleadservices.com&amp;npa=0&amp;pscdl=noapi&amp;auid=396209628.1796714443&amp;uaa=x86&amp;uab=64&amp;uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&amp;uamb=0&amp;uam=&amp;uap=Windows&amp;uapv=&amp;uaw=0&amp;data=event%3Dgtag.config&amp;ept=9&amp;rfmt=3&amp;fmt=4' from origin 'https://infopark.in' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource."
       },
       {
         "id": "gigw.contact",
@@ -321,11 +315,11 @@
       },
       {
         "id": "gigw.privacy",
-        "r": "fail"
+        "r": "pass"
       },
       {
         "id": "gigw.terms",
-        "r": "fail"
+        "r": "pass"
       },
       {
         "id": "gigw.copyright_policy",
@@ -357,7 +351,7 @@
       },
       {
         "id": "gigw.search",
-        "r": "pass"
+        "r": "fail"
       },
       {
         "id": "gigw.ownership",
@@ -411,29 +405,30 @@
       {
         "id": "id.third_party",
         "r": "warn",
-        "ev": "https://www.googletagmanager.com/gtag/js?id=AW-17077454049&amp;cx=c&amp;gtm=4e6c21, https://www.googletagmanager.com/gtag/js?id=G-BD52Y650YK&amp;cx=c&amp;gtm=4e6c21, https://www.googletagmanager.com/gtm.js?id=GTM-PP5RJD7X, https://googleads.g.doubleclick.net/pagead/viewthroughconversion/17077454049/?random=1796611800545&amp;cv=11&amp;fst=1796611800545&amp;bg=ffffff&amp;guid=ON&amp;async=1&amp;en=gtag.config&amp;gtm=45be6c21v9220468976za20ozb9198657779zd9198657779xecxf1&amp;gcd=13l3l3l3l1l1&amp;dma=0&amp;tag_exp=115938466~115938469~119404697~120213116~120385423~123322201~124324574~124324582~124689245&amp;u_w=1280&amp;u_h=800&amp;url=https%3A%2F%2Finfopark.in%2F&amp;rcb=16&amp;frm=0&amp;tiba=Infoparks%20Kerala%20%E2%80%93%20Leading%20IT%20Park%20%7C%20Innovative%20IT%20Hub&amp;hn=www.googleadservices.com&amp;npa=0&amp;pscdl=noapi&amp;auid=1070393662.1796611801&amp;uaa=x86&amp;uab=64&amp;uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&amp;uamb=0&amp;uam=&amp;uap=Windows&amp;uapv=&amp;uaw=0&amp;data=event%3Dgtag.config&amp;ept=9&amp;rfmt=3&amp;fmt=4"
+        "ev": "https://www.googletagmanager.com/gtag/js?id=AW-17077454049&amp;cx=c&amp;gtm=4e6c41, https://www.googletagmanager.com/gtag/js?id=G-BD52Y650YK&amp;cx=c&amp;gtm=4e6c41, https://www.googletagmanager.com/gtm.js?id=GTM-PP5RJD7X, https://googleads.g.doubleclick.net/pagead/viewthroughconversion/17077454049/?random=1796714442545&amp;cv=11&amp;fst=1796714442545&amp;bg=ffffff&amp;guid=ON&amp;async=1&amp;en=gtag.config&amp;gtm=45be6c41v9220468976za20ozb9198657779zd9198657779xecxf1&amp;gcd=13l3l3l3l1l1&amp;dma=0&amp;tag_exp=115938465~115938468~117776796~118131809~120213116~120385423~123322203~124324574~124324582~124664542~124689244&amp;u_w=1280&amp;u_h=800&amp;url=https%3A%2F%2Finfopark.in%2F&amp;rcb=10&amp;frm=0&amp;tiba=Infoparks%20Kerala%20%E2%80%93%20Leading%20IT%20Park%20%7C%20Innovative%20IT%20Hub&amp;hn=www.googleadservices.com&amp;npa=0&amp;pscdl=noapi&amp;auid=396209628.1796714443&amp;uaa=x86&amp;uab=64&amp;uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&amp;uamb=0&amp;uam=&amp;uap=Windows&amp;uapv=&amp;uaw=0&amp;data=event%3Dgtag.config&amp;ept=9&amp;rfmt=3&amp;fmt=4"
       }
     ],
     "screenshot": {
       "desktop": "infopark.webp",
       "mobile": "infopark-m.webp",
-      "phash": "ffece060fcfff0f0"
+      "phash": "ffffff00000080fb"
     },
     "outlinks": [
       {
+        "host": "goo.gl",
+        "count": 5,
+        "texts": [
+          "Get Directions"
+        ]
+      },
+      {
         "host": "instagram.com",
         "count": 5,
-        "texts": []
-      },
-      {
-        "host": "goo.gl",
-        "count": 4,
-        "texts": []
-      },
-      {
-        "host": "calpinetech.com",
-        "count": 1,
-        "texts": []
+        "texts": [
+          "​🎶 DECODE IS BACK AT INFOPARK! 🎶\n\nThis December, Infopark and Mathrubhumi...\n                                            \n\n                                            \n                                                4 days ago",
+          "A campus that supports business growth through modern infrastructure, a col...\n                                            \n                \n                                            \n                                                6 days ago",
+          "One careless click can compromise your entire digital world!\n\nOn National C...\n                                            \n\n                                            \n                                                1 week ago"
+        ]
       },
       {
         "host": "facebook.com",
@@ -441,7 +436,7 @@
         "texts": []
       },
       {
-        "host": "linkedin.com",
+        "host": "youtube.com",
         "count": 1,
         "texts": []
       },
@@ -451,19 +446,26 @@
         "texts": []
       },
       {
-        "host": "youtube.com",
+        "host": "linkedin.com",
         "count": 1,
         "texts": []
+      },
+      {
+        "host": "srvinfotech.com",
+        "count": 1,
+        "texts": [
+          "SRV InfoTech"
+        ]
       }
     ]
   },
   "score": {
-    "overall": 68,
+    "overall": 69,
     "security": 62,
-    "accessibility": 98,
-    "content": 56,
-    "gigw": 26,
-    "performance": 81,
+    "accessibility": 94,
+    "content": 46,
+    "gigw": 36,
+    "performance": 95,
     "identity": 80
   },
   "status": "needs-work",
@@ -471,7 +473,7 @@
     {
       "id": "sec.cert_expiry",
       "sev": "H",
-      "ev": "27 days left"
+      "ev": "26 days left"
     },
     {
       "id": "sec.mixed_content",
@@ -489,16 +491,17 @@
       "ev": "Mathrubhumi"
     },
     {
+      "id": "content.broken_links",
+      "sev": "H",
+      "ev": "1/30 crawled link(s) broken (https://infopark.in/infopark-company-portal/login)"
+    },
+    {
       "id": "id.gov_domain",
       "sev": "H",
       "ev": "infopark.in"
     },
     {
       "id": "gigw.sitemap",
-      "sev": "M"
-    },
-    {
-      "id": "gigw.privacy",
       "sev": "M"
     },
     {
@@ -514,14 +517,9 @@
       "sev": "M"
     },
     {
-      "id": "perf.lcp",
-      "sev": "M",
-      "ev": "9873.552499999998ms"
-    },
-    {
       "id": "perf.weight",
       "sev": "M",
-      "ev": "7.8MB"
+      "ev": "5.5MB"
     },
     {
       "id": "sec.csp",
@@ -532,6 +530,11 @@
       "sev": "L"
     },
     {
+      "id": "a11y.axe_moderate_minor",
+      "sev": "L",
+      "ev": "16 moderate/minor violation(s)"
+    },
+    {
       "id": "a11y.keyboard",
       "sev": "L",
       "ev": "tabindex=\"-1\" alongside outline:none"
@@ -539,11 +542,7 @@
     {
       "id": "content.console_errors",
       "sev": "L",
-      "ev": "2 console error(s): Access to fetch at 'https://googleads.g.doubleclick.net/pagead/viewthroughconversion/17077454049/?random=1796611800545&amp;cv=11&amp;fst=1796611800545&amp;bg=ffffff&amp;guid=ON&amp;async=1&amp;en=gtag.config&amp;gtm=45be6c21v9220468976za20ozb9198657779zd9198657779xecxf1&amp;gcd=13l3l3l3l1l1&amp;dma=0&amp;tag_exp=115938466~115938469~119404697~120213116~120385423~123322201~124324574~124324582~124689245&amp;u_w=1280&amp;u_h=800&amp;url=https%3A%2F%2Finfopark.in%2F&amp;rcb=16&amp;frm=0&amp;tiba=Infoparks%20Kerala%20%E2%80%93%20Leading%20IT%20Park%20%7C%20Innovative%20IT%20Hub&amp;hn=www.googleadservices.com&amp;npa=0&amp;pscdl=noapi&amp;auid=1070393662.1796611801&amp;uaa=x86&amp;uab=64&amp;uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&amp;uamb=0&amp;uam=&amp;uap=Windows&amp;uapv=&amp;uaw=0&amp;data=event%3Dgtag.config&amp;ept=9&amp;rfmt=3&amp;fmt=4' from origin 'https://infopark.in' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource."
-    },
-    {
-      "id": "gigw.terms",
-      "sev": "L"
+      "ev": "2 console error(s): Access to fetch at 'https://googleads.g.doubleclick.net/pagead/viewthroughconversion/17077454049/?random=1796714442545&amp;cv=11&amp;fst=1796714442545&amp;bg=ffffff&amp;guid=ON&amp;async=1&amp;en=gtag.config&amp;gtm=45be6c41v9220468976za20ozb9198657779zd9198657779xecxf1&amp;gcd=13l3l3l3l1l1&amp;dma=0&amp;tag_exp=115938465~115938468~117776796~118131809~120213116~120385423~123322203~124324574~124324582~124664542~124689244&amp;u_w=1280&amp;u_h=800&amp;url=https%3A%2F%2Finfopark.in%2F&amp;rcb=10&amp;frm=0&amp;tiba=Infoparks%20Kerala%20%E2%80%93%20Leading%20IT%20Park%20%7C%20Innovative%20IT%20Hub&amp;hn=www.googleadservices.com&amp;npa=0&amp;pscdl=noapi&amp;auid=396209628.1796714443&amp;uaa=x86&amp;uab=64&amp;uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&amp;uamb=0&amp;uam=&amp;uap=Windows&amp;uapv=&amp;uaw=0&amp;data=event%3Dgtag.config&amp;ept=9&amp;rfmt=3&amp;fmt=4' from origin 'https://infopark.in' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource."
     },
     {
       "id": "gigw.copyright_policy",
@@ -566,7 +565,7 @@
       "sev": "L"
     },
     {
-      "id": "perf.images",
+      "id": "gigw.search",
       "sev": "L"
     },
     {
@@ -576,14 +575,14 @@
     {
       "id": "id.third_party",
       "sev": "I",
-      "ev": "https://www.googletagmanager.com/gtag/js?id=AW-17077454049&amp;cx=c&amp;gtm=4e6c21, https://www.googletagmanager.com/gtag/js?id=G-BD52Y650YK&amp;cx=c&amp;gtm=4e6c21, https://www.googletagmanager.com/gtm.js?id=GTM-PP5RJD7X, https://googleads.g.doubleclick.net/pagead/viewthroughconversion/17077454049/?random=1796611800545&amp;cv=11&amp;fst=1796611800545&amp;bg=ffffff&amp;guid=ON&amp;async=1&amp;en=gtag.config&amp;gtm=45be6c21v9220468976za20ozb9198657779zd9198657779xecxf1&amp;gcd=13l3l3l3l1l1&amp;dma=0&amp;tag_exp=115938466~115938469~119404697~120213116~120385423~123322201~124324574~124324582~124689245&amp;u_w=1280&amp;u_h=800&amp;url=https%3A%2F%2Finfopark.in%2F&amp;rcb=16&amp;frm=0&amp;tiba=Infoparks%20Kerala%20%E2%80%93%20Leading%20IT%20Park%20%7C%20Innovative%20IT%20Hub&amp;hn=www.googleadservices.com&amp;npa=0&amp;pscdl=noapi&amp;auid=1070393662.1796611801&amp;uaa=x86&amp;uab=64&amp;uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&amp;uamb=0&amp;uam=&amp;uap=Windows&amp;uapv=&amp;uaw=0&amp;data=event%3Dgtag.config&amp;ept=9&amp;rfmt=3&amp;fmt=4"
+      "ev": "https://www.googletagmanager.com/gtag/js?id=AW-17077454049&amp;cx=c&amp;gtm=4e6c41, https://www.googletagmanager.com/gtag/js?id=G-BD52Y650YK&amp;cx=c&amp;gtm=4e6c41, https://www.googletagmanager.com/gtm.js?id=GTM-PP5RJD7X, https://googleads.g.doubleclick.net/pagead/viewthroughconversion/17077454049/?random=1796714442545&amp;cv=11&amp;fst=1796714442545&amp;bg=ffffff&amp;guid=ON&amp;async=1&amp;en=gtag.config&amp;gtm=45be6c41v9220468976za20ozb9198657779zd9198657779xecxf1&amp;gcd=13l3l3l3l1l1&amp;dma=0&amp;tag_exp=115938465~115938468~117776796~118131809~120213116~120385423~123322203~124324574~124324582~124664542~124689244&amp;u_w=1280&amp;u_h=800&amp;url=https%3A%2F%2Finfopark.in%2F&amp;rcb=10&amp;frm=0&amp;tiba=Infoparks%20Kerala%20%E2%80%93%20Leading%20IT%20Park%20%7C%20Innovative%20IT%20Hub&amp;hn=www.googleadservices.com&amp;npa=0&amp;pscdl=noapi&amp;auid=396209628.1796714443&amp;uaa=x86&amp;uab=64&amp;uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&amp;uamb=0&amp;uam=&amp;uap=Windows&amp;uapv=&amp;uaw=0&amp;data=event%3Dgtag.config&amp;ept=9&amp;rfmt=3&amp;fmt=4"
     }
   ],
   "history": [
     {
       "d": "2026-12-08",
       "up": true,
-      "score": 68
+      "score": 69
     },
     {
       "d": "2026-12-07",
@@ -971,5 +970,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

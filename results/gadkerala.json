@@ -35,28 +35,28 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-06T02:48:38.171Z",
-    "run": "1796525290319",
+    "at": "2026-12-08T07:26:47.186Z",
+    "run": "1796714745943",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 0,
-      "accessibility": 0,
-      "best_practices": 0,
-      "seo": 0
+      "performance": 66,
+      "accessibility": 86,
+      "best_practices": 69,
+      "seo": 75
     },
     "axe": {
-      "critical": 0,
-      "serious": 2,
-      "moderate": 2,
+      "critical": 6,
+      "serious": 12,
+      "moderate": 19,
       "minor": 0
     },
     "crawl": {
-      "pages": 0,
-      "pdfs": 0,
-      "broken": 0
+      "pages": 30,
+      "pdfs": 20,
+      "broken": 1
     },
     "tech": {
-      "cms": null,
+      "cms": "Drupal 8",
       "server": "Apache/2.4.54 (Debian)",
       "jquery": null
     },
@@ -71,8 +71,7 @@
       },
       {
         "id": "avail.status",
-        "r": "fail",
-        "ev": "final response was 500"
+        "r": "pass"
       },
       {
         "id": "avail.redirect_offsite",
@@ -88,8 +87,7 @@
       },
       {
         "id": "avail.blank",
-        "r": "fail",
-        "ev": "69 visible characters"
+        "r": "pass"
       },
       {
         "id": "avail.under_construction",
@@ -113,7 +111,7 @@
       },
       {
         "id": "sec.http_redirect",
-        "r": "fail"
+        "r": "pass"
       },
       {
         "id": "sec.cert_valid",
@@ -133,7 +131,8 @@
       },
       {
         "id": "sec.mixed_content",
-        "r": "pass"
+        "r": "fail",
+        "ev": "href=\"http://fonts.googleapis.com/css?family=Armata\""
       },
       {
         "id": "sec.csp",
@@ -141,7 +140,7 @@
       },
       {
         "id": "sec.xfo",
-        "r": "fail"
+        "r": "pass"
       },
       {
         "id": "sec.xcto",
@@ -158,7 +157,8 @@
       },
       {
         "id": "sec.vuln_js",
-        "r": "pass"
+        "r": "fail",
+        "ev": "jquery 3.2.1, jquery-ui 1.12.1, chart.js 2.8.0"
       },
       {
         "id": "sec.safe_browsing",
@@ -170,17 +170,18 @@
       },
       {
         "id": "a11y.axe_critical",
-        "r": "pass"
+        "r": "fail",
+        "ev": "6 critical violation(s)"
       },
       {
         "id": "a11y.axe_serious",
         "r": "fail",
-        "ev": "2 serious violation(s)"
+        "ev": "12 serious violation(s)"
       },
       {
         "id": "a11y.axe_moderate_minor",
         "r": "fail",
-        "ev": "2 moderate/minor violation(s)"
+        "ev": "19 moderate/minor violation(s)"
       },
       {
         "id": "a11y.lang",
@@ -188,16 +189,18 @@
       },
       {
         "id": "a11y.alt",
-        "r": "pass"
+        "r": "fail",
+        "ev": "6 image(s) missing alt text"
       },
       {
         "id": "a11y.contrast",
-        "r": "pass"
+        "r": "fail",
+        "ev": "5 low-contrast element(s)"
       },
       {
         "id": "a11y.headings",
         "r": "fail",
-        "ev": "no <h1>"
+        "ev": "heading levels skipped"
       },
       {
         "id": "a11y.labels",
@@ -214,20 +217,21 @@
       {
         "id": "a11y.lighthouse",
         "r": "pass",
-        "ev": "0/100"
+        "ev": "86/100"
       },
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "0/100"
+        "ev": "66/100"
       },
       {
         "id": "perf.lcp",
-        "r": "na"
+        "r": "fail",
+        "ev": "5110.617499999999ms"
       },
       {
         "id": "perf.cls",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "perf.weight",
@@ -235,11 +239,11 @@
       },
       {
         "id": "perf.viewport",
-        "r": "fail"
+        "r": "pass"
       },
       {
         "id": "perf.tap_targets",
-        "r": "fail"
+        "r": "pass"
       },
       {
         "id": "perf.images",
@@ -280,7 +284,8 @@
       },
       {
         "id": "content.broken_pdfs",
-        "r": "pass"
+        "r": "fail",
+        "ev": "1 linked PDF(s) 404: https://gad.kerala.gov.in/sites/default/files/inline-files/District-Police-Chiefs-in-Kerala.pdf"
       },
       {
         "id": "content.broken_images",
@@ -288,13 +293,11 @@
       },
       {
         "id": "content.malayalam",
-        "r": "fail",
-        "ev": "Malayalam ratio 0.00, no language toggle found"
+        "r": "pass"
       },
       {
         "id": "content.title",
-        "r": "fail",
-        "ev": "missing <title>"
+        "r": "pass"
       },
       {
         "id": "content.meta_desc",
@@ -302,16 +305,16 @@
       },
       {
         "id": "content.favicon",
-        "r": "fail"
+        "r": "pass"
       },
       {
         "id": "content.console_errors",
         "r": "fail",
-        "ev": "1 console error(s): Failed to load resource: the server responded with a status of 500 (500 Service unavailable (with message))"
+        "ev": "10 console error(s): Mixed Content: The page at 'https://gad.kerala.gov.in/' was loaded over HTTPS, but requested an insecure stylesheet 'http://fonts.googleapis.com/css?family=Armata'. This request has been blocked; the content must be served over HTTPS."
       },
       {
         "id": "gigw.contact",
-        "r": "fail"
+        "r": "pass"
       },
       {
         "id": "gigw.feedback",
@@ -323,7 +326,7 @@
       },
       {
         "id": "gigw.privacy",
-        "r": "fail"
+        "r": "pass"
       },
       {
         "id": "gigw.terms",
@@ -339,11 +342,11 @@
       },
       {
         "id": "gigw.disclaimer",
-        "r": "fail"
+        "r": "pass"
       },
       {
         "id": "gigw.accessibility_statement",
-        "r": "fail"
+        "r": "pass"
       },
       {
         "id": "gigw.screen_reader",
@@ -355,11 +358,11 @@
       },
       {
         "id": "gigw.rti",
-        "r": "fail"
+        "r": "pass"
       },
       {
         "id": "gigw.search",
-        "r": "fail"
+        "r": "pass"
       },
       {
         "id": "gigw.ownership",
@@ -392,7 +395,7 @@
       {
         "id": "id.sitemap_xml",
         "r": "fail",
-        "ev": "sitemap.xml returned 500"
+        "ev": "sitemap.xml returned 404"
       },
       {
         "id": "id.soft_404",
@@ -404,41 +407,66 @@
       },
       {
         "id": "id.charset_doctype",
-        "r": "fail",
-        "ev": "missing HTML5 doctype"
+        "r": "pass"
       },
       {
         "id": "id.tech",
-        "r": "pass"
+        "r": "warn",
+        "ev": "Drupal 8 (unsupported major version)"
       },
       {
         "id": "id.third_party",
-        "r": "pass"
+        "r": "warn",
+        "ev": "https://www.googletagmanager.com/gtag/js?id=G-HV9ZZZJM47&amp;cx=c&amp;_slc=1, https://www.google-analytics.com/analytics.js"
       }
     ],
     "screenshot": {
       "desktop": "gadkerala.webp",
       "mobile": "gadkerala-m.webp",
-      "phash": "1fffffffffffffff"
+      "phash": "fffffffa0000ffa5"
     },
-    "outlinks": []
+    "outlinks": [
+      {
+        "host": "keralabattlescovid.in",
+        "count": 1,
+        "texts": [
+          "കോവിഡ് പ്രതിരോധം"
+        ]
+      },
+      {
+        "host": "india.gov.in",
+        "count": 1,
+        "texts": [
+          "ഇന്ത്യ ഗവണ്‍മെന്റ്"
+        ]
+      }
+    ]
   },
-  "score": null,
-  "status": "down",
+  "score": {
+    "overall": 54,
+    "security": 38,
+    "accessibility": 42,
+    "content": 62,
+    "gigw": 46,
+    "performance": 86,
+    "identity": 91
+  },
+  "status": "needs-work",
   "issues": [
     {
-      "id": "avail.status",
-      "sev": "C",
-      "ev": "final response was 500"
+      "id": "sec.mixed_content",
+      "sev": "H",
+      "ev": "href=\"http://fonts.googleapis.com/css?family=Armata\""
     },
     {
-      "id": "avail.blank",
-      "sev": "C",
-      "ev": "69 visible characters"
+      "id": "sec.vuln_js",
+      "sev": "H",
+      "ev": "jquery 3.2.1, jquery-ui 1.12.1, chart.js 2.8.0"
     },
     {
-      "id": "sec.http_redirect",
-      "sev": "H"
+      "id": "a11y.axe_critical",
+      "sev": "H",
+      "ev": "6 critical violation(s)"
     },
     {
       "id": "content.last_updated",
@@ -446,50 +474,31 @@
       "ev": "no \"last updated\" date found"
     },
     {
-      "id": "gigw.contact",
-      "sev": "H"
-    },
-    {
-      "id": "gigw.rti",
-      "sev": "H"
-    },
-    {
-      "id": "perf.viewport",
-      "sev": "H"
-    },
-    {
       "id": "sec.hsts",
-      "sev": "M"
-    },
-    {
-      "id": "sec.xfo",
       "sev": "M"
     },
     {
       "id": "a11y.axe_serious",
       "sev": "M",
-      "ev": "2 serious violation(s)"
+      "ev": "12 serious violation(s)"
     },
     {
-      "id": "content.malayalam",
+      "id": "a11y.alt",
       "sev": "M",
-      "ev": "Malayalam ratio 0.00, no language toggle found"
+      "ev": "6 image(s) missing alt text"
     },
     {
-      "id": "content.title",
+      "id": "a11y.contrast",
       "sev": "M",
-      "ev": "missing <title>"
+      "ev": "5 low-contrast element(s)"
+    },
+    {
+      "id": "content.broken_pdfs",
+      "sev": "M",
+      "ev": "1 linked PDF(s) 404: https://gad.kerala.gov.in/sites/default/files/inline-files/District-Police-Chiefs-in-Kerala.pdf"
     },
     {
       "id": "gigw.sitemap",
-      "sev": "M"
-    },
-    {
-      "id": "gigw.privacy",
-      "sev": "M"
-    },
-    {
-      "id": "gigw.accessibility_statement",
       "sev": "M"
     },
     {
@@ -501,8 +510,14 @@
       "sev": "M"
     },
     {
-      "id": "perf.tap_targets",
-      "sev": "M"
+      "id": "perf.lcp",
+      "sev": "M",
+      "ev": "5110.617499999999ms"
+    },
+    {
+      "id": "id.tech",
+      "sev": "M",
+      "ev": "Drupal 8 (unsupported major version)"
     },
     {
       "id": "sec.csp",
@@ -520,25 +535,21 @@
     {
       "id": "a11y.axe_moderate_minor",
       "sev": "L",
-      "ev": "2 moderate/minor violation(s)"
+      "ev": "19 moderate/minor violation(s)"
     },
     {
       "id": "a11y.headings",
       "sev": "L",
-      "ev": "no <h1>"
+      "ev": "heading levels skipped"
     },
     {
       "id": "content.meta_desc",
       "sev": "L"
     },
     {
-      "id": "content.favicon",
-      "sev": "L"
-    },
-    {
       "id": "content.console_errors",
       "sev": "L",
-      "ev": "1 console error(s): Failed to load resource: the server responded with a status of 500 (500 Service unavailable (with message))"
+      "ev": "10 console error(s): Mixed Content: The page at 'https://gad.kerala.gov.in/' was loaded over HTTPS, but requested an insecure stylesheet 'http://fonts.googleapis.com/css?family=Armata'. This request has been blocked; the content must be served over HTTPS."
     },
     {
       "id": "gigw.feedback",
@@ -557,19 +568,11 @@
       "sev": "L"
     },
     {
-      "id": "gigw.disclaimer",
-      "sev": "L"
-    },
-    {
       "id": "gigw.screen_reader",
       "sev": "L"
     },
     {
       "id": "gigw.help",
-      "sev": "L"
-    },
-    {
-      "id": "gigw.search",
       "sev": "L"
     },
     {
@@ -579,12 +582,7 @@
     {
       "id": "id.sitemap_xml",
       "sev": "L",
-      "ev": "sitemap.xml returned 500"
-    },
-    {
-      "id": "id.charset_doctype",
-      "sev": "L",
-      "ev": "missing HTML5 doctype"
+      "ev": "sitemap.xml returned 404"
     },
     {
       "id": "gigw.emblem",
@@ -593,13 +591,18 @@
     {
       "id": "id.canonical",
       "sev": "I"
+    },
+    {
+      "id": "id.third_party",
+      "sev": "I",
+      "ev": "https://www.googletagmanager.com/gtag/js?id=G-HV9ZZZJM47&amp;cx=c&amp;_slc=1, https://www.google-analytics.com/analytics.js"
     }
   ],
   "history": [
     {
       "d": "2026-12-08",
-      "up": false,
-      "score": null
+      "up": true,
+      "score": 54
     },
     {
       "d": "2026-12-07",
@@ -982,5 +985,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }
