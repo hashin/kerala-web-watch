@@ -35,10 +35,15 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-08T07:19:57.718Z",
-    "run": "1796714164969",
+    "at": "2026-12-09T06:11:59.141Z",
+    "run": "1796796473896",
     "vantage": "gh-us",
-    "lighthouse": null,
+    "lighthouse": {
+      "performance": 55,
+      "accessibility": 81,
+      "best_practices": 73,
+      "seo": 62
+    },
     "axe": {
       "critical": 5,
       "serious": 9,
@@ -91,7 +96,7 @@
       {
         "id": "avail.ttfb",
         "r": "warn",
-        "ev": "5643ms"
+        "ev": "5433ms"
       },
       {
         "id": "avail.geo_blocked",
@@ -211,24 +216,27 @@
       },
       {
         "id": "a11y.lighthouse",
-        "r": "na"
+        "r": "pass",
+        "ev": "81/100"
       },
       {
         "id": "perf.lighthouse",
-        "r": "na"
+        "r": "pass",
+        "ev": "55/100"
       },
       {
         "id": "perf.lcp",
-        "r": "na"
+        "r": "fail",
+        "ev": "17890.680999999997ms"
       },
       {
         "id": "perf.cls",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "perf.weight",
         "r": "fail",
-        "ev": "19.7MB"
+        "ev": "19.9MB"
       },
       {
         "id": "perf.viewport",
@@ -236,11 +244,11 @@
       },
       {
         "id": "perf.tap_targets",
-        "r": "na"
+        "r": "fail"
       },
       {
         "id": "perf.images",
-        "r": "na"
+        "r": "fail"
       },
       {
         "id": "content.copyright_year",
@@ -303,7 +311,7 @@
       {
         "id": "content.console_errors",
         "r": "fail",
-        "ev": "4 console error(s): Access to fetch at 'https://www.youtube.com/s/player/4478f82b/www-player.css' from origin 'https://dhs.kerala.gov.in' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource."
+        "ev": "2 console error(s): Access to fetch at 'https://www.youtube.com/s/player/65ba00d2/www-player.css' from origin 'https://dhs.kerala.gov.in' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource."
       },
       {
         "id": "gigw.contact",
@@ -445,15 +453,15 @@
     ]
   },
   "score": {
-    "overall": 50,
+    "overall": 48,
     "security": 46,
     "accessibility": 44,
     "content": 52,
     "gigw": 12,
-    "performance": 90,
+    "performance": 66,
     "identity": 91
   },
-  "status": "needs-work",
+  "status": "poor",
   "issues": [
     {
       "id": "sec.mixed_content",
@@ -487,7 +495,7 @@
     {
       "id": "avail.ttfb",
       "sev": "M",
-      "ev": "5643ms"
+      "ev": "5433ms"
     },
     {
       "id": "sec.hsts",
@@ -525,9 +533,18 @@
       "sev": "M"
     },
     {
+      "id": "perf.lcp",
+      "sev": "M",
+      "ev": "17890.680999999997ms"
+    },
+    {
       "id": "perf.weight",
       "sev": "M",
-      "ev": "19.7MB"
+      "ev": "19.9MB"
+    },
+    {
+      "id": "perf.tap_targets",
+      "sev": "M"
     },
     {
       "id": "id.tech",
@@ -555,7 +572,7 @@
     {
       "id": "content.console_errors",
       "sev": "L",
-      "ev": "4 console error(s): Access to fetch at 'https://www.youtube.com/s/player/4478f82b/www-player.css' from origin 'https://dhs.kerala.gov.in' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource."
+      "ev": "2 console error(s): Access to fetch at 'https://www.youtube.com/s/player/65ba00d2/www-player.css' from origin 'https://dhs.kerala.gov.in' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource."
     },
     {
       "id": "gigw.feedback",
@@ -586,6 +603,10 @@
       "sev": "L"
     },
     {
+      "id": "perf.images",
+      "sev": "L"
+    },
+    {
       "id": "id.sitemap_xml",
       "sev": "L",
       "ev": "sitemap.xml returned 404"
@@ -596,6 +617,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-09",
+      "up": true,
+      "score": 48
+    },
     {
       "d": "2026-12-08",
       "up": true,
@@ -987,5 +1013,5 @@
       "score": 45
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

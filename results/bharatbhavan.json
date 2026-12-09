@@ -35,8 +35,8 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-08T07:35:17.646Z",
-    "run": "1796715261630",
+    "at": "2026-12-09T06:26:56.369Z",
+    "run": "1796797562661",
     "vantage": "gh-us",
     "lighthouse": {
       "performance": 0,
@@ -96,7 +96,7 @@
       {
         "id": "avail.ttfb",
         "r": "warn",
-        "ev": "3483ms"
+        "ev": "3327ms"
       },
       {
         "id": "avail.geo_blocked",
@@ -120,7 +120,8 @@
       },
       {
         "id": "sec.cert_expiry",
-        "r": "pass"
+        "r": "warn",
+        "ev": "29 days left"
       },
       {
         "id": "sec.tls_version",
@@ -234,7 +235,7 @@
       {
         "id": "perf.weight",
         "r": "fail",
-        "ev": "37.0MB"
+        "ev": "37.6MB"
       },
       {
         "id": "perf.viewport",
@@ -314,7 +315,7 @@
       {
         "id": "content.console_errors",
         "r": "fail",
-        "ev": "2 console error(s): $(...).attr(...).fancybox is not a function"
+        "ev": "4 console error(s): $(...).attr(...).fancybox is not a function"
       },
       {
         "id": "gigw.contact",
@@ -453,8 +454,8 @@
     ]
   },
   "score": {
-    "overall": 41,
-    "security": 42,
+    "overall": 38,
+    "security": 32,
     "accessibility": 54,
     "content": 0,
     "gigw": 12,
@@ -463,6 +464,11 @@
   },
   "status": "poor",
   "issues": [
+    {
+      "id": "sec.cert_expiry",
+      "sev": "H",
+      "ev": "29 days left"
+    },
     {
       "id": "sec.mixed_content",
       "sev": "H",
@@ -510,7 +516,7 @@
     {
       "id": "avail.ttfb",
       "sev": "M",
-      "ev": "3483ms"
+      "ev": "3327ms"
     },
     {
       "id": "sec.hsts",
@@ -555,7 +561,7 @@
     {
       "id": "perf.weight",
       "sev": "M",
-      "ev": "37.0MB"
+      "ev": "37.6MB"
     },
     {
       "id": "perf.tap_targets",
@@ -591,7 +597,7 @@
     {
       "id": "content.console_errors",
       "sev": "L",
-      "ev": "2 console error(s): $(...).attr(...).fancybox is not a function"
+      "ev": "4 console error(s): $(...).attr(...).fancybox is not a function"
     },
     {
       "id": "gigw.feedback",
@@ -641,6 +647,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-09",
+      "up": true,
+      "score": 38
+    },
     {
       "d": "2026-12-08",
       "up": true,
@@ -1027,5 +1038,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

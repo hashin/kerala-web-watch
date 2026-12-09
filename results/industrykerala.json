@@ -35,8 +35,8 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-08T07:21:23.988Z",
-    "run": "1796714403809",
+    "at": "2026-12-09T06:06:18.604Z",
+    "run": "1796796298389",
     "vantage": "gh-us",
     "lighthouse": {
       "performance": 42,
@@ -224,11 +224,12 @@
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "65057.11599999997ms"
+        "ev": "66385.00949999997ms"
       },
       {
         "id": "perf.cls",
-        "r": "pass"
+        "r": "fail",
+        "ev": "0.28"
       },
       {
         "id": "perf.weight",
@@ -308,7 +309,7 @@
       {
         "id": "content.console_errors",
         "r": "fail",
-        "ev": "9 console error(s): Failed to load resource: the server responded with a status of 404 ()"
+        "ev": "8 console error(s): Failed to load resource: the server responded with a status of 404 ()"
       },
       {
         "id": "gigw.contact",
@@ -513,12 +514,12 @@
     ]
   },
   "score": {
-    "overall": 66,
+    "overall": 65,
     "security": 56,
     "accessibility": 56,
     "content": 78,
     "gigw": 64,
-    "performance": 76,
+    "performance": 72,
     "identity": 88
   },
   "status": "needs-work",
@@ -564,7 +565,7 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "65057.11599999997ms"
+      "ev": "66385.00949999997ms"
     },
     {
       "id": "perf.weight",
@@ -592,7 +593,7 @@
     {
       "id": "content.console_errors",
       "sev": "L",
-      "ev": "9 console error(s): Failed to load resource: the server responded with a status of 404 ()"
+      "ev": "8 console error(s): Failed to load resource: the server responded with a status of 404 ()"
     },
     {
       "id": "gigw.feedback",
@@ -609,6 +610,11 @@
     {
       "id": "gigw.search",
       "sev": "L"
+    },
+    {
+      "id": "perf.cls",
+      "sev": "L",
+      "ev": "0.28"
     },
     {
       "id": "perf.images",
@@ -638,6 +644,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-09",
+      "up": true,
+      "score": 65
+    },
     {
       "d": "2026-12-08",
       "up": true,
@@ -1029,5 +1040,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

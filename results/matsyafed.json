@@ -35,10 +35,15 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-08T07:32:48.602Z",
-    "run": "1796715128602",
+    "at": "2026-12-09T06:23:24.677Z",
+    "run": "1796797361491",
     "vantage": "gh-us",
-    "lighthouse": null,
+    "lighthouse": {
+      "performance": 49,
+      "accessibility": 88,
+      "best_practices": 69,
+      "seo": 100
+    },
     "axe": {
       "critical": 0,
       "serious": 9,
@@ -127,7 +132,7 @@
       {
         "id": "sec.mixed_content",
         "r": "fail",
-        "ev": "href=\"http://webmail.matsyafed.in/\""
+        "ev": "href=\"http://matsyafed.in/components/com_layer_slider/base/static/layerslider/skins/numbers/skin.css\""
       },
       {
         "id": "sec.csp",
@@ -209,19 +214,22 @@
       },
       {
         "id": "a11y.lighthouse",
-        "r": "na"
+        "r": "pass",
+        "ev": "88/100"
       },
       {
         "id": "perf.lighthouse",
-        "r": "na"
+        "r": "pass",
+        "ev": "49/100"
       },
       {
         "id": "perf.lcp",
-        "r": "na"
+        "r": "fail",
+        "ev": "19792.371000000006ms"
       },
       {
         "id": "perf.cls",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "perf.weight",
@@ -234,11 +242,11 @@
       },
       {
         "id": "perf.tap_targets",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "perf.images",
-        "r": "na"
+        "r": "fail"
       },
       {
         "id": "content.copyright_year",
@@ -303,7 +311,7 @@
       {
         "id": "content.console_errors",
         "r": "fail",
-        "ev": "4 console error(s): Cannot read properties of undefined (reading 'length')"
+        "ev": "3 console error(s): Mixed Content: The page at 'https://www.matsyafed.in/' was loaded over HTTPS, but requested an insecure stylesheet 'http://matsyafed.in/components/com_layer_slider/base/static/layerslider/skins/numbers/skin.css'. This request has been blocked; the content must be served over HTTPS."
       },
       {
         "id": "gigw.contact",
@@ -450,12 +458,12 @@
     ]
   },
   "score": {
-    "overall": 48,
+    "overall": 47,
     "security": 18,
     "accessibility": 62,
     "content": 36,
     "gigw": 42,
-    "performance": 90,
+    "performance": 76,
     "identity": 72
   },
   "status": "poor",
@@ -467,7 +475,7 @@
     {
       "id": "sec.mixed_content",
       "sev": "H",
-      "ev": "href=\"http://webmail.matsyafed.in/\""
+      "ev": "href=\"http://matsyafed.in/components/com_layer_slider/base/static/layerslider/skins/numbers/skin.css\""
     },
     {
       "id": "sec.vuln_js",
@@ -526,6 +534,11 @@
       "sev": "M"
     },
     {
+      "id": "perf.lcp",
+      "sev": "M",
+      "ev": "19792.371000000006ms"
+    },
+    {
       "id": "perf.weight",
       "sev": "M",
       "ev": "11.5MB"
@@ -556,7 +569,7 @@
     {
       "id": "content.console_errors",
       "sev": "L",
-      "ev": "4 console error(s): Cannot read properties of undefined (reading 'length')"
+      "ev": "3 console error(s): Mixed Content: The page at 'https://www.matsyafed.in/' was loaded over HTTPS, but requested an insecure stylesheet 'http://matsyafed.in/components/com_layer_slider/base/static/layerslider/skins/numbers/skin.css'. This request has been blocked; the content must be served over HTTPS."
     },
     {
       "id": "gigw.feedback",
@@ -587,6 +600,10 @@
       "sev": "L"
     },
     {
+      "id": "perf.images",
+      "sev": "L"
+    },
+    {
       "id": "id.www_consistency",
       "sev": "L"
     },
@@ -601,6 +618,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-09",
+      "up": true,
+      "score": 47
+    },
     {
       "d": "2026-12-08",
       "up": true,
@@ -992,5 +1014,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

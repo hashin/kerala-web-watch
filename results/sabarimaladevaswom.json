@@ -35,11 +35,11 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-08T07:24:11.548Z",
-    "run": "1796714615217",
+    "at": "2026-12-09T06:17:23.649Z",
+    "run": "1796796675927",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 58,
+      "performance": 53,
       "accessibility": 88,
       "best_practices": 100,
       "seo": 91
@@ -53,11 +53,11 @@
     "crawl": {
       "pages": 26,
       "pdfs": 0,
-      "broken": 0
+      "broken": 25
     },
     "tech": {
       "cms": null,
-      "server": "Apache",
+      "server": null,
       "jquery": null
     },
     "checks": [
@@ -67,15 +67,16 @@
       },
       {
         "id": "avail.connect",
-        "r": "pass"
+        "r": "fail",
+        "ev": "timeout"
       },
       {
         "id": "avail.status",
-        "r": "pass"
+        "r": "na"
       },
       {
         "id": "avail.redirect_offsite",
-        "r": "pass"
+        "r": "na"
       },
       {
         "id": "avail.parked",
@@ -95,7 +96,7 @@
       },
       {
         "id": "avail.ttfb",
-        "r": "pass"
+        "r": "na"
       },
       {
         "id": "avail.geo_blocked",
@@ -107,7 +108,7 @@
       },
       {
         "id": "sec.https",
-        "r": "pass"
+        "r": "na"
       },
       {
         "id": "sec.http_redirect",
@@ -131,8 +132,7 @@
       },
       {
         "id": "sec.mixed_content",
-        "r": "fail",
-        "ev": "href=\"http://www.cdit.org/\""
+        "r": "na"
       },
       {
         "id": "sec.csp",
@@ -219,12 +219,12 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "58/100"
+        "ev": "53/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "17544.763ms"
+        "ev": "12788.607000000002ms"
       },
       {
         "id": "perf.cls",
@@ -233,7 +233,7 @@
       {
         "id": "perf.weight",
         "r": "warn",
-        "ev": "3.6MB"
+        "ev": "6.3MB"
       },
       {
         "id": "perf.viewport",
@@ -278,7 +278,8 @@
       },
       {
         "id": "content.broken_links",
-        "r": "pass"
+        "r": "fail",
+        "ev": "25/26 crawled link(s) broken (https://sabarimala.kerala.gov.in/#main-content, https://sabarimala.kerala.gov.in/helpline.php, https://sabarimala.kerala.gov.in/index.php, ...)"
       },
       {
         "id": "content.broken_pdfs",
@@ -382,21 +383,19 @@
       },
       {
         "id": "id.www_consistency",
-        "r": "fail"
+        "r": "na"
       },
       {
         "id": "id.robots",
-        "r": "fail",
-        "ev": "robots.txt returned 404"
+        "r": "na"
       },
       {
         "id": "id.sitemap_xml",
-        "r": "fail",
-        "ev": "sitemap.xml returned 404"
+        "r": "na"
       },
       {
         "id": "id.soft_404",
-        "r": "pass"
+        "r": "na"
       },
       {
         "id": "id.canonical",
@@ -479,21 +478,13 @@
       }
     ]
   },
-  "score": {
-    "overall": 67,
-    "security": 80,
-    "accessibility": 60,
-    "content": 80,
-    "gigw": 20,
-    "performance": 81,
-    "identity": 88
-  },
-  "status": "needs-work",
+  "score": null,
+  "status": "down",
   "issues": [
     {
-      "id": "sec.mixed_content",
-      "sev": "H",
-      "ev": "href=\"http://www.cdit.org/\""
+      "id": "avail.connect",
+      "sev": "C",
+      "ev": "timeout"
     },
     {
       "id": "a11y.axe_critical",
@@ -504,6 +495,11 @@
       "id": "content.last_updated",
       "sev": "H",
       "ev": "no \"last updated\" date found"
+    },
+    {
+      "id": "content.broken_links",
+      "sev": "H",
+      "ev": "25/26 crawled link(s) broken (https://sabarimala.kerala.gov.in/#main-content, https://sabarimala.kerala.gov.in/helpline.php, https://sabarimala.kerala.gov.in/index.php, ...)"
     },
     {
       "id": "gigw.rti",
@@ -533,12 +529,12 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "17544.763ms"
+      "ev": "12788.607000000002ms"
     },
     {
       "id": "perf.weight",
       "sev": "M",
-      "ev": "3.6MB"
+      "ev": "6.3MB"
     },
     {
       "id": "a11y.axe_moderate_minor",
@@ -580,25 +576,16 @@
       "sev": "L"
     },
     {
-      "id": "id.www_consistency",
-      "sev": "L"
-    },
-    {
-      "id": "id.robots",
-      "sev": "L",
-      "ev": "robots.txt returned 404"
-    },
-    {
-      "id": "id.sitemap_xml",
-      "sev": "L",
-      "ev": "sitemap.xml returned 404"
-    },
-    {
       "id": "id.canonical",
       "sev": "I"
     }
   ],
   "history": [
+    {
+      "d": "2026-12-09",
+      "up": false,
+      "score": null
+    },
     {
       "d": "2026-12-08",
       "up": true,
@@ -995,5 +982,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }
