@@ -35,11 +35,11 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-09T06:09:17.222Z",
-    "run": "1796796473618",
+    "at": "2026-12-10T10:03:06.124Z",
+    "run": "1796896896815",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 31,
+      "performance": 23,
       "accessibility": 74,
       "best_practices": 88,
       "seo": 92
@@ -95,7 +95,8 @@
       },
       {
         "id": "avail.ttfb",
-        "r": "pass"
+        "r": "warn",
+        "ev": "3131ms"
       },
       {
         "id": "avail.geo_blocked",
@@ -219,12 +220,12 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "31/100"
+        "ev": "23/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "10429.017500000002ms"
+        "ev": "9160.595000000001ms"
       },
       {
         "id": "perf.cls",
@@ -311,7 +312,7 @@
       {
         "id": "content.console_errors",
         "r": "fail",
-        "ev": "4 console error(s): $(...).live is not a function"
+        "ev": "4 console error(s): Failed to load resource: the server responded with a status of 404 ()"
       },
       {
         "id": "gigw.contact",
@@ -417,7 +418,7 @@
       {
         "id": "id.third_party",
         "r": "warn",
-        "ev": "https://www.googletagmanager.com/gtag/js?id=G-32MQLJGSM2&amp;cx=c&amp;gtm=4e6c80h2, https://www.googletagmanager.com/gtag/js?id=UA-103783083-2"
+        "ev": "https://www.googletagmanager.com/gtag/js?id=G-32MQLJGSM2&amp;cx=c&amp;gtm=4e6c81, https://www.googletagmanager.com/gtag/js?id=UA-103783083-2"
       }
     ],
     "screenshot": {
@@ -593,6 +594,11 @@
       "sev": "H"
     },
     {
+      "id": "avail.ttfb",
+      "sev": "M",
+      "ev": "3131ms"
+    },
+    {
       "id": "sec.hsts",
       "sev": "M"
     },
@@ -630,7 +636,7 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "10429.017500000002ms"
+      "ev": "9160.595000000001ms"
     },
     {
       "id": "perf.weight",
@@ -662,7 +668,7 @@
     {
       "id": "content.console_errors",
       "sev": "L",
-      "ev": "4 console error(s): $(...).live is not a function"
+      "ev": "4 console error(s): Failed to load resource: the server responded with a status of 404 ()"
     },
     {
       "id": "gigw.feedback",
@@ -717,7 +723,7 @@
     {
       "id": "id.third_party",
       "sev": "I",
-      "ev": "https://www.googletagmanager.com/gtag/js?id=G-32MQLJGSM2&amp;cx=c&amp;gtm=4e6c80h2, https://www.googletagmanager.com/gtag/js?id=UA-103783083-2"
+      "ev": "https://www.googletagmanager.com/gtag/js?id=G-32MQLJGSM2&amp;cx=c&amp;gtm=4e6c81, https://www.googletagmanager.com/gtag/js?id=UA-103783083-2"
     }
   ],
   "history": [
@@ -1127,5 +1133,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

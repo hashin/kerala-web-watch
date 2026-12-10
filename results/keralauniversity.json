@@ -37,11 +37,11 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-08T07:20:39.521Z",
-    "run": "1796714359794",
+    "at": "2026-12-10T10:01:56.066Z",
+    "run": "1796896835475",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 60,
+      "performance": 57,
       "accessibility": 82,
       "best_practices": 85,
       "seo": 82
@@ -55,7 +55,7 @@
     "crawl": {
       "pages": 30,
       "pdfs": 18,
-      "broken": 0
+      "broken": 1
     },
     "tech": {
       "cms": null,
@@ -225,12 +225,12 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "60/100"
+        "ev": "57/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "9203.9835ms"
+        "ev": "13123.984499999999ms"
       },
       {
         "id": "perf.cls",
@@ -286,7 +286,8 @@
       },
       {
         "id": "content.broken_links",
-        "r": "pass"
+        "r": "warn",
+        "ev": "1/30 crawled link(s) broken (https://www.keralauniversity.ac.in/vice-chancellor)"
       },
       {
         "id": "content.broken_pdfs",
@@ -560,10 +561,10 @@
     ]
   },
   "score": {
-    "overall": 37,
+    "overall": 35,
     "security": 14,
     "accessibility": 22,
-    "content": 28,
+    "content": 18,
     "gigw": 40,
     "performance": 86,
     "identity": 88
@@ -603,6 +604,11 @@
       "id": "content.legacy_font",
       "sev": "H",
       "ev": "ml-"
+    },
+    {
+      "id": "content.broken_links",
+      "sev": "H",
+      "ev": "1/30 crawled link(s) broken (https://www.keralauniversity.ac.in/vice-chancellor)"
     },
     {
       "id": "sec.xfo",
@@ -652,7 +658,7 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "9203.9835ms"
+      "ev": "13123.984499999999ms"
     },
     {
       "id": "sec.csp",
@@ -745,7 +751,7 @@
     {
       "d": "2026-12-10",
       "up": true,
-      "score": 37
+      "score": 35
     },
     {
       "d": "2026-12-09",
@@ -1138,5 +1144,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

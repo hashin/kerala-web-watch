@@ -35,11 +35,11 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-09T06:08:00.235Z",
-    "run": "1796796403399",
+    "at": "2026-12-10T10:03:27.463Z",
+    "run": "1796896947771",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 58,
+      "performance": 56,
       "accessibility": 93,
       "best_practices": 92,
       "seo": 92
@@ -95,7 +95,8 @@
       },
       {
         "id": "avail.ttfb",
-        "r": "pass"
+        "r": "warn",
+        "ev": "3218ms"
       },
       {
         "id": "avail.geo_blocked",
@@ -216,12 +217,12 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "58/100"
+        "ev": "56/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "10123.527999999998ms"
+        "ev": "11082.487500000001ms"
       },
       {
         "id": "perf.cls",
@@ -229,8 +230,8 @@
       },
       {
         "id": "perf.weight",
-        "r": "fail",
-        "ev": "11.8MB"
+        "r": "warn",
+        "ev": "5.9MB"
       },
       {
         "id": "perf.viewport",
@@ -305,7 +306,7 @@
       {
         "id": "content.console_errors",
         "r": "fail",
-        "ev": "6 console error(s): The Content-Security-Policy directive 'object-src' contains the keyword 'none' alongside with other source expressions. The keyword 'none' must be the only source expression in the directive value, otherwise it is ignored."
+        "ev": "3 console error(s): The Content-Security-Policy directive 'object-src' contains the keyword 'none' alongside with other source expressions. The keyword 'none' must be the only source expression in the directive value, otherwise it is ignored."
       },
       {
         "id": "gigw.contact",
@@ -418,7 +419,7 @@
     "screenshot": {
       "desktop": "keralatourism.webp",
       "mobile": "keralatourism-m.webp",
-      "phash": "ffffff3f07010000"
+      "phash": "fffffffff8000000"
     },
     "outlinks": []
   },
@@ -428,7 +429,7 @@
     "accessibility": 82,
     "content": 66,
     "gigw": 0,
-    "performance": 76,
+    "performance": 81,
     "identity": 76
   },
   "status": "needs-work",
@@ -450,6 +451,11 @@
       "id": "id.gov_domain",
       "sev": "H",
       "ev": "www.keralatourism.org"
+    },
+    {
+      "id": "avail.ttfb",
+      "sev": "M",
+      "ev": "3218ms"
     },
     {
       "id": "a11y.axe_serious",
@@ -484,12 +490,12 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "10123.527999999998ms"
+      "ev": "11082.487500000001ms"
     },
     {
       "id": "perf.weight",
       "sev": "M",
-      "ev": "11.8MB"
+      "ev": "5.9MB"
     },
     {
       "id": "a11y.axe_moderate_minor",
@@ -504,7 +510,7 @@
     {
       "id": "content.console_errors",
       "sev": "L",
-      "ev": "6 console error(s): The Content-Security-Policy directive 'object-src' contains the keyword 'none' alongside with other source expressions. The keyword 'none' must be the only source expression in the directive value, otherwise it is ignored."
+      "ev": "3 console error(s): The Content-Security-Policy directive 'object-src' contains the keyword 'none' alongside with other source expressions. The keyword 'none' must be the only source expression in the directive value, otherwise it is ignored."
     },
     {
       "id": "gigw.feedback",
@@ -955,5 +961,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

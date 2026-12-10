@@ -35,18 +35,18 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-09T06:13:16.439Z",
-    "run": "1796796728328",
+    "at": "2026-12-10T10:06:08.008Z",
+    "run": "1796897094049",
     "vantage": "gh-us",
     "lighthouse": {
       "performance": 31,
-      "accessibility": 62,
+      "accessibility": 74,
       "best_practices": 88,
       "seo": 92
     },
     "axe": {
-      "critical": 11,
-      "serious": 26,
+      "critical": 12,
+      "serious": 27,
       "moderate": 65,
       "minor": 1
     },
@@ -171,12 +171,12 @@
       {
         "id": "a11y.axe_critical",
         "r": "fail",
-        "ev": "11 critical violation(s)"
+        "ev": "12 critical violation(s)"
       },
       {
         "id": "a11y.axe_serious",
         "r": "fail",
-        "ev": "26 serious violation(s)"
+        "ev": "27 serious violation(s)"
       },
       {
         "id": "a11y.axe_moderate_minor",
@@ -190,7 +190,7 @@
       {
         "id": "a11y.alt",
         "r": "fail",
-        "ev": "10 image(s) missing alt text"
+        "ev": "11 image(s) missing alt text"
       },
       {
         "id": "a11y.contrast",
@@ -212,12 +212,13 @@
       },
       {
         "id": "a11y.keyboard",
-        "r": "pass"
+        "r": "warn",
+        "ev": "tabindex=\"-1\" alongside outline:none"
       },
       {
         "id": "a11y.lighthouse",
         "r": "pass",
-        "ev": "62/100"
+        "ev": "74/100"
       },
       {
         "id": "perf.lighthouse",
@@ -227,7 +228,7 @@
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "14147.679999999997ms"
+        "ev": "16773.332000000002ms"
       },
       {
         "id": "perf.cls",
@@ -237,7 +238,7 @@
       {
         "id": "perf.weight",
         "r": "warn",
-        "ev": "5.6MB"
+        "ev": "5.7MB"
       },
       {
         "id": "perf.viewport",
@@ -424,9 +425,14 @@
     "screenshot": {
       "desktop": "uoc.webp",
       "mobile": "uoc-m.webp",
-      "phash": "00003c0808ffffff"
+      "phash": "007e667e7e7e7e00"
     },
     "outlinks": [
+      {
+        "host": "whatsapp.com",
+        "count": 1,
+        "texts": []
+      },
       {
         "host": "emmrccalicut.org",
         "count": 1,
@@ -481,7 +487,7 @@
   "score": {
     "overall": 45,
     "security": 24,
-    "accessibility": 42,
+    "accessibility": 40,
     "content": 66,
     "gigw": 22,
     "performance": 67,
@@ -502,7 +508,7 @@
     {
       "id": "a11y.axe_critical",
       "sev": "H",
-      "ev": "11 critical violation(s)"
+      "ev": "12 critical violation(s)"
     },
     {
       "id": "content.last_updated",
@@ -520,12 +526,12 @@
     {
       "id": "a11y.axe_serious",
       "sev": "M",
-      "ev": "26 serious violation(s)"
+      "ev": "27 serious violation(s)"
     },
     {
       "id": "a11y.alt",
       "sev": "M",
-      "ev": "10 image(s) missing alt text"
+      "ev": "11 image(s) missing alt text"
     },
     {
       "id": "a11y.labels",
@@ -560,12 +566,12 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "14147.679999999997ms"
+      "ev": "16773.332000000002ms"
     },
     {
       "id": "perf.weight",
       "sev": "M",
-      "ev": "5.6MB"
+      "ev": "5.7MB"
     },
     {
       "id": "perf.tap_targets",
@@ -597,6 +603,11 @@
       "id": "a11y.headings",
       "sev": "L",
       "ev": "heading levels skipped"
+    },
+    {
+      "id": "a11y.keyboard",
+      "sev": "L",
+      "ev": "tabindex=\"-1\" alongside outline:none"
     },
     {
       "id": "content.console_errors",
@@ -1060,5 +1071,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

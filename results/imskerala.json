@@ -35,11 +35,11 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-04T11:00:37.096Z",
-    "run": "1796381945254",
+    "at": "2026-12-10T10:06:41.159Z",
+    "run": "1796897116369",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 93,
+      "performance": 92,
       "accessibility": 86,
       "best_practices": 96,
       "seo": 92
@@ -53,7 +53,7 @@
     "crawl": {
       "pages": 30,
       "pdfs": 10,
-      "broken": 10
+      "broken": 11
     },
     "tech": {
       "cms": "Drupal 10",
@@ -119,7 +119,8 @@
       },
       {
         "id": "sec.cert_expiry",
-        "r": "pass"
+        "r": "warn",
+        "ev": "26 days left"
       },
       {
         "id": "sec.tls_version",
@@ -220,7 +221,7 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "93/100"
+        "ev": "92/100"
       },
       {
         "id": "perf.lcp",
@@ -284,7 +285,8 @@
       },
       {
         "id": "content.broken_pdfs",
-        "r": "pass"
+        "r": "fail",
+        "ev": "1 linked PDF(s) 404: https://ims.kerala.gov.in/index.php/sites/default/files/2026-12/B4-63-2023-DIMS_03.pdf"
       },
       {
         "id": "content.broken_images",
@@ -466,16 +468,21 @@
     ]
   },
   "score": {
-    "overall": 59,
-    "security": 62,
+    "overall": 55,
+    "security": 52,
     "accessibility": 50,
-    "content": 26,
+    "content": 16,
     "gigw": 58,
     "performance": 86,
     "identity": 96
   },
   "status": "needs-work",
   "issues": [
+    {
+      "id": "sec.cert_expiry",
+      "sev": "H",
+      "ev": "26 days left"
+    },
     {
       "id": "sec.mixed_content",
       "sev": "H",
@@ -519,6 +526,11 @@
       "id": "content.obsolete_tech",
       "sev": "M",
       "ev": "<marquee"
+    },
+    {
+      "id": "content.broken_pdfs",
+      "sev": "M",
+      "ev": "1 linked PDF(s) 404: https://ims.kerala.gov.in/index.php/sites/default/files/2026-12/B4-63-2023-DIMS_03.pdf"
     },
     {
       "id": "gigw.accessibility_statement",
@@ -589,7 +601,7 @@
     {
       "d": "2026-12-10",
       "up": true,
-      "score": 59
+      "score": 55
     },
     {
       "d": "2026-12-09",
@@ -992,5 +1004,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

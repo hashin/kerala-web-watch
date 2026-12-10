@@ -35,14 +35,14 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-09T06:37:33.056Z",
-    "run": "1796797913774",
+    "at": "2026-12-10T10:22:36.362Z",
+    "run": "1796898100602",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 0,
-      "accessibility": 0,
-      "best_practices": 0,
-      "seo": 0
+      "performance": 56,
+      "accessibility": 98,
+      "best_practices": 100,
+      "seo": 100
     },
     "axe": {
       "critical": 0,
@@ -53,7 +53,7 @@
     "crawl": {
       "pages": 20,
       "pdfs": 0,
-      "broken": 9
+      "broken": 2
     },
     "tech": {
       "cms": "WordPress 7.0.9",
@@ -95,8 +95,8 @@
       },
       {
         "id": "avail.ttfb",
-        "r": "fail",
-        "ev": "9271ms"
+        "r": "warn",
+        "ev": "5563ms"
       },
       {
         "id": "avail.geo_blocked",
@@ -214,25 +214,26 @@
       {
         "id": "a11y.lighthouse",
         "r": "pass",
-        "ev": "0/100"
+        "ev": "98/100"
       },
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "0/100"
+        "ev": "56/100"
       },
       {
         "id": "perf.lcp",
-        "r": "na"
+        "r": "fail",
+        "ev": "11884.4485ms"
       },
       {
         "id": "perf.cls",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "perf.weight",
         "r": "warn",
-        "ev": "3.6MB"
+        "ev": "3.7MB"
       },
       {
         "id": "perf.viewport",
@@ -240,7 +241,7 @@
       },
       {
         "id": "perf.tap_targets",
-        "r": "fail"
+        "r": "pass"
       },
       {
         "id": "perf.images",
@@ -277,8 +278,8 @@
       },
       {
         "id": "content.broken_links",
-        "r": "fail",
-        "ev": "9/20 crawled link(s) broken (https://kaicltd.com/new-tender/, https://kaicltd.com/management/, https://kaicltd.com/agriculture-machinaries/, ...)"
+        "r": "warn",
+        "ev": "2/20 crawled link(s) broken (https://kaicltd.com/services-copy-2/, https://kaicltd.com/trading/)"
       },
       {
         "id": "content.broken_pdfs",
@@ -383,7 +384,7 @@
       },
       {
         "id": "id.www_consistency",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "id.robots",
@@ -395,7 +396,7 @@
       },
       {
         "id": "id.soft_404",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "id.canonical",
@@ -436,10 +437,10 @@
     ]
   },
   "score": {
-    "overall": 62,
+    "overall": 64,
     "security": 68,
     "accessibility": 70,
-    "content": 60,
+    "content": 70,
     "gigw": 18,
     "performance": 81,
     "identity": 80
@@ -454,7 +455,7 @@
     {
       "id": "content.broken_links",
       "sev": "H",
-      "ev": "9/20 crawled link(s) broken (https://kaicltd.com/new-tender/, https://kaicltd.com/management/, https://kaicltd.com/agriculture-machinaries/, ...)"
+      "ev": "2/20 crawled link(s) broken (https://kaicltd.com/services-copy-2/, https://kaicltd.com/trading/)"
     },
     {
       "id": "id.gov_domain",
@@ -464,7 +465,7 @@
     {
       "id": "avail.ttfb",
       "sev": "M",
-      "ev": "9271ms"
+      "ev": "5563ms"
     },
     {
       "id": "sec.hsts",
@@ -505,13 +506,14 @@
       "sev": "M"
     },
     {
-      "id": "perf.weight",
+      "id": "perf.lcp",
       "sev": "M",
-      "ev": "3.6MB"
+      "ev": "11884.4485ms"
     },
     {
-      "id": "perf.tap_targets",
-      "sev": "M"
+      "id": "perf.weight",
+      "sev": "M",
+      "ev": "3.7MB"
     },
     {
       "id": "sec.csp",
@@ -581,7 +583,7 @@
     {
       "d": "2026-12-10",
       "up": true,
-      "score": 62
+      "score": 64
     },
     {
       "d": "2026-12-09",
@@ -979,5 +981,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

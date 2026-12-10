@@ -35,8 +35,8 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-09T06:26:56.369Z",
-    "run": "1796797562661",
+    "at": "2026-12-10T10:17:06.914Z",
+    "run": "1796897777530",
     "vantage": "gh-us",
     "lighthouse": {
       "performance": 0,
@@ -95,8 +95,7 @@
       },
       {
         "id": "avail.ttfb",
-        "r": "warn",
-        "ev": "3327ms"
+        "r": "pass"
       },
       {
         "id": "avail.geo_blocked",
@@ -120,8 +119,7 @@
       },
       {
         "id": "sec.cert_expiry",
-        "r": "warn",
-        "ev": "29 days left"
+        "r": "pass"
       },
       {
         "id": "sec.tls_version",
@@ -315,7 +313,7 @@
       {
         "id": "content.console_errors",
         "r": "fail",
-        "ev": "4 console error(s): $(...).attr(...).fancybox is not a function"
+        "ev": "2 console error(s): $(...).attr(...).fancybox is not a function"
       },
       {
         "id": "gigw.contact",
@@ -454,8 +452,8 @@
     ]
   },
   "score": {
-    "overall": 38,
-    "security": 32,
+    "overall": 41,
+    "security": 42,
     "accessibility": 54,
     "content": 0,
     "gigw": 12,
@@ -464,11 +462,6 @@
   },
   "status": "poor",
   "issues": [
-    {
-      "id": "sec.cert_expiry",
-      "sev": "H",
-      "ev": "29 days left"
-    },
     {
       "id": "sec.mixed_content",
       "sev": "H",
@@ -512,11 +505,6 @@
       "id": "id.gov_domain",
       "sev": "H",
       "ev": "www.bharatbhavankerala.org"
-    },
-    {
-      "id": "avail.ttfb",
-      "sev": "M",
-      "ev": "3327ms"
     },
     {
       "id": "sec.hsts",
@@ -597,7 +585,7 @@
     {
       "id": "content.console_errors",
       "sev": "L",
-      "ev": "4 console error(s): $(...).attr(...).fancybox is not a function"
+      "ev": "2 console error(s): $(...).attr(...).fancybox is not a function"
     },
     {
       "id": "gigw.feedback",
@@ -650,7 +638,7 @@
     {
       "d": "2026-12-10",
       "up": true,
-      "score": 38
+      "score": 41
     },
     {
       "d": "2026-12-09",
@@ -1043,5 +1031,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

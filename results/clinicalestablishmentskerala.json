@@ -37,8 +37,8 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-06T03:01:52.335Z",
-    "run": "1796526041788",
+    "at": "2026-12-10T10:26:40.102Z",
+    "run": "1796898313069",
     "vantage": "gh-us",
     "lighthouse": {
       "performance": 45,
@@ -97,7 +97,8 @@
       },
       {
         "id": "avail.ttfb",
-        "r": "pass"
+        "r": "warn",
+        "ev": "3203ms"
       },
       {
         "id": "avail.geo_blocked",
@@ -228,7 +229,7 @@
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "46918.50200000001ms"
+        "ev": "47435.377499999995ms"
       },
       {
         "id": "perf.cls",
@@ -271,7 +272,7 @@
       {
         "id": "content.legacy_font",
         "r": "fail",
-        "ev": "ml-ls"
+        "ev": "ml-user"
       },
       {
         "id": "content.obsolete_tech",
@@ -313,7 +314,7 @@
       {
         "id": "content.console_errors",
         "r": "fail",
-        "ev": "12 console error(s): Cannot read properties of null (reading 'addEventListener')"
+        "ev": "11 console error(s): Cannot read properties of null (reading 'addEventListener')"
       },
       {
         "id": "gigw.contact",
@@ -517,12 +518,17 @@
     {
       "id": "content.legacy_font",
       "sev": "H",
-      "ev": "ml-ls"
+      "ev": "ml-user"
     },
     {
       "id": "content.broken_links",
       "sev": "H",
       "ev": "2/30 crawled link(s) broken (https://portal.clinicalestablishments.kerala.gov.in/Grievance/lodge_grievance, https://portal.clinicalestablishments.kerala.gov.in/)"
+    },
+    {
+      "id": "avail.ttfb",
+      "sev": "M",
+      "ev": "3203ms"
     },
     {
       "id": "sec.xfo",
@@ -562,7 +568,7 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "46918.50200000001ms"
+      "ev": "47435.377499999995ms"
     },
     {
       "id": "perf.weight",
@@ -603,7 +609,7 @@
     {
       "id": "content.console_errors",
       "sev": "L",
-      "ev": "12 console error(s): Cannot read properties of null (reading 'addEventListener')"
+      "ev": "11 console error(s): Cannot read properties of null (reading 'addEventListener')"
     },
     {
       "id": "gigw.feedback",
@@ -1054,5 +1060,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

@@ -35,11 +35,11 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-09T06:22:33.875Z",
-    "run": "1796797291751",
+    "at": "2026-12-10T10:18:27.193Z",
+    "run": "1796897845340",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 61,
+      "performance": 55,
       "accessibility": 84,
       "best_practices": 88,
       "seo": 92
@@ -220,12 +220,12 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "61/100"
+        "ev": "55/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "7125.902ms"
+        "ev": "7138.656999999999ms"
       },
       {
         "id": "perf.cls",
@@ -383,7 +383,8 @@
       },
       {
         "id": "id.domain_expiry",
-        "r": "pass"
+        "r": "fail",
+        "ev": "59 days left"
       },
       {
         "id": "id.www_consistency",
@@ -453,13 +454,13 @@
     ]
   },
   "score": {
-    "overall": 53,
+    "overall": 51,
     "security": 38,
     "accessibility": 70,
     "content": 46,
     "gigw": 26,
     "performance": 76,
-    "identity": 76
+    "identity": 56
   },
   "status": "needs-work",
   "issues": [
@@ -498,6 +499,11 @@
       "ev": "www.dtpckollam.com"
     },
     {
+      "id": "id.domain_expiry",
+      "sev": "H",
+      "ev": "59 days left"
+    },
+    {
       "id": "sec.hsts",
       "sev": "M"
     },
@@ -526,7 +532,7 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "7125.902ms"
+      "ev": "7138.656999999999ms"
     },
     {
       "id": "perf.weight",
@@ -608,7 +614,7 @@
     {
       "d": "2026-12-10",
       "up": true,
-      "score": 53
+      "score": 51
     },
     {
       "d": "2026-12-09",
@@ -1006,5 +1012,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

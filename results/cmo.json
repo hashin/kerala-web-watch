@@ -35,14 +35,14 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-09T06:06:48.799Z",
-    "run": "1796796060008",
+    "at": "2026-12-10T09:55:47.993Z",
+    "run": "1796896457550",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 0,
-      "accessibility": 0,
-      "best_practices": 0,
-      "seo": 0
+      "performance": 55,
+      "accessibility": 79,
+      "best_practices": 92,
+      "seo": 85
     },
     "axe": {
       "critical": 2,
@@ -53,11 +53,11 @@
     "crawl": {
       "pages": 22,
       "pdfs": 0,
-      "broken": 22
+      "broken": 7
     },
     "tech": {
       "cms": null,
-      "server": null,
+      "server": "Apache",
       "jquery": null
     },
     "checks": [
@@ -67,16 +67,15 @@
       },
       {
         "id": "avail.connect",
-        "r": "fail",
-        "ev": "timeout"
+        "r": "pass"
       },
       {
         "id": "avail.status",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "avail.redirect_offsite",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "avail.parked",
@@ -96,7 +95,7 @@
       },
       {
         "id": "avail.ttfb",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "avail.geo_blocked",
@@ -108,7 +107,7 @@
       },
       {
         "id": "sec.https",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "sec.http_redirect",
@@ -116,15 +115,15 @@
       },
       {
         "id": "sec.cert_valid",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "sec.cert_expiry",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "sec.tls_version",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "sec.hsts",
@@ -132,7 +131,7 @@
       },
       {
         "id": "sec.mixed_content",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "sec.csp",
@@ -217,25 +216,26 @@
       {
         "id": "a11y.lighthouse",
         "r": "pass",
-        "ev": "0/100"
+        "ev": "79/100"
       },
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "0/100"
+        "ev": "55/100"
       },
       {
         "id": "perf.lcp",
-        "r": "na"
+        "r": "fail",
+        "ev": "36294.4945ms"
       },
       {
         "id": "perf.cls",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "perf.weight",
-        "r": "fail",
-        "ev": "9.0MB"
+        "r": "warn",
+        "ev": "7.2MB"
       },
       {
         "id": "perf.viewport",
@@ -282,7 +282,7 @@
       {
         "id": "content.broken_links",
         "r": "fail",
-        "ev": "22/22 crawled link(s) broken (https://keralacm.gov.in/#content, https://keralacm.gov.in/, https://keralacm.gov.in/#skip, ...)"
+        "ev": "7/22 crawled link(s) broken (https://keralacm.gov.in/8455/, https://keralacm.gov.in/6684, https://keralacm.gov.in/6700, ...)"
       },
       {
         "id": "content.broken_pdfs",
@@ -311,7 +311,7 @@
       {
         "id": "content.console_errors",
         "r": "fail",
-        "ev": "8 console error(s): Failed to load resource: the server responded with a status of 403 (Forbidden)"
+        "ev": "7 console error(s): Failed to load resource: the server responded with a status of 403 (Forbidden)"
       },
       {
         "id": "gigw.contact",
@@ -387,19 +387,19 @@
       },
       {
         "id": "id.www_consistency",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "id.robots",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "id.sitemap_xml",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "id.soft_404",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "id.canonical",
@@ -462,14 +462,17 @@
       }
     ]
   },
-  "score": null,
-  "status": "down",
+  "score": {
+    "overall": 50,
+    "security": 72,
+    "accessibility": 40,
+    "content": 32,
+    "gigw": 0,
+    "performance": 71,
+    "identity": 100
+  },
+  "status": "needs-work",
   "issues": [
-    {
-      "id": "avail.connect",
-      "sev": "C",
-      "ev": "timeout"
-    },
     {
       "id": "sec.vuln_js",
       "sev": "H",
@@ -493,7 +496,7 @@
     {
       "id": "content.broken_links",
       "sev": "H",
-      "ev": "22/22 crawled link(s) broken (https://keralacm.gov.in/#content, https://keralacm.gov.in/, https://keralacm.gov.in/#skip, ...)"
+      "ev": "7/22 crawled link(s) broken (https://keralacm.gov.in/8455/, https://keralacm.gov.in/6684, https://keralacm.gov.in/6700, ...)"
     },
     {
       "id": "gigw.contact",
@@ -535,9 +538,14 @@
       "sev": "M"
     },
     {
+      "id": "perf.lcp",
+      "sev": "M",
+      "ev": "36294.4945ms"
+    },
+    {
       "id": "perf.weight",
       "sev": "M",
-      "ev": "9.0MB"
+      "ev": "7.2MB"
     },
     {
       "id": "perf.tap_targets",
@@ -573,7 +581,7 @@
     {
       "id": "content.console_errors",
       "sev": "L",
-      "ev": "8 console error(s): Failed to load resource: the server responded with a status of 403 (Forbidden)"
+      "ev": "7 console error(s): Failed to load resource: the server responded with a status of 403 (Forbidden)"
     },
     {
       "id": "gigw.feedback",
@@ -611,8 +619,8 @@
   "history": [
     {
       "d": "2026-12-10",
-      "up": false,
-      "score": null
+      "up": true,
+      "score": 50
     },
     {
       "d": "2026-12-09",
@@ -1010,5 +1018,5 @@
       "score": 48
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

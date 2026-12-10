@@ -37,14 +37,14 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-09T06:21:30.913Z",
-    "run": "1796796834133",
+    "at": "2026-12-10T10:10:03.196Z",
+    "run": "1796897352745",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 0,
-      "accessibility": 0,
-      "best_practices": 0,
-      "seo": 0
+      "performance": 40,
+      "accessibility": 82,
+      "best_practices": 92,
+      "seo": 69
     },
     "axe": {
       "critical": 8,
@@ -55,11 +55,11 @@
     "crawl": {
       "pages": 30,
       "pdfs": 5,
-      "broken": 24
+      "broken": 0
     },
     "tech": {
       "cms": null,
-      "server": null,
+      "server": "Apache",
       "jquery": null
     },
     "checks": [
@@ -69,16 +69,15 @@
       },
       {
         "id": "avail.connect",
-        "r": "fail",
-        "ev": "timeout"
+        "r": "pass"
       },
       {
         "id": "avail.status",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "avail.redirect_offsite",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "avail.parked",
@@ -98,7 +97,7 @@
       },
       {
         "id": "avail.ttfb",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "avail.geo_blocked",
@@ -110,7 +109,7 @@
       },
       {
         "id": "sec.https",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "sec.http_redirect",
@@ -118,15 +117,15 @@
       },
       {
         "id": "sec.cert_valid",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "sec.cert_expiry",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "sec.tls_version",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "sec.hsts",
@@ -134,7 +133,8 @@
       },
       {
         "id": "sec.mixed_content",
-        "r": "na"
+        "r": "fail",
+        "ev": "href=\"http://envfor.nic.in/\""
       },
       {
         "id": "sec.csp",
@@ -218,20 +218,22 @@
       {
         "id": "a11y.lighthouse",
         "r": "pass",
-        "ev": "0/100"
+        "ev": "82/100"
       },
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "0/100"
+        "ev": "40/100"
       },
       {
         "id": "perf.lcp",
-        "r": "na"
+        "r": "fail",
+        "ev": "6686.457ms"
       },
       {
         "id": "perf.cls",
-        "r": "na"
+        "r": "fail",
+        "ev": "0.37"
       },
       {
         "id": "perf.weight",
@@ -282,8 +284,7 @@
       },
       {
         "id": "content.broken_links",
-        "r": "fail",
-        "ev": "24/30 crawled link(s) broken (https://www.envt.kerala.gov.in/#content, https://www.envt.kerala.gov.in/, https://www.envt.kerala.gov.in/#, ...)"
+        "r": "pass"
       },
       {
         "id": "content.broken_pdfs",
@@ -389,19 +390,19 @@
       },
       {
         "id": "id.www_consistency",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "id.robots",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "id.sitemap_xml",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "id.soft_404",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "id.canonical",
@@ -450,13 +451,21 @@
       }
     ]
   },
-  "score": null,
-  "status": "down",
+  "score": {
+    "overall": 55,
+    "security": 72,
+    "accessibility": 40,
+    "content": 44,
+    "gigw": 22,
+    "performance": 67,
+    "identity": 100
+  },
+  "status": "needs-work",
   "issues": [
     {
-      "id": "avail.connect",
-      "sev": "C",
-      "ev": "timeout"
+      "id": "sec.mixed_content",
+      "sev": "H",
+      "ev": "href=\"http://envfor.nic.in/\""
     },
     {
       "id": "a11y.axe_critical",
@@ -472,11 +481,6 @@
       "id": "content.legacy_font",
       "sev": "H",
       "ev": "ml-shape"
-    },
-    {
-      "id": "content.broken_links",
-      "sev": "H",
-      "ev": "24/30 crawled link(s) broken (https://www.envt.kerala.gov.in/#content, https://www.envt.kerala.gov.in/, https://www.envt.kerala.gov.in/#, ...)"
     },
     {
       "id": "a11y.axe_serious",
@@ -512,6 +516,11 @@
     {
       "id": "gigw.last_updated",
       "sev": "M"
+    },
+    {
+      "id": "perf.lcp",
+      "sev": "M",
+      "ev": "6686.457ms"
     },
     {
       "id": "perf.weight",
@@ -592,6 +601,11 @@
       "sev": "L"
     },
     {
+      "id": "perf.cls",
+      "sev": "L",
+      "ev": "0.37"
+    },
+    {
       "id": "perf.images",
       "sev": "L"
     }
@@ -599,8 +613,8 @@
   "history": [
     {
       "d": "2026-12-10",
-      "up": false,
-      "score": null
+      "up": true,
+      "score": 55
     },
     {
       "d": "2026-12-09",
@@ -1003,5 +1017,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

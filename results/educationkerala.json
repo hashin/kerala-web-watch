@@ -35,11 +35,11 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-08T07:19:38.125Z",
-    "run": "1796714272197",
+    "at": "2026-12-10T09:59:28.555Z",
+    "run": "1796896628476",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 50,
+      "performance": 47,
       "accessibility": 76,
       "best_practices": 100,
       "seo": 77
@@ -53,7 +53,7 @@
     "crawl": {
       "pages": 30,
       "pdfs": 9,
-      "broken": 3
+      "broken": 4
     },
     "tech": {
       "cms": "WordPress 5.0.3",
@@ -221,16 +221,17 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "50/100"
+        "ev": "47/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "8104.316ms"
+        "ev": "8599.637000000002ms"
       },
       {
         "id": "perf.cls",
-        "r": "pass"
+        "r": "fail",
+        "ev": "0.27"
       },
       {
         "id": "perf.weight",
@@ -285,7 +286,8 @@
       },
       {
         "id": "content.broken_pdfs",
-        "r": "pass"
+        "r": "fail",
+        "ev": "1 linked PDF(s) 404: http://kite.kerala.gov.in/KITE/uploads/educationcalendar.pdf"
       },
       {
         "id": "content.broken_images",
@@ -385,7 +387,7 @@
       },
       {
         "id": "id.www_consistency",
-        "r": "pass"
+        "r": "fail"
       },
       {
         "id": "id.robots",
@@ -476,13 +478,13 @@
     ]
   },
   "score": {
-    "overall": 49,
+    "overall": 47,
     "security": 38,
     "accessibility": 42,
-    "content": 46,
+    "content": 36,
     "gigw": 30,
-    "performance": 86,
-    "identity": 91
+    "performance": 82,
+    "identity": 87
   },
   "status": "poor",
   "issues": [
@@ -536,6 +538,11 @@
       "ev": "13 low-contrast element(s)"
     },
     {
+      "id": "content.broken_pdfs",
+      "sev": "M",
+      "ev": "1 linked PDF(s) 404: http://kite.kerala.gov.in/KITE/uploads/educationcalendar.pdf"
+    },
+    {
       "id": "gigw.sitemap",
       "sev": "M"
     },
@@ -558,7 +565,7 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "8104.316ms"
+      "ev": "8599.637000000002ms"
     },
     {
       "id": "id.tech",
@@ -612,7 +619,16 @@
       "sev": "L"
     },
     {
+      "id": "perf.cls",
+      "sev": "L",
+      "ev": "0.27"
+    },
+    {
       "id": "perf.images",
+      "sev": "L"
+    },
+    {
+      "id": "id.www_consistency",
       "sev": "L"
     },
     {
@@ -625,7 +641,7 @@
     {
       "d": "2026-12-10",
       "up": true,
-      "score": 49
+      "score": 47
     },
     {
       "d": "2026-12-09",
@@ -1018,5 +1034,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

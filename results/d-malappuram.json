@@ -35,10 +35,15 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-09T06:07:16.840Z",
-    "run": "1796796221435",
+    "at": "2026-12-10T09:57:50.923Z",
+    "run": "1796896612716",
     "vantage": "gh-us",
-    "lighthouse": null,
+    "lighthouse": {
+      "performance": 56,
+      "accessibility": 84,
+      "best_practices": 69,
+      "seo": 83
+    },
     "axe": {
       "critical": 20,
       "serious": 0,
@@ -48,7 +53,7 @@
     "crawl": {
       "pages": 30,
       "pdfs": 0,
-      "broken": 9
+      "broken": 0
     },
     "tech": {
       "cms": null,
@@ -208,24 +213,27 @@
       },
       {
         "id": "a11y.lighthouse",
-        "r": "na"
+        "r": "pass",
+        "ev": "84/100"
       },
       {
         "id": "perf.lighthouse",
-        "r": "na"
+        "r": "pass",
+        "ev": "56/100"
       },
       {
         "id": "perf.lcp",
-        "r": "na"
+        "r": "fail",
+        "ev": "26435.990749999997ms"
       },
       {
         "id": "perf.cls",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "perf.weight",
         "r": "warn",
-        "ev": "6.7MB"
+        "ev": "4.7MB"
       },
       {
         "id": "perf.viewport",
@@ -233,11 +241,11 @@
       },
       {
         "id": "perf.tap_targets",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "perf.images",
-        "r": "na"
+        "r": "fail"
       },
       {
         "id": "content.copyright_year",
@@ -271,8 +279,7 @@
       },
       {
         "id": "content.broken_links",
-        "r": "fail",
-        "ev": "9/30 crawled link(s) broken (https://malappuram.nic.in/, https://malappuram.nic.in/en/collectrate/, https://malappuram.nic.in/en/tehsil/, ...)"
+        "r": "pass"
       },
       {
         "id": "content.broken_pdfs",
@@ -301,7 +308,7 @@
       {
         "id": "content.console_errors",
         "r": "fail",
-        "ev": "16 console error(s): Refused to apply style from 'https://malappuram.nic.in/wp-content/themes/dbim-theme/css/sliderhelper.css' because its MIME type ('text/html') is not a supported stylesheet MIME type, and strict MIME checking is enabled."
+        "ev": "6 console error(s): Refused to apply style from 'https://malappuram.nic.in/wp-content/themes/dbim-theme/css/sliderhelper.css' because its MIME type ('text/html') is not a supported stylesheet MIME type, and strict MIME checking is enabled."
       },
       {
         "id": "gigw.contact",
@@ -413,7 +420,7 @@
     "screenshot": {
       "desktop": "d-malappuram.webp",
       "mobile": "d-malappuram-m.webp",
-      "phash": "ffff00000000ffff"
+      "phash": "ff7f5f090909ffff"
     },
     "outlinks": [
       {
@@ -446,9 +453,9 @@
         "host": "s3waas.gov.in",
         "count": 5,
         "texts": [
+          "PDF\n                    \n\n                    \n                        HRMS- OA/VFA -FINAL TRANSFER ORDER\n                        Download Document\n                    \n\n                    Opens downloadable PDF document",
           "PDF\n                    \n\n                    \n                        Land Acquisition- Malappuram & Kozhikkode Districts- Munambath kadavu Bridge & approach road -Kondotty Taluk in malappuram , Kozhikkode Taluk in Kozhikkode – Chelembra , Faroke Villages- 11(1) Notification\n                        Download Document\n                    \n\n                    Opens downloadable PDF document",
-          "PDF\n                    \n\n                    \n                        HRMS- OA/VFA -DRAFT TRANSFER ORDER\n                        Download Document\n                    \n\n                    Opens downloadable PDF document",
-          "PDF\n                    \n\n                    \n                        Land Acqusition – Malappuram District-Tirurangadi Taluk- Coastal High Way Reach 6-Approriate Govt.Decision\n                        Download Document\n                    \n\n                    Opens downloadable PDF document"
+          "PDF\n                    \n\n                    \n                        HRMS- OA/VFA -DRAFT TRANSFER ORDER\n                        Download Document\n                    \n\n                    Opens downloadable PDF document"
         ]
       },
       {
@@ -494,12 +501,12 @@
     ]
   },
   "score": {
-    "overall": 60,
+    "overall": 62,
     "security": 48,
     "accessibility": 60,
-    "content": 32,
+    "content": 52,
     "gigw": 60,
-    "performance": 95,
+    "performance": 81,
     "identity": 96
   },
   "status": "needs-work",
@@ -525,11 +532,6 @@
       "ev": "ml-IN"
     },
     {
-      "id": "content.broken_links",
-      "sev": "H",
-      "ev": "9/30 crawled link(s) broken (https://malappuram.nic.in/, https://malappuram.nic.in/en/collectrate/, https://malappuram.nic.in/en/tehsil/, ...)"
-    },
-    {
       "id": "sec.hsts",
       "sev": "M"
     },
@@ -551,9 +553,14 @@
       "sev": "M"
     },
     {
+      "id": "perf.lcp",
+      "sev": "M",
+      "ev": "26435.990749999997ms"
+    },
+    {
       "id": "perf.weight",
       "sev": "M",
-      "ev": "6.7MB"
+      "ev": "4.7MB"
     },
     {
       "id": "sec.csp",
@@ -589,7 +596,7 @@
     {
       "id": "content.console_errors",
       "sev": "L",
-      "ev": "16 console error(s): Refused to apply style from 'https://malappuram.nic.in/wp-content/themes/dbim-theme/css/sliderhelper.css' because its MIME type ('text/html') is not a supported stylesheet MIME type, and strict MIME checking is enabled."
+      "ev": "6 console error(s): Refused to apply style from 'https://malappuram.nic.in/wp-content/themes/dbim-theme/css/sliderhelper.css' because its MIME type ('text/html') is not a supported stylesheet MIME type, and strict MIME checking is enabled."
     },
     {
       "id": "gigw.terms",
@@ -612,6 +619,10 @@
       "sev": "L"
     },
     {
+      "id": "perf.images",
+      "sev": "L"
+    },
+    {
       "id": "id.sitemap_xml",
       "sev": "L",
       "ev": "sitemap.xml returned 404"
@@ -626,7 +637,7 @@
     {
       "d": "2026-12-10",
       "up": true,
-      "score": 60
+      "score": 62
     },
     {
       "d": "2026-12-09",
@@ -1019,5 +1030,5 @@
       "score": 60
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }
