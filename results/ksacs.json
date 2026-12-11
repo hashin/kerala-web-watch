@@ -35,14 +35,14 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-09T06:34:47.971Z",
-    "run": "1796798056555",
+    "at": "2026-12-11T11:29:44.551Z",
+    "run": "1796988367405",
     "vantage": "gh-us",
     "lighthouse": {
       "performance": 31,
       "accessibility": 85,
       "best_practices": 96,
-      "seo": 85
+      "seo": 77
     },
     "axe": {
       "critical": 6,
@@ -53,7 +53,7 @@
     "crawl": {
       "pages": 16,
       "pdfs": 0,
-      "broken": 0
+      "broken": 6
     },
     "tech": {
       "cms": null,
@@ -95,7 +95,8 @@
       },
       {
         "id": "avail.ttfb",
-        "r": "pass"
+        "r": "fail",
+        "ev": "13769ms"
       },
       {
         "id": "avail.geo_blocked",
@@ -226,12 +227,12 @@
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "16527.540000000005ms"
+        "ev": "17043.914000000004ms"
       },
       {
         "id": "perf.cls",
         "r": "fail",
-        "ev": "1.57"
+        "ev": "0.93"
       },
       {
         "id": "perf.weight",
@@ -282,7 +283,8 @@
       },
       {
         "id": "content.broken_links",
-        "r": "pass"
+        "r": "fail",
+        "ev": "6/16 crawled link(s) broken (https://ksacs.kerala.gov.in/world-aids-day-2026/, https://ksacs.kerala.gov.in/%e0%b4%b2%e0%b5%8b%e0%b4%95-%e0%b4%8e%e0%b4%af%e0%b5%8d%e0%b4%a1%e0%b5%8d%e0%b4%b8%e0%b5%8d-%e0%b4%a6%e0%b4%bf%e0%b4%a8-%e0%b4%aa%e0%b4%b0%e0%b4%bf%e0%b4%aa%e0%b4%be%e0%b4%9f%e0%b4%bf/, https://ksacs.kerala.gov.in/ushus/, ...)"
       },
       {
         "id": "content.broken_pdfs",
@@ -386,7 +388,7 @@
       },
       {
         "id": "id.www_consistency",
-        "r": "pass"
+        "r": "na"
       },
       {
         "id": "id.robots",
@@ -394,11 +396,11 @@
       },
       {
         "id": "id.sitemap_xml",
-        "r": "pass"
+        "r": "na"
       },
       {
         "id": "id.soft_404",
-        "r": "pass"
+        "r": "na"
       },
       {
         "id": "id.canonical",
@@ -448,10 +450,10 @@
     ]
   },
   "score": {
-    "overall": 54,
+    "overall": 51,
     "security": 72,
     "accessibility": 40,
-    "content": 56,
+    "content": 36,
     "gigw": 0,
     "performance": 77,
     "identity": 100
@@ -479,12 +481,22 @@
       "ev": "ml-IN"
     },
     {
+      "id": "content.broken_links",
+      "sev": "H",
+      "ev": "6/16 crawled link(s) broken (https://ksacs.kerala.gov.in/world-aids-day-2026/, https://ksacs.kerala.gov.in/%e0%b4%b2%e0%b5%8b%e0%b4%95-%e0%b4%8e%e0%b4%af%e0%b5%8d%e0%b4%a1%e0%b5%8d%e0%b4%b8%e0%b5%8d-%e0%b4%a6%e0%b4%bf%e0%b4%a8-%e0%b4%aa%e0%b4%b0%e0%b4%bf%e0%b4%aa%e0%b4%be%e0%b4%9f%e0%b4%bf/, https://ksacs.kerala.gov.in/ushus/, ...)"
+    },
+    {
       "id": "gigw.contact",
       "sev": "H"
     },
     {
       "id": "gigw.rti",
       "sev": "H"
+    },
+    {
+      "id": "avail.ttfb",
+      "sev": "M",
+      "ev": "13769ms"
     },
     {
       "id": "a11y.axe_serious",
@@ -524,7 +536,7 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "16527.540000000005ms"
+      "ev": "17043.914000000004ms"
     },
     {
       "id": "perf.weight",
@@ -593,7 +605,7 @@
     {
       "id": "perf.cls",
       "sev": "L",
-      "ev": "1.57"
+      "ev": "0.93"
     },
     {
       "id": "perf.images",
@@ -601,6 +613,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-11",
+      "up": true,
+      "score": 51
+    },
     {
       "d": "2026-12-10",
       "up": true,
@@ -997,5 +1014,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

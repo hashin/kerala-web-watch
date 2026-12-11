@@ -35,13 +35,13 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-10T09:57:20.640Z",
-    "run": "1796896593978",
+    "at": "2026-12-11T11:05:54.876Z",
+    "run": "1796987081618",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 52,
+      "performance": 54,
       "accessibility": 84,
-      "best_practices": 69,
+      "best_practices": 73,
       "seo": 83
     },
     "axe": {
@@ -53,11 +53,11 @@
     "crawl": {
       "pages": 30,
       "pdfs": 0,
-      "broken": 0
+      "broken": 1
     },
     "tech": {
       "cms": null,
-      "server": "Apache",
+      "server": null,
       "jquery": null
     },
     "checks": [
@@ -219,12 +219,12 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "52/100"
+        "ev": "54/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "31204.119000000002ms"
+        "ev": "28938.434500000007ms"
       },
       {
         "id": "perf.cls",
@@ -233,7 +233,7 @@
       {
         "id": "perf.weight",
         "r": "fail",
-        "ev": "9.3MB"
+        "ev": "9.5MB"
       },
       {
         "id": "perf.viewport",
@@ -279,7 +279,8 @@
       },
       {
         "id": "content.broken_links",
-        "r": "pass"
+        "r": "warn",
+        "ev": "1/30 crawled link(s) broken (https://thrissur.nic.in/en/administrative-setup/)"
       },
       {
         "id": "content.broken_pdfs",
@@ -287,7 +288,8 @@
       },
       {
         "id": "content.broken_images",
-        "r": "pass"
+        "r": "fail",
+        "ev": "1 broken image(s)"
       },
       {
         "id": "content.malayalam",
@@ -308,7 +310,7 @@
       {
         "id": "content.console_errors",
         "r": "fail",
-        "ev": "6 console error(s): Refused to apply style from 'https://thrissur.nic.in/wp-content/themes/dbim-theme/css/sliderhelper.css' because its MIME type ('text/html') is not a supported stylesheet MIME type, and strict MIME checking is enabled."
+        "ev": "4 console error(s): Failed to load resource: the server responded with a status of 404 (Not Found)"
       },
       {
         "id": "gigw.contact",
@@ -434,7 +436,7 @@
       },
       {
         "host": "digitalindia.gov.in",
-        "count": 2,
+        "count": 1,
         "texts": []
       },
       {
@@ -466,14 +468,19 @@
         "texts": [
           "Ministry of Electronics & Information Technology"
         ]
+      },
+      {
+        "host": "india.gov.in",
+        "count": 1,
+        "texts": []
       }
     ]
   },
   "score": {
-    "overall": 61,
+    "overall": 59,
     "security": 48,
     "accessibility": 60,
-    "content": 52,
+    "content": 38,
     "gigw": 60,
     "performance": 76,
     "identity": 96
@@ -501,6 +508,11 @@
       "ev": "ml-IN"
     },
     {
+      "id": "content.broken_links",
+      "sev": "H",
+      "ev": "1/30 crawled link(s) broken (https://thrissur.nic.in/en/administrative-setup/)"
+    },
+    {
       "id": "sec.hsts",
       "sev": "M"
     },
@@ -524,12 +536,12 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "31204.119000000002ms"
+      "ev": "28938.434500000007ms"
     },
     {
       "id": "perf.weight",
       "sev": "M",
-      "ev": "9.3MB"
+      "ev": "9.5MB"
     },
     {
       "id": "sec.csp",
@@ -559,13 +571,18 @@
       "ev": "tabindex=\"-1\" alongside outline:none"
     },
     {
+      "id": "content.broken_images",
+      "sev": "L",
+      "ev": "1 broken image(s)"
+    },
+    {
       "id": "content.favicon",
       "sev": "L"
     },
     {
       "id": "content.console_errors",
       "sev": "L",
-      "ev": "6 console error(s): Refused to apply style from 'https://thrissur.nic.in/wp-content/themes/dbim-theme/css/sliderhelper.css' because its MIME type ('text/html') is not a supported stylesheet MIME type, and strict MIME checking is enabled."
+      "ev": "4 console error(s): Failed to load resource: the server responded with a status of 404 (Not Found)"
     },
     {
       "id": "gigw.terms",
@@ -603,6 +620,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-11",
+      "up": true,
+      "score": 59
+    },
     {
       "d": "2026-12-10",
       "up": true,
@@ -999,5 +1021,5 @@
       "score": 63
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

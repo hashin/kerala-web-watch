@@ -35,8 +35,8 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-10T10:12:08.028Z",
-    "run": "1796897470319",
+    "at": "2026-12-11T11:16:16.603Z",
+    "run": "1796987696339",
     "vantage": "gh-us",
     "lighthouse": {
       "performance": 35,
@@ -53,7 +53,7 @@
     "crawl": {
       "pages": 30,
       "pdfs": 1,
-      "broken": 0
+      "broken": 1
     },
     "tech": {
       "cms": null,
@@ -225,7 +225,7 @@
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "12758.2055ms"
+        "ev": "7862.103500000002ms"
       },
       {
         "id": "perf.cls",
@@ -234,8 +234,7 @@
       },
       {
         "id": "perf.weight",
-        "r": "warn",
-        "ev": "3.0MB"
+        "r": "pass"
       },
       {
         "id": "perf.viewport",
@@ -281,7 +280,8 @@
       },
       {
         "id": "content.broken_links",
-        "r": "pass"
+        "r": "warn",
+        "ev": "1/30 crawled link(s) broken (https://www.automation.medicalcouncil.kerala.gov.in/index.xhtml)"
       },
       {
         "id": "content.broken_pdfs",
@@ -480,12 +480,12 @@
     ]
   },
   "score": {
-    "overall": 56,
+    "overall": 55,
     "security": 62,
     "accessibility": 50,
-    "content": 48,
+    "content": 38,
     "gigw": 22,
-    "performance": 77,
+    "performance": 82,
     "identity": 100
   },
   "status": "needs-work",
@@ -509,6 +509,11 @@
       "id": "content.legacy_font",
       "sev": "H",
       "ev": "ml-box"
+    },
+    {
+      "id": "content.broken_links",
+      "sev": "H",
+      "ev": "1/30 crawled link(s) broken (https://www.automation.medicalcouncil.kerala.gov.in/index.xhtml)"
     },
     {
       "id": "sec.hsts",
@@ -547,12 +552,7 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "12758.2055ms"
-    },
-    {
-      "id": "perf.weight",
-      "sev": "M",
-      "ev": "3.0MB"
+      "ev": "7862.103500000002ms"
     },
     {
       "id": "sec.xcto",
@@ -634,6 +634,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-11",
+      "up": true,
+      "score": 55
+    },
     {
       "d": "2026-12-10",
       "up": true,
@@ -1040,5 +1045,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

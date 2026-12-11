@@ -35,14 +35,14 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-10T10:04:54.047Z",
-    "run": "1796897058136",
+    "at": "2026-12-11T11:18:17.968Z",
+    "run": "1796987686844",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 60,
+      "performance": 55,
       "accessibility": 88,
       "best_practices": 92,
-      "seo": 91
+      "seo": 83
     },
     "axe": {
       "critical": 4,
@@ -53,7 +53,7 @@
     "crawl": {
       "pages": 26,
       "pdfs": 0,
-      "broken": 0
+      "broken": 6
     },
     "tech": {
       "cms": null,
@@ -95,7 +95,8 @@
       },
       {
         "id": "avail.ttfb",
-        "r": "pass"
+        "r": "fail",
+        "ev": "9085ms"
       },
       {
         "id": "avail.geo_blocked",
@@ -219,12 +220,12 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "60/100"
+        "ev": "55/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "16717.821ms"
+        "ev": "14151.375999999997ms"
       },
       {
         "id": "perf.cls",
@@ -278,7 +279,8 @@
       },
       {
         "id": "content.broken_links",
-        "r": "pass"
+        "r": "fail",
+        "ev": "6/26 crawled link(s) broken (https://sabarimala.kerala.gov.in/helpline.php, https://sabarimala.kerala.gov.in/index.php, https://sabarimala.kerala.gov.in/pilgrim-facilities.php, ...)"
       },
       {
         "id": "content.broken_pdfs",
@@ -307,7 +309,7 @@
       {
         "id": "content.console_errors",
         "r": "fail",
-        "ev": "4 console error(s): Loading the script 'https://www.googletagmanager.com/gtm.js?id=G-4P1D9G2VM8' violates the following Content Security Policy directive: \"script-src 'self' 'nonce-3KNQeE3R7q8Xz4GURwXUrw==' https://cdn.ux4g.gov.in https://cdn.jsdelivr.net\". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The action has been blocked."
+        "ev": "4 console error(s): Loading the script 'https://www.googletagmanager.com/gtm.js?id=G-4P1D9G2VM8' violates the following Content Security Policy directive: \"script-src 'self' 'nonce-Q+ShMF3jXzFTiHsSd9joSw==' https://cdn.ux4g.gov.in https://cdn.jsdelivr.net\". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The action has been blocked."
       },
       {
         "id": "gigw.contact",
@@ -383,7 +385,7 @@
       },
       {
         "id": "id.www_consistency",
-        "r": "fail"
+        "r": "na"
       },
       {
         "id": "id.robots",
@@ -392,12 +394,11 @@
       },
       {
         "id": "id.sitemap_xml",
-        "r": "fail",
-        "ev": "sitemap.xml returned 404"
+        "r": "na"
       },
       {
         "id": "id.soft_404",
-        "r": "pass"
+        "r": "na"
       },
       {
         "id": "id.canonical",
@@ -482,13 +483,13 @@
     ]
   },
   "score": {
-    "overall": 66,
+    "overall": 64,
     "security": 80,
     "accessibility": 60,
-    "content": 76,
+    "content": 56,
     "gigw": 20,
     "performance": 81,
-    "identity": 88
+    "identity": 96
   },
   "status": "needs-work",
   "issues": [
@@ -508,8 +509,18 @@
       "ev": "no \"last updated\" date found"
     },
     {
+      "id": "content.broken_links",
+      "sev": "H",
+      "ev": "6/26 crawled link(s) broken (https://sabarimala.kerala.gov.in/helpline.php, https://sabarimala.kerala.gov.in/index.php, https://sabarimala.kerala.gov.in/pilgrim-facilities.php, ...)"
+    },
+    {
       "id": "gigw.rti",
       "sev": "H"
+    },
+    {
+      "id": "avail.ttfb",
+      "sev": "M",
+      "ev": "9085ms"
     },
     {
       "id": "a11y.axe_serious",
@@ -535,7 +546,7 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "16717.821ms"
+      "ev": "14151.375999999997ms"
     },
     {
       "id": "perf.weight",
@@ -560,7 +571,7 @@
     {
       "id": "content.console_errors",
       "sev": "L",
-      "ev": "4 console error(s): Loading the script 'https://www.googletagmanager.com/gtm.js?id=G-4P1D9G2VM8' violates the following Content Security Policy directive: \"script-src 'self' 'nonce-3KNQeE3R7q8Xz4GURwXUrw==' https://cdn.ux4g.gov.in https://cdn.jsdelivr.net\". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The action has been blocked."
+      "ev": "4 console error(s): Loading the script 'https://www.googletagmanager.com/gtm.js?id=G-4P1D9G2VM8' violates the following Content Security Policy directive: \"script-src 'self' 'nonce-Q+ShMF3jXzFTiHsSd9joSw==' https://cdn.ux4g.gov.in https://cdn.jsdelivr.net\". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The action has been blocked."
     },
     {
       "id": "gigw.feedback",
@@ -587,18 +598,9 @@
       "sev": "L"
     },
     {
-      "id": "id.www_consistency",
-      "sev": "L"
-    },
-    {
       "id": "id.robots",
       "sev": "L",
       "ev": "robots.txt returned 404"
-    },
-    {
-      "id": "id.sitemap_xml",
-      "sev": "L",
-      "ev": "sitemap.xml returned 404"
     },
     {
       "id": "id.canonical",
@@ -611,6 +613,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-11",
+      "up": true,
+      "score": 64
+    },
     {
       "d": "2026-12-10",
       "up": true,
@@ -1017,5 +1024,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

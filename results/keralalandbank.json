@@ -35,11 +35,11 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-10T10:21:26.884Z",
-    "run": "1796898038790",
+    "at": "2026-12-11T11:35:45.372Z",
+    "run": "1796988896628",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 71,
+      "performance": 67,
       "accessibility": 78,
       "best_practices": 96,
       "seo": 69
@@ -95,7 +95,8 @@
       },
       {
         "id": "avail.ttfb",
-        "r": "pass"
+        "r": "warn",
+        "ev": "3638ms"
       },
       {
         "id": "avail.geo_blocked",
@@ -221,7 +222,7 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "71/100"
+        "ev": "67/100"
       },
       {
         "id": "perf.lcp",
@@ -382,8 +383,7 @@
       },
       {
         "id": "id.domain_expiry",
-        "r": "fail",
-        "ev": "12 days left"
+        "r": "na"
       },
       {
         "id": "id.www_consistency",
@@ -469,13 +469,13 @@
     ]
   },
   "score": {
-    "overall": 46,
+    "overall": 48,
     "security": 48,
     "accessibility": 40,
     "content": 46,
     "gigw": 12,
     "performance": 92,
-    "identity": 60
+    "identity": 80
   },
   "status": "poor",
   "issues": [
@@ -509,9 +509,9 @@
       "ev": "keralalandbank.in"
     },
     {
-      "id": "id.domain_expiry",
-      "sev": "H",
-      "ev": "12 days left"
+      "id": "avail.ttfb",
+      "sev": "M",
+      "ev": "3638ms"
     },
     {
       "id": "sec.hsts",
@@ -631,6 +631,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-11",
+      "up": true,
+      "score": 48
+    },
     {
       "d": "2026-12-10",
       "up": true,
@@ -1037,5 +1042,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

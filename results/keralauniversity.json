@@ -37,11 +37,11 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-10T10:01:56.066Z",
-    "run": "1796896835475",
+    "at": "2026-12-11T11:10:01.006Z",
+    "run": "1796987313799",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 57,
+      "performance": 50,
       "accessibility": 82,
       "best_practices": 85,
       "seo": 82
@@ -55,7 +55,7 @@
     "crawl": {
       "pages": 30,
       "pdfs": 18,
-      "broken": 1
+      "broken": 0
     },
     "tech": {
       "cms": null,
@@ -187,8 +187,7 @@
       },
       {
         "id": "a11y.lang",
-        "r": "fail",
-        "ev": "<html lang=\"en\"> vs. 31% Malayalam content"
+        "r": "pass"
       },
       {
         "id": "a11y.alt",
@@ -225,12 +224,12 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "57/100"
+        "ev": "50/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "13123.984499999999ms"
+        "ev": "20707.561500000003ms"
       },
       {
         "id": "perf.cls",
@@ -286,8 +285,7 @@
       },
       {
         "id": "content.broken_links",
-        "r": "warn",
-        "ev": "1/30 crawled link(s) broken (https://www.keralauniversity.ac.in/vice-chancellor)"
+        "r": "pass"
       },
       {
         "id": "content.broken_pdfs",
@@ -561,10 +559,10 @@
     ]
   },
   "score": {
-    "overall": 35,
+    "overall": 42,
     "security": 14,
-    "accessibility": 22,
-    "content": 18,
+    "accessibility": 42,
+    "content": 28,
     "gigw": 40,
     "performance": 86,
     "identity": 88
@@ -591,11 +589,6 @@
       "ev": "6 critical violation(s)"
     },
     {
-      "id": "a11y.lang",
-      "sev": "H",
-      "ev": "<html lang=\"en\"> vs. 31% Malayalam content"
-    },
-    {
       "id": "content.last_updated",
       "sev": "H",
       "ev": "no \"last updated\" date found"
@@ -604,11 +597,6 @@
       "id": "content.legacy_font",
       "sev": "H",
       "ev": "ml-"
-    },
-    {
-      "id": "content.broken_links",
-      "sev": "H",
-      "ev": "1/30 crawled link(s) broken (https://www.keralauniversity.ac.in/vice-chancellor)"
     },
     {
       "id": "sec.xfo",
@@ -658,7 +646,7 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "13123.984499999999ms"
+      "ev": "20707.561500000003ms"
     },
     {
       "id": "sec.csp",
@@ -748,6 +736,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-11",
+      "up": true,
+      "score": 42
+    },
     {
       "d": "2026-12-10",
       "up": true,
@@ -1144,5 +1137,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

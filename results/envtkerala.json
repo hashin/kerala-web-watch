@@ -37,11 +37,11 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-10T10:10:03.196Z",
-    "run": "1796897352745",
+    "at": "2026-12-11T11:22:02.110Z",
+    "run": "1796987715899",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 40,
+      "performance": 36,
       "accessibility": 82,
       "best_practices": 92,
       "seo": 69
@@ -55,7 +55,7 @@
     "crawl": {
       "pages": 30,
       "pdfs": 5,
-      "broken": 0
+      "broken": 7
     },
     "tech": {
       "cms": null,
@@ -97,7 +97,8 @@
       },
       {
         "id": "avail.ttfb",
-        "r": "pass"
+        "r": "fail",
+        "ev": "12224ms"
       },
       {
         "id": "avail.geo_blocked",
@@ -223,22 +224,22 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "40/100"
+        "ev": "36/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "6686.457ms"
+        "ev": "9981.039ms"
       },
       {
         "id": "perf.cls",
         "r": "fail",
-        "ev": "0.37"
+        "ev": "0.42"
       },
       {
         "id": "perf.weight",
         "r": "warn",
-        "ev": "4.2MB"
+        "ev": "7.3MB"
       },
       {
         "id": "perf.viewport",
@@ -284,16 +285,18 @@
       },
       {
         "id": "content.broken_links",
-        "r": "pass"
+        "r": "fail",
+        "ev": "6/30 crawled link(s) broken (https://envt.kerala.gov.in/#content, https://envt.kerala.gov.in/organisation-structure/, https://envt.kerala.gov.in/geospatial-laboratory/, ...)"
       },
       {
         "id": "content.broken_pdfs",
-        "r": "pass"
+        "r": "fail",
+        "ev": "1 linked PDF(s) 404: https://envt.kerala.gov.in/storage/2019/05/Kerala-State-Environment-Policy-2009-malayalam.pdf"
       },
       {
         "id": "content.broken_images",
         "r": "fail",
-        "ev": "1 broken image(s)"
+        "ev": "2 broken image(s)"
       },
       {
         "id": "content.malayalam",
@@ -314,7 +317,7 @@
       {
         "id": "content.console_errors",
         "r": "fail",
-        "ev": "1 console error(s): Failed to load resource: the server responded with a status of 404 (Not Found)"
+        "ev": "2 console error(s): Failed to load resource: the server responded with a status of 404 (Not Found)"
       },
       {
         "id": "gigw.contact",
@@ -390,7 +393,7 @@
       },
       {
         "id": "id.www_consistency",
-        "r": "pass"
+        "r": "na"
       },
       {
         "id": "id.robots",
@@ -398,11 +401,11 @@
       },
       {
         "id": "id.sitemap_xml",
-        "r": "pass"
+        "r": "na"
       },
       {
         "id": "id.soft_404",
-        "r": "pass"
+        "r": "na"
       },
       {
         "id": "id.canonical",
@@ -452,10 +455,10 @@
     ]
   },
   "score": {
-    "overall": 55,
+    "overall": 50,
     "security": 72,
     "accessibility": 40,
-    "content": 44,
+    "content": 14,
     "gigw": 22,
     "performance": 67,
     "identity": 100
@@ -483,6 +486,16 @@
       "ev": "ml-shape"
     },
     {
+      "id": "content.broken_links",
+      "sev": "H",
+      "ev": "6/30 crawled link(s) broken (https://envt.kerala.gov.in/#content, https://envt.kerala.gov.in/organisation-structure/, https://envt.kerala.gov.in/geospatial-laboratory/, ...)"
+    },
+    {
+      "id": "avail.ttfb",
+      "sev": "M",
+      "ev": "12224ms"
+    },
+    {
       "id": "a11y.axe_serious",
       "sev": "M",
       "ev": "15 serious violation(s)"
@@ -496,6 +509,11 @@
       "id": "a11y.contrast",
       "sev": "M",
       "ev": "1 low-contrast element(s)"
+    },
+    {
+      "id": "content.broken_pdfs",
+      "sev": "M",
+      "ev": "1 linked PDF(s) 404: https://envt.kerala.gov.in/storage/2019/05/Kerala-State-Environment-Policy-2009-malayalam.pdf"
     },
     {
       "id": "gigw.sitemap",
@@ -520,12 +538,12 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "6686.457ms"
+      "ev": "9981.039ms"
     },
     {
       "id": "perf.weight",
       "sev": "M",
-      "ev": "4.2MB"
+      "ev": "7.3MB"
     },
     {
       "id": "perf.tap_targets",
@@ -557,7 +575,7 @@
     {
       "id": "content.broken_images",
       "sev": "L",
-      "ev": "1 broken image(s)"
+      "ev": "2 broken image(s)"
     },
     {
       "id": "content.meta_desc",
@@ -570,7 +588,7 @@
     {
       "id": "content.console_errors",
       "sev": "L",
-      "ev": "1 console error(s): Failed to load resource: the server responded with a status of 404 (Not Found)"
+      "ev": "2 console error(s): Failed to load resource: the server responded with a status of 404 (Not Found)"
     },
     {
       "id": "gigw.feedback",
@@ -603,7 +621,7 @@
     {
       "id": "perf.cls",
       "sev": "L",
-      "ev": "0.37"
+      "ev": "0.42"
     },
     {
       "id": "perf.images",
@@ -611,6 +629,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-11",
+      "up": true,
+      "score": 50
+    },
     {
       "d": "2026-12-10",
       "up": true,
@@ -1017,5 +1040,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

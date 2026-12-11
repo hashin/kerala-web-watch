@@ -35,11 +35,11 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-10T10:11:06.250Z",
-    "run": "1796897378765",
+    "at": "2026-12-11T11:14:40.054Z",
+    "run": "1796987593526",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 31,
+      "performance": 32,
       "accessibility": 81,
       "best_practices": 88,
       "seo": 62
@@ -95,7 +95,8 @@
       },
       {
         "id": "avail.ttfb",
-        "r": "pass"
+        "r": "warn",
+        "ev": "4246ms"
       },
       {
         "id": "avail.geo_blocked",
@@ -221,17 +222,17 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "31/100"
+        "ev": "32/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "11803.766499999996ms"
+        "ev": "11809.572499999997ms"
       },
       {
         "id": "perf.cls",
         "r": "fail",
-        "ev": "0.82"
+        "ev": "0.72"
       },
       {
         "id": "perf.weight",
@@ -312,7 +313,7 @@
       {
         "id": "content.console_errors",
         "r": "fail",
-        "ev": "4 console error(s): Creating a worker from 'blob:https://ksotto.kerala.gov.in/4e3d5976-3e33-4cae-a5a7-b4b25f0faa2a' violates the following Content Security Policy directive: \"child-src 'self' https://www.google.com https://maps.google.com https://www.youtube.com https://www.youtube-nocookie.com\". Note that 'worker-src' was not explicitly set, so 'child-src' is used as a fallback. The action has been blocked."
+        "ev": "4 console error(s): Creating a worker from 'blob:https://ksotto.kerala.gov.in/55c6f191-0f2a-4a9d-807a-23e03600d132' violates the following Content Security Policy directive: \"child-src 'self' https://www.google.com https://maps.google.com https://www.youtube.com https://www.youtube-nocookie.com\". Note that 'worker-src' was not explicitly set, so 'child-src' is used as a fallback. The action has been blocked."
       },
       {
         "id": "gigw.contact",
@@ -512,6 +513,11 @@
       "ev": "1/30 crawled link(s) broken (https://www.portal.ksotto.kerala.gov.in/)"
     },
     {
+      "id": "avail.ttfb",
+      "sev": "M",
+      "ev": "4246ms"
+    },
+    {
       "id": "sec.xfo",
       "sev": "M"
     },
@@ -553,7 +559,7 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "11803.766499999996ms"
+      "ev": "11809.572499999997ms"
     },
     {
       "id": "perf.weight",
@@ -590,7 +596,7 @@
     {
       "id": "content.console_errors",
       "sev": "L",
-      "ev": "4 console error(s): Creating a worker from 'blob:https://ksotto.kerala.gov.in/4e3d5976-3e33-4cae-a5a7-b4b25f0faa2a' violates the following Content Security Policy directive: \"child-src 'self' https://www.google.com https://maps.google.com https://www.youtube.com https://www.youtube-nocookie.com\". Note that 'worker-src' was not explicitly set, so 'child-src' is used as a fallback. The action has been blocked."
+      "ev": "4 console error(s): Creating a worker from 'blob:https://ksotto.kerala.gov.in/55c6f191-0f2a-4a9d-807a-23e03600d132' violates the following Content Security Policy directive: \"child-src 'self' https://www.google.com https://maps.google.com https://www.youtube.com https://www.youtube-nocookie.com\". Note that 'worker-src' was not explicitly set, so 'child-src' is used as a fallback. The action has been blocked."
     },
     {
       "id": "gigw.feedback",
@@ -623,7 +629,7 @@
     {
       "id": "perf.cls",
       "sev": "L",
-      "ev": "0.82"
+      "ev": "0.72"
     },
     {
       "id": "perf.images",
@@ -640,6 +646,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-11",
+      "up": true,
+      "score": 52
+    },
     {
       "d": "2026-12-10",
       "up": true,
@@ -1046,5 +1057,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

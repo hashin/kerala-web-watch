@@ -35,10 +35,15 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-10T10:22:33.652Z",
-    "run": "1796898109379",
+    "at": "2026-12-11T11:23:55.004Z",
+    "run": "1796988188804",
     "vantage": "gh-us",
-    "lighthouse": null,
+    "lighthouse": {
+      "performance": 48,
+      "accessibility": 86,
+      "best_practices": 88,
+      "seo": 77
+    },
     "axe": {
       "critical": 0,
       "serious": 11,
@@ -208,24 +213,27 @@
       },
       {
         "id": "a11y.lighthouse",
-        "r": "na"
+        "r": "pass",
+        "ev": "86/100"
       },
       {
         "id": "perf.lighthouse",
-        "r": "na"
+        "r": "pass",
+        "ev": "48/100"
       },
       {
         "id": "perf.lcp",
-        "r": "na"
+        "r": "fail",
+        "ev": "28941.602000000006ms"
       },
       {
         "id": "perf.cls",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "perf.weight",
         "r": "warn",
-        "ev": "5.0MB"
+        "ev": "5.1MB"
       },
       {
         "id": "perf.viewport",
@@ -233,11 +241,11 @@
       },
       {
         "id": "perf.tap_targets",
-        "r": "na"
+        "r": "fail"
       },
       {
         "id": "perf.images",
-        "r": "na"
+        "r": "fail"
       },
       {
         "id": "content.copyright_year",
@@ -407,7 +415,7 @@
       {
         "id": "id.third_party",
         "r": "warn",
-        "ev": "https://www.googletagmanager.com/gtag/js?id=G-X0BSV06SMK&amp;cx=c&amp;gtm=4e6c81, https://www.googletagmanager.com/gtag/js?id=UA-124894103-2&amp;cx=c&amp;gtm=4e6c81, https://www.googletagmanager.com/gtag/js?id=G-6YPTV5TC0F&amp;cx=c&amp;_slc=1, https://www.google-analytics.com/analytics.js, https://www.googletagmanager.com/gtm.js?id=GTM-KWK3DSF, https://www.googletagmanager.com/gtag/js?id&amp;ver=6.9.10, https://www.googletagmanager.com/gtag/js?id=UA-124894103-2"
+        "ev": "https://www.googletagmanager.com/gtag/js?id=G-X0BSV06SMK&amp;cx=c&amp;gtm=4e6c91, https://www.googletagmanager.com/gtag/js?id=UA-124894103-2&amp;cx=c&amp;gtm=4e6c91, https://www.googletagmanager.com/gtag/js?id=G-6YPTV5TC0F&amp;cx=c&amp;_slc=1, https://www.google-analytics.com/analytics.js, https://www.googletagmanager.com/gtm.js?id=GTM-KWK3DSF, https://www.googletagmanager.com/gtag/js?id&amp;ver=6.9.10, https://www.googletagmanager.com/gtag/js?id=UA-124894103-2"
       }
     ],
     "screenshot": {
@@ -494,12 +502,12 @@
     ]
   },
   "score": {
-    "overall": 58,
+    "overall": 56,
     "security": 48,
     "accessibility": 70,
     "content": 48,
     "gigw": 12,
-    "performance": 95,
+    "performance": 71,
     "identity": 100
   },
   "status": "needs-work",
@@ -558,9 +566,18 @@
       "sev": "M"
     },
     {
+      "id": "perf.lcp",
+      "sev": "M",
+      "ev": "28941.602000000006ms"
+    },
+    {
       "id": "perf.weight",
       "sev": "M",
-      "ev": "5.0MB"
+      "ev": "5.1MB"
+    },
+    {
+      "id": "perf.tap_targets",
+      "sev": "M"
     },
     {
       "id": "sec.csp",
@@ -632,16 +649,25 @@
       "sev": "L"
     },
     {
+      "id": "perf.images",
+      "sev": "L"
+    },
+    {
       "id": "gigw.emblem",
       "sev": "I"
     },
     {
       "id": "id.third_party",
       "sev": "I",
-      "ev": "https://www.googletagmanager.com/gtag/js?id=G-X0BSV06SMK&amp;cx=c&amp;gtm=4e6c81, https://www.googletagmanager.com/gtag/js?id=UA-124894103-2&amp;cx=c&amp;gtm=4e6c81, https://www.googletagmanager.com/gtag/js?id=G-6YPTV5TC0F&amp;cx=c&amp;_slc=1, https://www.google-analytics.com/analytics.js, https://www.googletagmanager.com/gtm.js?id=GTM-KWK3DSF, https://www.googletagmanager.com/gtag/js?id&amp;ver=6.9.10, https://www.googletagmanager.com/gtag/js?id=UA-124894103-2"
+      "ev": "https://www.googletagmanager.com/gtag/js?id=G-X0BSV06SMK&amp;cx=c&amp;gtm=4e6c91, https://www.googletagmanager.com/gtag/js?id=UA-124894103-2&amp;cx=c&amp;gtm=4e6c91, https://www.googletagmanager.com/gtag/js?id=G-6YPTV5TC0F&amp;cx=c&amp;_slc=1, https://www.google-analytics.com/analytics.js, https://www.googletagmanager.com/gtm.js?id=GTM-KWK3DSF, https://www.googletagmanager.com/gtag/js?id&amp;ver=6.9.10, https://www.googletagmanager.com/gtag/js?id=UA-124894103-2"
     }
   ],
   "history": [
+    {
+      "d": "2026-12-11",
+      "up": true,
+      "score": 56
+    },
     {
       "d": "2026-12-10",
       "up": true,
@@ -1043,5 +1069,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

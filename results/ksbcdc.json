@@ -35,15 +35,10 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-10T10:24:22.942Z",
-    "run": "1796898200981",
+    "at": "2026-12-11T11:32:22.280Z",
+    "run": "1796988646893",
     "vantage": "gh-us",
-    "lighthouse": {
-      "performance": 32,
-      "accessibility": 78,
-      "best_practices": 69,
-      "seo": 77
-    },
+    "lighthouse": null,
     "axe": {
       "critical": 7,
       "serious": 10,
@@ -95,8 +90,7 @@
       },
       {
         "id": "avail.ttfb",
-        "r": "warn",
-        "ev": "3551ms"
+        "r": "pass"
       },
       {
         "id": "avail.geo_blocked",
@@ -217,28 +211,24 @@
       },
       {
         "id": "a11y.lighthouse",
-        "r": "pass",
-        "ev": "78/100"
+        "r": "na"
       },
       {
         "id": "perf.lighthouse",
-        "r": "pass",
-        "ev": "32/100"
+        "r": "na"
       },
       {
         "id": "perf.lcp",
-        "r": "fail",
-        "ev": "13074.862000000001ms"
+        "r": "na"
       },
       {
         "id": "perf.cls",
-        "r": "fail",
-        "ev": "0.72"
+        "r": "na"
       },
       {
         "id": "perf.weight",
         "r": "fail",
-        "ev": "9.1MB"
+        "ev": "16.1MB"
       },
       {
         "id": "perf.viewport",
@@ -246,11 +236,11 @@
       },
       {
         "id": "perf.tap_targets",
-        "r": "pass"
+        "r": "na"
       },
       {
         "id": "perf.images",
-        "r": "fail"
+        "r": "na"
       },
       {
         "id": "content.copyright_year",
@@ -313,7 +303,7 @@
       {
         "id": "content.console_errors",
         "r": "fail",
-        "ev": "12 console error(s): Cannot read properties of null (reading 'addEventListener')"
+        "ev": "21 console error(s): Cannot read properties of null (reading 'addEventListener')"
       },
       {
         "id": "gigw.contact",
@@ -505,15 +495,15 @@
     ]
   },
   "score": {
-    "overall": 49,
+    "overall": 51,
     "security": 52,
     "accessibility": 30,
     "content": 52,
     "gigw": 36,
-    "performance": 72,
+    "performance": 90,
     "identity": 80
   },
-  "status": "poor",
+  "status": "needs-work",
   "issues": [
     {
       "id": "sec.mixed_content",
@@ -539,11 +529,6 @@
       "id": "id.gov_domain",
       "sev": "H",
       "ev": "ksbcdc.com"
-    },
-    {
-      "id": "avail.ttfb",
-      "sev": "M",
-      "ev": "3551ms"
     },
     {
       "id": "sec.hsts",
@@ -590,14 +575,9 @@
       "sev": "M"
     },
     {
-      "id": "perf.lcp",
-      "sev": "M",
-      "ev": "13074.862000000001ms"
-    },
-    {
       "id": "perf.weight",
       "sev": "M",
-      "ev": "9.1MB"
+      "ev": "16.1MB"
     },
     {
       "id": "sec.xcto",
@@ -629,7 +609,7 @@
     {
       "id": "content.console_errors",
       "sev": "L",
-      "ev": "12 console error(s): Cannot read properties of null (reading 'addEventListener')"
+      "ev": "21 console error(s): Cannot read properties of null (reading 'addEventListener')"
     },
     {
       "id": "gigw.feedback",
@@ -656,20 +636,16 @@
       "sev": "L"
     },
     {
-      "id": "perf.cls",
-      "sev": "L",
-      "ev": "0.72"
-    },
-    {
-      "id": "perf.images",
-      "sev": "L"
-    },
-    {
       "id": "gigw.emblem",
       "sev": "I"
     }
   ],
   "history": [
+    {
+      "d": "2026-12-11",
+      "up": true,
+      "score": 51
+    },
     {
       "d": "2026-12-10",
       "up": true,
@@ -1071,5 +1047,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }
