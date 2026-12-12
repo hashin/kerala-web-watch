@@ -37,11 +37,11 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-10-02T01:27:30.579Z",
-    "run": "1790904221258",
+    "at": "2026-12-12T11:47:46.956Z",
+    "run": "1797076013047",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 57,
+      "performance": 61,
       "accessibility": 82,
       "best_practices": 100,
       "seo": 85
@@ -49,13 +49,13 @@
     "axe": {
       "critical": 0,
       "serious": 3,
-      "moderate": 11,
+      "moderate": 12,
       "minor": 0
     },
     "crawl": {
       "pages": 30,
       "pdfs": 0,
-      "broken": 5
+      "broken": 2
     },
     "tech": {
       "cms": "Drupal 11",
@@ -97,8 +97,7 @@
       },
       {
         "id": "avail.ttfb",
-        "r": "fail",
-        "ev": "20022ms"
+        "r": "pass"
       },
       {
         "id": "avail.geo_blocked",
@@ -181,7 +180,7 @@
       {
         "id": "a11y.axe_moderate_minor",
         "r": "fail",
-        "ev": "11 moderate/minor violation(s)"
+        "ev": "12 moderate/minor violation(s)"
       },
       {
         "id": "a11y.lang",
@@ -222,12 +221,12 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "57/100"
+        "ev": "61/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "25903.134999999995ms"
+        "ev": "25154.68150000001ms"
       },
       {
         "id": "perf.cls",
@@ -236,7 +235,7 @@
       {
         "id": "perf.weight",
         "r": "warn",
-        "ev": "5.2MB"
+        "ev": "5.3MB"
       },
       {
         "id": "perf.viewport",
@@ -282,8 +281,8 @@
       },
       {
         "id": "content.broken_links",
-        "r": "fail",
-        "ev": "5/30 crawled link(s) broken (https://cherpulasserymunicipality.lsgkerala.gov.in/ml, https://nedumangad.lsgkerala.gov.in/node/87, https://cherpulasserymunicipality.lsgkerala.gov.in/en/node/19, ...)"
+        "r": "warn",
+        "ev": "2/30 crawled link(s) broken (https://lsgkerala.gov.in/en/lbelection/electdistrict/2020/3, https://nedumangad.lsgkerala.gov.in/node/87)"
       },
       {
         "id": "content.broken_pdfs",
@@ -539,10 +538,10 @@
     ]
   },
   "score": {
-    "overall": 62,
+    "overall": 64,
     "security": 76,
     "accessibility": 70,
-    "content": 36,
+    "content": 46,
     "gigw": 16,
     "performance": 81,
     "identity": 96
@@ -567,16 +566,11 @@
     {
       "id": "content.broken_links",
       "sev": "H",
-      "ev": "5/30 crawled link(s) broken (https://cherpulasserymunicipality.lsgkerala.gov.in/ml, https://nedumangad.lsgkerala.gov.in/node/87, https://cherpulasserymunicipality.lsgkerala.gov.in/en/node/19, ...)"
+      "ev": "2/30 crawled link(s) broken (https://lsgkerala.gov.in/en/lbelection/electdistrict/2020/3, https://nedumangad.lsgkerala.gov.in/node/87)"
     },
     {
       "id": "gigw.rti",
       "sev": "H"
-    },
-    {
-      "id": "avail.ttfb",
-      "sev": "M",
-      "ev": "20022ms"
     },
     {
       "id": "a11y.axe_serious",
@@ -607,12 +601,12 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "25903.134999999995ms"
+      "ev": "25154.68150000001ms"
     },
     {
       "id": "perf.weight",
       "sev": "M",
-      "ev": "5.2MB"
+      "ev": "5.3MB"
     },
     {
       "id": "sec.csp",
@@ -621,7 +615,7 @@
     {
       "id": "a11y.axe_moderate_minor",
       "sev": "L",
-      "ev": "11 moderate/minor violation(s)"
+      "ev": "12 moderate/minor violation(s)"
     },
     {
       "id": "a11y.headings",
@@ -675,7 +669,7 @@
     {
       "d": "2026-12-12",
       "up": true,
-      "score": 62
+      "score": 64
     },
     {
       "d": "2026-12-11",
@@ -1078,5 +1072,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

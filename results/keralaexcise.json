@@ -35,10 +35,15 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-11T11:22:13.062Z",
-    "run": "1796988103005",
+    "at": "2026-12-12T11:36:16.394Z",
+    "run": "1797075343768",
     "vantage": "gh-us",
-    "lighthouse": null,
+    "lighthouse": {
+      "performance": 51,
+      "accessibility": 83,
+      "best_practices": 100,
+      "seo": 92
+    },
     "axe": {
       "critical": 0,
       "serious": 8,
@@ -115,7 +120,7 @@
       {
         "id": "sec.cert_expiry",
         "r": "warn",
-        "ev": "24 days left"
+        "ev": "23 days left"
       },
       {
         "id": "sec.tls_version",
@@ -209,19 +214,22 @@
       },
       {
         "id": "a11y.lighthouse",
-        "r": "na"
+        "r": "pass",
+        "ev": "83/100"
       },
       {
         "id": "perf.lighthouse",
-        "r": "na"
+        "r": "pass",
+        "ev": "51/100"
       },
       {
         "id": "perf.lcp",
-        "r": "na"
+        "r": "fail",
+        "ev": "36766.8575ms"
       },
       {
         "id": "perf.cls",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "perf.weight",
@@ -234,11 +242,11 @@
       },
       {
         "id": "perf.tap_targets",
-        "r": "na"
+        "r": "fail"
       },
       {
         "id": "perf.images",
-        "r": "na"
+        "r": "fail"
       },
       {
         "id": "content.copyright_year",
@@ -505,12 +513,12 @@
     ]
   },
   "score": {
-    "overall": 62,
+    "overall": 59,
     "security": 50,
     "accessibility": 64,
     "content": 46,
     "gigw": 52,
-    "performance": 90,
+    "performance": 66,
     "identity": 96
   },
   "status": "needs-work",
@@ -518,7 +526,7 @@
     {
       "id": "sec.cert_expiry",
       "sev": "H",
-      "ev": "24 days left"
+      "ev": "23 days left"
     },
     {
       "id": "sec.mixed_content",
@@ -564,9 +572,18 @@
       "sev": "M"
     },
     {
+      "id": "perf.lcp",
+      "sev": "M",
+      "ev": "36766.8575ms"
+    },
+    {
       "id": "perf.weight",
       "sev": "M",
       "ev": "13.1MB"
+    },
+    {
+      "id": "perf.tap_targets",
+      "sev": "M"
     },
     {
       "id": "a11y.axe_moderate_minor",
@@ -611,6 +628,10 @@
       "sev": "L"
     },
     {
+      "id": "perf.images",
+      "sev": "L"
+    },
+    {
       "id": "id.sitemap_xml",
       "sev": "L",
       "ev": "sitemap.xml returned 404"
@@ -624,7 +645,7 @@
     {
       "d": "2026-12-12",
       "up": true,
-      "score": 62
+      "score": 59
     },
     {
       "d": "2026-12-11",
@@ -1027,5 +1048,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

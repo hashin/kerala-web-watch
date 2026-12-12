@@ -35,14 +35,14 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-10T09:56:52.713Z",
-    "run": "1796896567163",
+    "at": "2026-12-12T11:23:31.284Z",
+    "run": "1797074560990",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 56,
+      "performance": 57,
       "accessibility": 94,
-      "best_practices": 69,
-      "seo": 83
+      "best_practices": 73,
+      "seo": 77
     },
     "axe": {
       "critical": 11,
@@ -57,7 +57,7 @@
     },
     "tech": {
       "cms": null,
-      "server": "Apache",
+      "server": null,
       "jquery": null
     },
     "checks": [
@@ -219,12 +219,12 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "56/100"
+        "ev": "57/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "8907.330999999998ms"
+        "ev": "7031.996000000001ms"
       },
       {
         "id": "perf.cls",
@@ -233,7 +233,7 @@
       {
         "id": "perf.weight",
         "r": "warn",
-        "ev": "5.4MB"
+        "ev": "5.6MB"
       },
       {
         "id": "perf.viewport",
@@ -287,7 +287,8 @@
       },
       {
         "id": "content.broken_images",
-        "r": "pass"
+        "r": "fail",
+        "ev": "1 broken image(s)"
       },
       {
         "id": "content.malayalam",
@@ -308,7 +309,7 @@
       {
         "id": "content.console_errors",
         "r": "fail",
-        "ev": "6 console error(s): Refused to apply style from 'https://ernakulam.nic.in/wp-content/themes/dbim-theme/css/sliderhelper.css' because its MIME type ('text/html') is not a supported stylesheet MIME type, and strict MIME checking is enabled."
+        "ev": "4 console error(s): Failed to load resource: the server responded with a status of 404 (Not Found)"
       },
       {
         "id": "gigw.contact",
@@ -434,7 +435,7 @@
       },
       {
         "host": "digitalindia.gov.in",
-        "count": 2,
+        "count": 1,
         "texts": []
       },
       {
@@ -486,6 +487,11 @@
         "host": "s3waas.gov.in",
         "count": 1,
         "texts": []
+      },
+      {
+        "host": "india.gov.in",
+        "count": 1,
+        "texts": []
       }
     ]
   },
@@ -493,7 +499,7 @@
     "overall": 62,
     "security": 48,
     "accessibility": 60,
-    "content": 56,
+    "content": 52,
     "gigw": 60,
     "performance": 81,
     "identity": 96
@@ -544,12 +550,12 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "8907.330999999998ms"
+      "ev": "7031.996000000001ms"
     },
     {
       "id": "perf.weight",
       "sev": "M",
-      "ev": "5.4MB"
+      "ev": "5.6MB"
     },
     {
       "id": "sec.csp",
@@ -579,9 +585,14 @@
       "ev": "tabindex=\"-1\" alongside outline:none"
     },
     {
+      "id": "content.broken_images",
+      "sev": "L",
+      "ev": "1 broken image(s)"
+    },
+    {
       "id": "content.console_errors",
       "sev": "L",
-      "ev": "6 console error(s): Refused to apply style from 'https://ernakulam.nic.in/wp-content/themes/dbim-theme/css/sliderhelper.css' because its MIME type ('text/html') is not a supported stylesheet MIME type, and strict MIME checking is enabled."
+      "ev": "4 console error(s): Failed to load resource: the server responded with a status of 404 (Not Found)"
     },
     {
       "id": "gigw.terms",
@@ -1029,5 +1040,5 @@
       "score": 63
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

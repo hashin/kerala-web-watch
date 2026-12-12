@@ -29,14 +29,14 @@
     "suspect": true
   },
   "deep": {
-    "at": "2026-12-10T09:57:08.475Z",
-    "run": "1796896540290",
+    "at": "2026-12-12T11:26:12.241Z",
+    "run": "1797074694625",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 53,
+      "performance": 49,
       "accessibility": 96,
-      "best_practices": 69,
-      "seo": 77
+      "best_practices": 73,
+      "seo": 92
     },
     "axe": {
       "critical": 10,
@@ -47,11 +47,11 @@
     "crawl": {
       "pages": 30,
       "pdfs": 0,
-      "broken": 0
+      "broken": 1
     },
     "tech": {
       "cms": null,
-      "server": "Apache",
+      "server": null,
       "jquery": null
     },
     "checks": [
@@ -213,12 +213,12 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "53/100"
+        "ev": "49/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "50855.71449999998ms"
+        "ev": "67183.76249999992ms"
       },
       {
         "id": "perf.cls",
@@ -227,7 +227,7 @@
       {
         "id": "perf.weight",
         "r": "fail",
-        "ev": "73.9MB"
+        "ev": "74.1MB"
       },
       {
         "id": "perf.viewport",
@@ -273,7 +273,8 @@
       },
       {
         "id": "content.broken_links",
-        "r": "pass"
+        "r": "warn",
+        "ev": "1/30 crawled link(s) broken (https://palakkad.nic.in/en/employment-exchange/)"
       },
       {
         "id": "content.broken_pdfs",
@@ -281,7 +282,8 @@
       },
       {
         "id": "content.broken_images",
-        "r": "pass"
+        "r": "fail",
+        "ev": "1 broken image(s)"
       },
       {
         "id": "content.malayalam",
@@ -302,7 +304,7 @@
       {
         "id": "content.console_errors",
         "r": "fail",
-        "ev": "6 console error(s): Refused to apply style from 'https://palakkad.nic.in/wp-content/themes/dbim-theme/css/sliderhelper.css' because its MIME type ('text/html') is not a supported stylesheet MIME type, and strict MIME checking is enabled."
+        "ev": "4 console error(s): Failed to load resource: the server responded with a status of 404 (Not Found)"
       },
       {
         "id": "gigw.contact",
@@ -428,7 +430,7 @@
       },
       {
         "host": "digitalindia.gov.in",
-        "count": 2,
+        "count": 1,
         "texts": []
       },
       {
@@ -486,14 +488,19 @@
         "host": "s3waas.gov.in",
         "count": 1,
         "texts": []
+      },
+      {
+        "host": "india.gov.in",
+        "count": 1,
+        "texts": []
       }
     ]
   },
   "score": {
-    "overall": 62,
+    "overall": 60,
     "security": 48,
     "accessibility": 60,
-    "content": 56,
+    "content": 42,
     "gigw": 60,
     "performance": 76,
     "identity": 96
@@ -521,6 +528,11 @@
       "ev": "ml-IN"
     },
     {
+      "id": "content.broken_links",
+      "sev": "H",
+      "ev": "1/30 crawled link(s) broken (https://palakkad.nic.in/en/employment-exchange/)"
+    },
+    {
       "id": "sec.hsts",
       "sev": "M"
     },
@@ -544,12 +556,12 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "50855.71449999998ms"
+      "ev": "67183.76249999992ms"
     },
     {
       "id": "perf.weight",
       "sev": "M",
-      "ev": "73.9MB"
+      "ev": "74.1MB"
     },
     {
       "id": "sec.csp",
@@ -579,9 +591,14 @@
       "ev": "tabindex=\"-1\" alongside outline:none"
     },
     {
+      "id": "content.broken_images",
+      "sev": "L",
+      "ev": "1 broken image(s)"
+    },
+    {
       "id": "content.console_errors",
       "sev": "L",
-      "ev": "6 console error(s): Refused to apply style from 'https://palakkad.nic.in/wp-content/themes/dbim-theme/css/sliderhelper.css' because its MIME type ('text/html') is not a supported stylesheet MIME type, and strict MIME checking is enabled."
+      "ev": "4 console error(s): Failed to load resource: the server responded with a status of 404 (Not Found)"
     },
     {
       "id": "gigw.terms",
@@ -626,7 +643,7 @@
     {
       "d": "2026-12-12",
       "up": true,
-      "score": 62
+      "score": 60
     },
     {
       "d": "2026-12-11",
@@ -1029,5 +1046,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

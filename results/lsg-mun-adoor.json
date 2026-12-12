@@ -37,14 +37,19 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-09T06:26:30.827Z",
-    "run": "1796797549292",
+    "at": "2026-12-12T11:43:48.988Z",
+    "run": "1797075789961",
     "vantage": "gh-us",
-    "lighthouse": null,
+    "lighthouse": {
+      "performance": 56,
+      "accessibility": 85,
+      "best_practices": 100,
+      "seo": 85
+    },
     "axe": {
       "critical": 0,
       "serious": 6,
-      "moderate": 11,
+      "moderate": 12,
       "minor": 0
     },
     "crawl": {
@@ -175,7 +180,7 @@
       {
         "id": "a11y.axe_moderate_minor",
         "r": "fail",
-        "ev": "11 moderate/minor violation(s)"
+        "ev": "12 moderate/minor violation(s)"
       },
       {
         "id": "a11y.lang",
@@ -210,24 +215,27 @@
       },
       {
         "id": "a11y.lighthouse",
-        "r": "na"
+        "r": "pass",
+        "ev": "85/100"
       },
       {
         "id": "perf.lighthouse",
-        "r": "na"
+        "r": "pass",
+        "ev": "56/100"
       },
       {
         "id": "perf.lcp",
-        "r": "na"
+        "r": "fail",
+        "ev": "26177.23500000001ms"
       },
       {
         "id": "perf.cls",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "perf.weight",
         "r": "fail",
-        "ev": "9.1MB"
+        "ev": "9.2MB"
       },
       {
         "id": "perf.viewport",
@@ -235,11 +243,11 @@
       },
       {
         "id": "perf.tap_targets",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "perf.images",
-        "r": "na"
+        "r": "fail"
       },
       {
         "id": "content.copyright_year",
@@ -530,12 +538,12 @@
     ]
   },
   "score": {
-    "overall": 68,
+    "overall": 67,
     "security": 76,
     "accessibility": 70,
     "content": 46,
     "gigw": 40,
-    "performance": 90,
+    "performance": 76,
     "identity": 96
   },
   "status": "needs-work",
@@ -587,9 +595,14 @@
       "sev": "M"
     },
     {
+      "id": "perf.lcp",
+      "sev": "M",
+      "ev": "26177.23500000001ms"
+    },
+    {
       "id": "perf.weight",
       "sev": "M",
-      "ev": "9.1MB"
+      "ev": "9.2MB"
     },
     {
       "id": "sec.csp",
@@ -598,7 +611,7 @@
     {
       "id": "a11y.axe_moderate_minor",
       "sev": "L",
-      "ev": "11 moderate/minor violation(s)"
+      "ev": "12 moderate/minor violation(s)"
     },
     {
       "id": "a11y.headings",
@@ -635,6 +648,10 @@
       "sev": "L"
     },
     {
+      "id": "perf.images",
+      "sev": "L"
+    },
+    {
       "id": "id.sitemap_xml",
       "sev": "L",
       "ev": "sitemap.xml returned 404"
@@ -644,7 +661,7 @@
     {
       "d": "2026-12-12",
       "up": true,
-      "score": 68
+      "score": 67
     },
     {
       "d": "2026-12-11",
@@ -1047,5 +1064,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

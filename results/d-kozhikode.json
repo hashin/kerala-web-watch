@@ -29,12 +29,12 @@
     "suspect": true
   },
   "deep": {
-    "at": "2026-12-10T09:57:20.620Z",
-    "run": "1796896567868",
+    "at": "2026-12-12T11:24:29.175Z",
+    "run": "1797074611286",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 37,
-      "accessibility": 93,
+      "performance": 54,
+      "accessibility": 96,
       "best_practices": 46,
       "seo": 83
     },
@@ -47,11 +47,11 @@
     "crawl": {
       "pages": 30,
       "pdfs": 0,
-      "broken": 1
+      "broken": 0
     },
     "tech": {
       "cms": null,
-      "server": "Apache",
+      "server": null,
       "jquery": null
     },
     "checks": [
@@ -210,17 +210,17 @@
       {
         "id": "a11y.lighthouse",
         "r": "pass",
-        "ev": "93/100"
+        "ev": "96/100"
       },
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "37/100"
+        "ev": "54/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "44031.16127500002ms"
+        "ev": "64928.90721000001ms"
       },
       {
         "id": "perf.cls",
@@ -275,8 +275,7 @@
       },
       {
         "id": "content.broken_links",
-        "r": "warn",
-        "ev": "1/30 crawled link(s) broken (https://kozhikode.nic.in/public-utility-category/postal/)"
+        "r": "pass"
       },
       {
         "id": "content.broken_pdfs",
@@ -306,7 +305,7 @@
       {
         "id": "content.console_errors",
         "r": "fail",
-        "ev": "22 console error(s): Refused to apply style from 'https://kozhikode.nic.in/wp-content/themes/dbim-theme/css/sliderhelper.css' because its MIME type ('text/html') is not a supported stylesheet MIME type, and strict MIME checking is enabled."
+        "ev": "19 console error(s): Failed to load resource: the server responded with a status of 404 (Not Found)"
       },
       {
         "id": "gigw.contact",
@@ -412,7 +411,7 @@
       {
         "id": "id.third_party",
         "r": "warn",
-        "ev": "https://www.googletagmanager.com/gtag/js?id=G-9HR295F7RX&amp;cx=c&amp;gtm=4e6c81, https://www.googletagmanager.com/gtag/js?id=UA-131902160-1"
+        "ev": "https://www.googletagmanager.com/gtag/js?id=G-9HR295F7RX&amp;cx=c&amp;gtm=4e6c91h1, https://www.googletagmanager.com/gtag/js?id=UA-131902160-1"
       }
     ],
     "screenshot": {
@@ -432,7 +431,7 @@
       },
       {
         "host": "digitalindia.gov.in",
-        "count": 2,
+        "count": 1,
         "texts": []
       },
       {
@@ -491,14 +490,19 @@
         "host": "www.nic.in",
         "count": 1,
         "texts": []
+      },
+      {
+        "host": "india.gov.in",
+        "count": 1,
+        "texts": []
       }
     ]
   },
   "score": {
-    "overall": 56,
+    "overall": 58,
     "security": 48,
     "accessibility": 40,
-    "content": 42,
+    "content": 52,
     "gigw": 70,
     "performance": 76,
     "identity": 96
@@ -524,11 +528,6 @@
       "id": "content.legacy_font",
       "sev": "H",
       "ev": "ml-IN"
-    },
-    {
-      "id": "content.broken_links",
-      "sev": "H",
-      "ev": "1/30 crawled link(s) broken (https://kozhikode.nic.in/public-utility-category/postal/)"
     },
     {
       "id": "sec.hsts",
@@ -560,7 +559,7 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "44031.16127500002ms"
+      "ev": "64928.90721000001ms"
     },
     {
       "id": "perf.weight",
@@ -602,7 +601,7 @@
     {
       "id": "content.console_errors",
       "sev": "L",
-      "ev": "22 console error(s): Refused to apply style from 'https://kozhikode.nic.in/wp-content/themes/dbim-theme/css/sliderhelper.css' because its MIME type ('text/html') is not a supported stylesheet MIME type, and strict MIME checking is enabled."
+      "ev": "19 console error(s): Failed to load resource: the server responded with a status of 404 (Not Found)"
     },
     {
       "id": "gigw.terms",
@@ -640,14 +639,14 @@
     {
       "id": "id.third_party",
       "sev": "I",
-      "ev": "https://www.googletagmanager.com/gtag/js?id=G-9HR295F7RX&amp;cx=c&amp;gtm=4e6c81, https://www.googletagmanager.com/gtag/js?id=UA-131902160-1"
+      "ev": "https://www.googletagmanager.com/gtag/js?id=G-9HR295F7RX&amp;cx=c&amp;gtm=4e6c91h1, https://www.googletagmanager.com/gtag/js?id=UA-131902160-1"
     }
   ],
   "history": [
     {
       "d": "2026-12-12",
       "up": true,
-      "score": 56
+      "score": 58
     },
     {
       "d": "2026-12-11",
@@ -1050,5 +1049,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

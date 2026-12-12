@@ -35,13 +35,13 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-01T10:12:59.683Z",
-    "run": "1796119880805",
+    "at": "2026-12-12T11:25:13.737Z",
+    "run": "1797074669176",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 55,
+      "performance": 56,
       "accessibility": 87,
-      "best_practices": 69,
+      "best_practices": 73,
       "seo": 83
     },
     "axe": {
@@ -57,7 +57,7 @@
     },
     "tech": {
       "cms": null,
-      "server": "Apache",
+      "server": null,
       "jquery": null
     },
     "checks": [
@@ -221,12 +221,12 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "55/100"
+        "ev": "56/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "69666.43699999998ms"
+        "ev": "27238.9565ms"
       },
       {
         "id": "perf.cls",
@@ -234,8 +234,8 @@
       },
       {
         "id": "perf.weight",
-        "r": "fail",
-        "ev": "8.1MB"
+        "r": "warn",
+        "ev": "5.5MB"
       },
       {
         "id": "perf.viewport",
@@ -290,7 +290,7 @@
       {
         "id": "content.broken_images",
         "r": "fail",
-        "ev": "4 broken image(s)"
+        "ev": "3 broken image(s)"
       },
       {
         "id": "content.malayalam",
@@ -311,7 +311,7 @@
       {
         "id": "content.console_errors",
         "r": "fail",
-        "ev": "18 console error(s): Refused to apply style from 'https://wayanad.gov.in/wp-content/themes/dbim-theme/css/sliderhelper.css' because its MIME type ('text/html') is not a supported stylesheet MIME type, and strict MIME checking is enabled."
+        "ev": "7 console error(s): Failed to load resource: the server responded with a status of 404 (Not Found)"
       },
       {
         "id": "gigw.contact",
@@ -428,7 +428,7 @@
     "outlinks": [
       {
         "host": "digitalindia.gov.in",
-        "count": 2,
+        "count": 1,
         "texts": []
       },
       {
@@ -460,6 +460,11 @@
         "texts": [
           "Ministry of Electronics & Information Technology"
         ]
+      },
+      {
+        "host": "india.gov.in",
+        "count": 1,
+        "texts": []
       }
     ]
   },
@@ -469,7 +474,7 @@
     "accessibility": 40,
     "content": 48,
     "gigw": 42,
-    "performance": 76,
+    "performance": 81,
     "identity": 96
   },
   "status": "needs-work",
@@ -532,12 +537,12 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "69666.43699999998ms"
+      "ev": "27238.9565ms"
     },
     {
       "id": "perf.weight",
       "sev": "M",
-      "ev": "8.1MB"
+      "ev": "5.5MB"
     },
     {
       "id": "sec.csp",
@@ -569,7 +574,7 @@
     {
       "id": "content.broken_images",
       "sev": "L",
-      "ev": "4 broken image(s)"
+      "ev": "3 broken image(s)"
     },
     {
       "id": "content.favicon",
@@ -578,7 +583,7 @@
     {
       "id": "content.console_errors",
       "sev": "L",
-      "ev": "18 console error(s): Refused to apply style from 'https://wayanad.gov.in/wp-content/themes/dbim-theme/css/sliderhelper.css' because its MIME type ('text/html') is not a supported stylesheet MIME type, and strict MIME checking is enabled."
+      "ev": "7 console error(s): Failed to load resource: the server responded with a status of 404 (Not Found)"
     },
     {
       "id": "gigw.feedback",
@@ -1034,5 +1039,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

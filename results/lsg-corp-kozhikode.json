@@ -35,8 +35,8 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-10-06T02:09:10.963Z",
-    "run": "1791252502711",
+    "at": "2026-12-12T11:41:45.435Z",
+    "run": "1797075658250",
     "vantage": "gh-us",
     "lighthouse": {
       "performance": 56,
@@ -47,13 +47,13 @@
     "axe": {
       "critical": 0,
       "serious": 5,
-      "moderate": 10,
+      "moderate": 11,
       "minor": 0
     },
     "crawl": {
       "pages": 30,
       "pdfs": 0,
-      "broken": 0
+      "broken": 1
     },
     "tech": {
       "cms": "Drupal 11",
@@ -178,7 +178,7 @@
       {
         "id": "a11y.axe_moderate_minor",
         "r": "fail",
-        "ev": "10 moderate/minor violation(s)"
+        "ev": "11 moderate/minor violation(s)"
       },
       {
         "id": "a11y.lang",
@@ -224,7 +224,7 @@
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "34800.254ms"
+        "ev": "35684.52749999998ms"
       },
       {
         "id": "perf.cls",
@@ -233,7 +233,7 @@
       {
         "id": "perf.weight",
         "r": "fail",
-        "ev": "10.6MB"
+        "ev": "10.7MB"
       },
       {
         "id": "perf.viewport",
@@ -279,7 +279,8 @@
       },
       {
         "id": "content.broken_links",
-        "r": "pass"
+        "r": "warn",
+        "ev": "1/30 crawled link(s) broken (https://lsgkerala.gov.in/en/lbelection/electdistrict/2020/3)"
       },
       {
         "id": "content.broken_pdfs",
@@ -570,6 +571,11 @@
       "ev": "ml-user"
     },
     {
+      "id": "content.broken_links",
+      "sev": "H",
+      "ev": "1/30 crawled link(s) broken (https://lsgkerala.gov.in/en/lbelection/electdistrict/2020/3)"
+    },
+    {
       "id": "gigw.rti",
       "sev": "H"
     },
@@ -606,12 +612,12 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "34800.254ms"
+      "ev": "35684.52749999998ms"
     },
     {
       "id": "perf.weight",
       "sev": "M",
-      "ev": "10.6MB"
+      "ev": "10.7MB"
     },
     {
       "id": "sec.csp",
@@ -624,7 +630,7 @@
     {
       "id": "a11y.axe_moderate_minor",
       "sev": "L",
-      "ev": "10 moderate/minor violation(s)"
+      "ev": "11 moderate/minor violation(s)"
     },
     {
       "id": "a11y.headings",
@@ -1091,5 +1097,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

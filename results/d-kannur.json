@@ -35,18 +35,18 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-10T09:56:53.315Z",
-    "run": "1796896564189",
+    "at": "2026-12-12T11:24:54.622Z",
+    "run": "1797074631911",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 47,
+      "performance": 49,
       "accessibility": 93,
       "best_practices": 65,
-      "seo": 83
+      "seo": 92
     },
     "axe": {
       "critical": 15,
-      "serious": 1,
+      "serious": 10,
       "moderate": 1,
       "minor": 18
     },
@@ -57,7 +57,7 @@
     },
     "tech": {
       "cms": null,
-      "server": "Apache",
+      "server": null,
       "jquery": null
     },
     "checks": [
@@ -174,7 +174,7 @@
       {
         "id": "a11y.axe_serious",
         "r": "fail",
-        "ev": "1 serious violation(s)"
+        "ev": "10 serious violation(s)"
       },
       {
         "id": "a11y.axe_moderate_minor",
@@ -192,7 +192,7 @@
       {
         "id": "a11y.contrast",
         "r": "fail",
-        "ev": "1 low-contrast element(s)"
+        "ev": "10 low-contrast element(s)"
       },
       {
         "id": "a11y.headings",
@@ -221,12 +221,12 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "47/100"
+        "ev": "49/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "131529.65799999985ms"
+        "ev": "5387.0329999999985ms"
       },
       {
         "id": "perf.cls",
@@ -310,7 +310,7 @@
       {
         "id": "content.console_errors",
         "r": "fail",
-        "ev": "7 console error(s): Refused to apply style from 'https://kannur.nic.in/wp-content/themes/dbim-theme/css/sliderhelper.css' because its MIME type ('text/html') is not a supported stylesheet MIME type, and strict MIME checking is enabled."
+        "ev": "4 console error(s): Failed to load resource: the server responded with a status of 404 (Not Found)"
       },
       {
         "id": "gigw.contact",
@@ -435,7 +435,7 @@
       },
       {
         "host": "digitalindia.gov.in",
-        "count": 2,
+        "count": 1,
         "texts": []
       },
       {
@@ -484,6 +484,11 @@
         "host": "s3waas.gov.in",
         "count": 1,
         "texts": []
+      },
+      {
+        "host": "india.gov.in",
+        "count": 1,
+        "texts": []
       }
     ]
   },
@@ -529,12 +534,12 @@
     {
       "id": "a11y.axe_serious",
       "sev": "M",
-      "ev": "1 serious violation(s)"
+      "ev": "10 serious violation(s)"
     },
     {
       "id": "a11y.contrast",
       "sev": "M",
-      "ev": "1 low-contrast element(s)"
+      "ev": "10 low-contrast element(s)"
     },
     {
       "id": "a11y.labels",
@@ -552,7 +557,7 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "131529.65799999985ms"
+      "ev": "5387.0329999999985ms"
     },
     {
       "id": "perf.weight",
@@ -589,7 +594,7 @@
     {
       "id": "content.console_errors",
       "sev": "L",
-      "ev": "7 console error(s): Refused to apply style from 'https://kannur.nic.in/wp-content/themes/dbim-theme/css/sliderhelper.css' because its MIME type ('text/html') is not a supported stylesheet MIME type, and strict MIME checking is enabled."
+      "ev": "4 console error(s): Failed to load resource: the server responded with a status of 404 (Not Found)"
     },
     {
       "id": "gigw.terms",
@@ -1032,5 +1037,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

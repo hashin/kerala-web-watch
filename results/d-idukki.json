@@ -35,8 +35,8 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-10T09:55:40.288Z",
-    "run": "1796896488346",
+    "at": "2026-12-12T11:23:49.028Z",
+    "run": "1797074577940",
     "vantage": "gh-us",
     "lighthouse": {
       "performance": 54,
@@ -57,7 +57,7 @@
     },
     "tech": {
       "cms": null,
-      "server": "Apache",
+      "server": null,
       "jquery": null
     },
     "checks": [
@@ -224,7 +224,7 @@
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "31482.139249999993ms"
+        "ev": "31609.9395ms"
       },
       {
         "id": "perf.cls",
@@ -287,7 +287,8 @@
       },
       {
         "id": "content.broken_images",
-        "r": "pass"
+        "r": "fail",
+        "ev": "1 broken image(s)"
       },
       {
         "id": "content.malayalam",
@@ -308,7 +309,7 @@
       {
         "id": "content.console_errors",
         "r": "fail",
-        "ev": "6 console error(s): Refused to apply style from 'https://idukki.nic.in/wp-content/themes/dbim-theme/css/sliderhelper.css' because its MIME type ('text/html') is not a supported stylesheet MIME type, and strict MIME checking is enabled."
+        "ev": "4 console error(s): Failed to load resource: the server responded with a status of 404 (Not Found)"
       },
       {
         "id": "gigw.contact",
@@ -433,16 +434,16 @@
       },
       {
         "host": "digitalindia.gov.in",
-        "count": 2,
+        "count": 1,
         "texts": []
       },
       {
         "host": "s3waas.gov.in",
         "count": 6,
         "texts": [
+          "PDF\n                    \n\n                    \n                        Development of Peerumed Taluk Hospital- Form of Priliminary notification to be issued by the collector under sub section (1) of section 11 notification\n                        Download Document\n                    \n\n                    Opens downloadable PDF document",
           "PDF\n                    \n\n                    \n                        Land Acquisition – Development of Pappootty Hall-Vengalloor Riverview Road – Section 19(1) Declaration – Regarding the publication of the Gazette notification\n                        Download Document\n                    \n\n                    Opens downloadable PDF document",
-          "PDF\n                    \n\n                    \n                        Development of Peerumade Taluk Hospital – Social Impact Assessment Study in Connection with Land Acquisition – Report and Recommendations of the Expert Committee’s Meeting – District Collector’s Order Approving the Land Acquisition Proceedings under\n                        Download Document\n                    \n\n                    Opens downloadable PDF document",
-          "PDF\n                    \n\n                    \n                        Orange Alert Idukki District : Precaution – 06 June 2026\n                        Download Document\n                    \n\n                    Opens downloadable PDF document"
+          "PDF\n                    \n\n                    \n                        Development of Peerumade Taluk Hospital – Social Impact Assessment Study in Connection with Land Acquisition – Report and Recommendations of the Expert Committee’s Meeting – District Collector’s Order Approving the Land Acquisition Proceedings under\n                        Download Document\n                    \n\n                    Opens downloadable PDF document"
         ]
       },
       {
@@ -458,14 +459,19 @@
         "texts": [
           "Ministry of Electronics & Information Technology"
         ]
+      },
+      {
+        "host": "india.gov.in",
+        "count": 1,
+        "texts": []
       }
     ]
   },
   "score": {
-    "overall": 61,
+    "overall": 60,
     "security": 48,
     "accessibility": 60,
-    "content": 52,
+    "content": 48,
     "gigw": 60,
     "performance": 76,
     "identity": 96
@@ -516,7 +522,7 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "31482.139249999993ms"
+      "ev": "31609.9395ms"
     },
     {
       "id": "perf.weight",
@@ -551,13 +557,18 @@
       "ev": "tabindex=\"-1\" alongside outline:none"
     },
     {
+      "id": "content.broken_images",
+      "sev": "L",
+      "ev": "1 broken image(s)"
+    },
+    {
       "id": "content.favicon",
       "sev": "L"
     },
     {
       "id": "content.console_errors",
       "sev": "L",
-      "ev": "6 console error(s): Refused to apply style from 'https://idukki.nic.in/wp-content/themes/dbim-theme/css/sliderhelper.css' because its MIME type ('text/html') is not a supported stylesheet MIME type, and strict MIME checking is enabled."
+      "ev": "4 console error(s): Failed to load resource: the server responded with a status of 404 (Not Found)"
     },
     {
       "id": "gigw.terms",
@@ -602,7 +613,7 @@
     {
       "d": "2026-12-12",
       "up": true,
-      "score": 61
+      "score": 60
     },
     {
       "d": "2026-12-11",
@@ -1005,5 +1016,5 @@
       "score": 65
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

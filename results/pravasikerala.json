@@ -35,11 +35,11 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-11T11:18:17.280Z",
-    "run": "1796987776605",
+    "at": "2026-12-12T11:55:52.202Z",
+    "run": "1797076439159",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 31,
+      "performance": 35,
       "accessibility": 84,
       "best_practices": 92,
       "seo": 92
@@ -95,7 +95,8 @@
       },
       {
         "id": "avail.ttfb",
-        "r": "pass"
+        "r": "warn",
+        "ev": "3845ms"
       },
       {
         "id": "avail.geo_blocked",
@@ -219,22 +220,22 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "31/100"
+        "ev": "35/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "41937.17749999999ms"
+        "ev": "39948.226499999946ms"
       },
       {
         "id": "perf.cls",
         "r": "fail",
-        "ev": "0.92"
+        "ev": "0.45"
       },
       {
         "id": "perf.weight",
         "r": "fail",
-        "ev": "51.2MB"
+        "ev": "48.2MB"
       },
       {
         "id": "perf.viewport",
@@ -420,7 +421,7 @@
     "screenshot": {
       "desktop": "pravasikerala.webp",
       "mobile": "pravasikerala-m.webp",
-      "phash": "ffffc3c0c1800000"
+      "phash": "ffff7f0013730000"
     },
     "outlinks": [
       {
@@ -489,6 +490,11 @@
       "ev": "pravasikerala.org"
     },
     {
+      "id": "avail.ttfb",
+      "sev": "M",
+      "ev": "3845ms"
+    },
+    {
       "id": "a11y.axe_serious",
       "sev": "M",
       "ev": "24 serious violation(s)"
@@ -514,12 +520,12 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "41937.17749999999ms"
+      "ev": "39948.226499999946ms"
     },
     {
       "id": "perf.weight",
       "sev": "M",
-      "ev": "51.2MB"
+      "ev": "48.2MB"
     },
     {
       "id": "sec.csp",
@@ -562,7 +568,7 @@
     {
       "id": "perf.cls",
       "sev": "L",
-      "ev": "0.92"
+      "ev": "0.45"
     },
     {
       "id": "perf.images",
@@ -999,5 +1005,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

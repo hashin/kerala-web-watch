@@ -37,11 +37,11 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-11-20T02:52:19.898Z",
-    "run": "1795143091638",
+    "at": "2026-12-12T11:49:44.182Z",
+    "run": "1797076141363",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 60,
+      "performance": 62,
       "accessibility": 82,
       "best_practices": 100,
       "seo": 85
@@ -49,13 +49,13 @@
     "axe": {
       "critical": 0,
       "serious": 4,
-      "moderate": 10,
+      "moderate": 11,
       "minor": 0
     },
     "crawl": {
       "pages": 30,
       "pdfs": 0,
-      "broken": 0
+      "broken": 1
     },
     "tech": {
       "cms": "Drupal 11",
@@ -180,7 +180,7 @@
       {
         "id": "a11y.axe_moderate_minor",
         "r": "fail",
-        "ev": "10 moderate/minor violation(s)"
+        "ev": "11 moderate/minor violation(s)"
       },
       {
         "id": "a11y.lang",
@@ -221,12 +221,12 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "60/100"
+        "ev": "62/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "39350.526ms"
+        "ev": "7004.3225ms"
       },
       {
         "id": "perf.cls",
@@ -235,7 +235,7 @@
       {
         "id": "perf.weight",
         "r": "fail",
-        "ev": "10.2MB"
+        "ev": "10.3MB"
       },
       {
         "id": "perf.viewport",
@@ -281,7 +281,8 @@
       },
       {
         "id": "content.broken_links",
-        "r": "pass"
+        "r": "warn",
+        "ev": "1/30 crawled link(s) broken (https://perinthalmannamunicipality.lsgkerala.gov.in/ml/sitemap.xml)"
       },
       {
         "id": "content.broken_pdfs",
@@ -551,10 +552,10 @@
     ]
   },
   "score": {
-    "overall": 68,
+    "overall": 66,
     "security": 76,
     "accessibility": 70,
-    "content": 56,
+    "content": 46,
     "gigw": 36,
     "performance": 76,
     "identity": 96
@@ -575,6 +576,11 @@
       "id": "content.legacy_font",
       "sev": "H",
       "ev": "ml-user"
+    },
+    {
+      "id": "content.broken_links",
+      "sev": "H",
+      "ev": "1/30 crawled link(s) broken (https://perinthalmannamunicipality.lsgkerala.gov.in/ml/sitemap.xml)"
     },
     {
       "id": "a11y.axe_serious",
@@ -605,12 +611,12 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "39350.526ms"
+      "ev": "7004.3225ms"
     },
     {
       "id": "perf.weight",
       "sev": "M",
-      "ev": "10.2MB"
+      "ev": "10.3MB"
     },
     {
       "id": "sec.csp",
@@ -619,7 +625,7 @@
     {
       "id": "a11y.axe_moderate_minor",
       "sev": "L",
-      "ev": "10 moderate/minor violation(s)"
+      "ev": "11 moderate/minor violation(s)"
     },
     {
       "id": "a11y.headings",
@@ -673,7 +679,7 @@
     {
       "d": "2026-12-12",
       "up": true,
-      "score": 68
+      "score": 66
     },
     {
       "d": "2026-12-11",
@@ -1076,5 +1082,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

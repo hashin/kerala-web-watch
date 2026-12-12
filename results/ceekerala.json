@@ -37,23 +37,23 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-11T11:11:46.377Z",
-    "run": "1796987459853",
+    "at": "2026-12-12T11:32:49.110Z",
+    "run": "1797075122419",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 60,
-      "accessibility": 67,
+      "performance": 58,
+      "accessibility": 64,
       "best_practices": 96,
       "seo": 91
     },
     "axe": {
-      "critical": 1,
-      "serious": 7,
+      "critical": 2,
+      "serious": 8,
       "moderate": 11,
       "minor": 0
     },
     "crawl": {
-      "pages": 27,
+      "pages": 28,
       "pdfs": 6,
       "broken": 0
     },
@@ -170,12 +170,12 @@
       {
         "id": "a11y.axe_critical",
         "r": "fail",
-        "ev": "1 critical violation(s)"
+        "ev": "2 critical violation(s)"
       },
       {
         "id": "a11y.axe_serious",
         "r": "fail",
-        "ev": "7 serious violation(s)"
+        "ev": "8 serious violation(s)"
       },
       {
         "id": "a11y.axe_moderate_minor",
@@ -184,7 +184,8 @@
       },
       {
         "id": "a11y.lang",
-        "r": "pass"
+        "r": "fail",
+        "ev": "<html lang=\"en\"> vs. 117% Malayalam content"
       },
       {
         "id": "a11y.alt",
@@ -193,7 +194,7 @@
       {
         "id": "a11y.contrast",
         "r": "fail",
-        "ev": "6 low-contrast element(s)"
+        "ev": "7 low-contrast element(s)"
       },
       {
         "id": "a11y.headings",
@@ -215,17 +216,17 @@
       {
         "id": "a11y.lighthouse",
         "r": "pass",
-        "ev": "67/100"
+        "ev": "64/100"
       },
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "60/100"
+        "ev": "58/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "7882.531000000001ms"
+        "ev": "8109.23ms"
       },
       {
         "id": "perf.cls",
@@ -433,9 +434,9 @@
     ]
   },
   "score": {
-    "overall": 61,
+    "overall": 56,
     "security": 76,
-    "accessibility": 52,
+    "accessibility": 32,
     "content": 48,
     "gigw": 28,
     "performance": 86,
@@ -450,7 +451,12 @@
     {
       "id": "a11y.axe_critical",
       "sev": "H",
-      "ev": "1 critical violation(s)"
+      "ev": "2 critical violation(s)"
+    },
+    {
+      "id": "a11y.lang",
+      "sev": "H",
+      "ev": "<html lang=\"en\"> vs. 117% Malayalam content"
     },
     {
       "id": "content.last_updated",
@@ -465,12 +471,12 @@
     {
       "id": "a11y.axe_serious",
       "sev": "M",
-      "ev": "7 serious violation(s)"
+      "ev": "8 serious violation(s)"
     },
     {
       "id": "a11y.contrast",
       "sev": "M",
-      "ev": "6 low-contrast element(s)"
+      "ev": "7 low-contrast element(s)"
     },
     {
       "id": "gigw.sitemap",
@@ -491,7 +497,7 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "7882.531000000001ms"
+      "ev": "8109.23ms"
     },
     {
       "id": "sec.referrer",
@@ -583,7 +589,7 @@
     {
       "d": "2026-12-12",
       "up": true,
-      "score": 61
+      "score": 56
     },
     {
       "d": "2026-12-11",
@@ -991,5 +997,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

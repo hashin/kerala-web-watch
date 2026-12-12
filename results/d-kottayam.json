@@ -29,13 +29,13 @@
     "suspect": true
   },
   "deep": {
-    "at": "2026-12-10T09:55:55.295Z",
-    "run": "1796896477441",
+    "at": "2026-12-12T11:26:21.667Z",
+    "run": "1797074726414",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 53,
+      "performance": 52,
       "accessibility": 96,
-      "best_practices": 69,
+      "best_practices": 73,
       "seo": 92
     },
     "axe": {
@@ -47,11 +47,11 @@
     "crawl": {
       "pages": 30,
       "pdfs": 0,
-      "broken": 1
+      "broken": 0
     },
     "tech": {
       "cms": null,
-      "server": "Apache",
+      "server": null,
       "jquery": null
     },
     "checks": [
@@ -114,7 +114,7 @@
       {
         "id": "sec.cert_expiry",
         "r": "warn",
-        "ev": "18 days left"
+        "ev": "16 days left"
       },
       {
         "id": "sec.tls_version",
@@ -214,12 +214,12 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "53/100"
+        "ev": "52/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "42000.08649999999ms"
+        "ev": "48469.26400000002ms"
       },
       {
         "id": "perf.cls",
@@ -228,7 +228,7 @@
       {
         "id": "perf.weight",
         "r": "fail",
-        "ev": "36.8MB"
+        "ev": "36.7MB"
       },
       {
         "id": "perf.viewport",
@@ -274,8 +274,7 @@
       },
       {
         "id": "content.broken_links",
-        "r": "warn",
-        "ev": "1/30 crawled link(s) broken (https://kottayam.nic.in/en/contact-details/)"
+        "r": "pass"
       },
       {
         "id": "content.broken_pdfs",
@@ -283,7 +282,8 @@
       },
       {
         "id": "content.broken_images",
-        "r": "pass"
+        "r": "fail",
+        "ev": "1 broken image(s)"
       },
       {
         "id": "content.malayalam",
@@ -304,7 +304,7 @@
       {
         "id": "content.console_errors",
         "r": "fail",
-        "ev": "6 console error(s): Refused to apply style from 'https://kottayam.nic.in/wp-content/themes/dbim-theme/css/sliderhelper.css' because its MIME type ('text/html') is not a supported stylesheet MIME type, and strict MIME checking is enabled."
+        "ev": "4 console error(s): Failed to load resource: the server responded with a status of 404 (Not Found)"
       },
       {
         "id": "gigw.contact",
@@ -430,7 +430,7 @@
       },
       {
         "host": "digitalindia.gov.in",
-        "count": 2,
+        "count": 1,
         "texts": []
       },
       {
@@ -479,14 +479,19 @@
         "host": "s3waas.gov.in",
         "count": 1,
         "texts": []
+      },
+      {
+        "host": "india.gov.in",
+        "count": 1,
+        "texts": []
       }
     ]
   },
   "score": {
-    "overall": 58,
+    "overall": 59,
     "security": 38,
     "accessibility": 60,
-    "content": 46,
+    "content": 52,
     "gigw": 60,
     "performance": 76,
     "identity": 96
@@ -496,7 +501,7 @@
     {
       "id": "sec.cert_expiry",
       "sev": "H",
-      "ev": "18 days left"
+      "ev": "16 days left"
     },
     {
       "id": "sec.mixed_content",
@@ -517,11 +522,6 @@
       "id": "content.legacy_font",
       "sev": "H",
       "ev": "ml-IN"
-    },
-    {
-      "id": "content.broken_links",
-      "sev": "H",
-      "ev": "1/30 crawled link(s) broken (https://kottayam.nic.in/en/contact-details/)"
     },
     {
       "id": "sec.hsts",
@@ -547,12 +547,12 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "42000.08649999999ms"
+      "ev": "48469.26400000002ms"
     },
     {
       "id": "perf.weight",
       "sev": "M",
-      "ev": "36.8MB"
+      "ev": "36.7MB"
     },
     {
       "id": "sec.csp",
@@ -582,9 +582,14 @@
       "ev": "tabindex=\"-1\" alongside outline:none"
     },
     {
+      "id": "content.broken_images",
+      "sev": "L",
+      "ev": "1 broken image(s)"
+    },
+    {
       "id": "content.console_errors",
       "sev": "L",
-      "ev": "6 console error(s): Refused to apply style from 'https://kottayam.nic.in/wp-content/themes/dbim-theme/css/sliderhelper.css' because its MIME type ('text/html') is not a supported stylesheet MIME type, and strict MIME checking is enabled."
+      "ev": "4 console error(s): Failed to load resource: the server responded with a status of 404 (Not Found)"
     },
     {
       "id": "gigw.terms",
@@ -625,7 +630,7 @@
     {
       "d": "2026-12-12",
       "up": true,
-      "score": 58
+      "score": 59
     },
     {
       "d": "2026-12-11",
@@ -1028,5 +1033,5 @@
       "score": 59
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

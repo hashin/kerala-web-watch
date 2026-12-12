@@ -37,11 +37,11 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-11-14T01:54:32.859Z",
-    "run": "1794621228696",
+    "at": "2026-12-12T11:43:42.790Z",
+    "run": "1797075782327",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 37,
+      "performance": 36,
       "accessibility": 82,
       "best_practices": 100,
       "seo": 85
@@ -49,13 +49,13 @@
     "axe": {
       "critical": 0,
       "serious": 5,
-      "moderate": 11,
+      "moderate": 12,
       "minor": 0
     },
     "crawl": {
       "pages": 30,
       "pdfs": 0,
-      "broken": 0
+      "broken": 1
     },
     "tech": {
       "cms": "Drupal 11",
@@ -180,7 +180,7 @@
       {
         "id": "a11y.axe_moderate_minor",
         "r": "fail",
-        "ev": "11 moderate/minor violation(s)"
+        "ev": "12 moderate/minor violation(s)"
       },
       {
         "id": "a11y.lang",
@@ -221,12 +221,12 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "37/100"
+        "ev": "36/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "56666.392999999975ms"
+        "ev": "57185.691000000006ms"
       },
       {
         "id": "perf.cls",
@@ -235,7 +235,7 @@
       {
         "id": "perf.weight",
         "r": "fail",
-        "ev": "11.1MB"
+        "ev": "11.2MB"
       },
       {
         "id": "perf.viewport",
@@ -281,7 +281,8 @@
       },
       {
         "id": "content.broken_links",
-        "r": "pass"
+        "r": "warn",
+        "ev": "1/30 crawled link(s) broken (https://mannarkkadmunicipality.lsgkerala.gov.in/ml/sitemap.xml)"
       },
       {
         "id": "content.broken_pdfs",
@@ -562,10 +563,10 @@
     ]
   },
   "score": {
-    "overall": 68,
+    "overall": 67,
     "security": 76,
     "accessibility": 70,
-    "content": 56,
+    "content": 46,
     "gigw": 40,
     "performance": 76,
     "identity": 96
@@ -586,6 +587,11 @@
       "id": "content.legacy_font",
       "sev": "H",
       "ev": "ml-user"
+    },
+    {
+      "id": "content.broken_links",
+      "sev": "H",
+      "ev": "1/30 crawled link(s) broken (https://mannarkkadmunicipality.lsgkerala.gov.in/ml/sitemap.xml)"
     },
     {
       "id": "a11y.axe_serious",
@@ -616,12 +622,12 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "56666.392999999975ms"
+      "ev": "57185.691000000006ms"
     },
     {
       "id": "perf.weight",
       "sev": "M",
-      "ev": "11.1MB"
+      "ev": "11.2MB"
     },
     {
       "id": "sec.csp",
@@ -630,7 +636,7 @@
     {
       "id": "a11y.axe_moderate_minor",
       "sev": "L",
-      "ev": "11 moderate/minor violation(s)"
+      "ev": "12 moderate/minor violation(s)"
     },
     {
       "id": "a11y.headings",
@@ -680,7 +686,7 @@
     {
       "d": "2026-12-12",
       "up": true,
-      "score": 68
+      "score": 67
     },
     {
       "d": "2026-12-11",
@@ -1093,5 +1099,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

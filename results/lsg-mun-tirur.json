@@ -37,25 +37,25 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-08T07:37:14.282Z",
-    "run": "1796715388046",
+    "at": "2026-12-12T11:47:43.010Z",
+    "run": "1797076022511",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 59,
-      "accessibility": 86,
+      "performance": 57,
+      "accessibility": 82,
       "best_practices": 100,
       "seo": 85
     },
     "axe": {
       "critical": 0,
       "serious": 6,
-      "moderate": 10,
+      "moderate": 11,
       "minor": 0
     },
     "crawl": {
       "pages": 30,
       "pdfs": 0,
-      "broken": 0
+      "broken": 1
     },
     "tech": {
       "cms": "Drupal 11",
@@ -180,7 +180,7 @@
       {
         "id": "a11y.axe_moderate_minor",
         "r": "fail",
-        "ev": "10 moderate/minor violation(s)"
+        "ev": "11 moderate/minor violation(s)"
       },
       {
         "id": "a11y.lang",
@@ -216,17 +216,17 @@
       {
         "id": "a11y.lighthouse",
         "r": "pass",
-        "ev": "86/100"
+        "ev": "82/100"
       },
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "59/100"
+        "ev": "57/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "27188.284499999987ms"
+        "ev": "28365.259500000007ms"
       },
       {
         "id": "perf.cls",
@@ -235,7 +235,7 @@
       {
         "id": "perf.weight",
         "r": "fail",
-        "ev": "13.6MB"
+        "ev": "13.7MB"
       },
       {
         "id": "perf.viewport",
@@ -281,7 +281,8 @@
       },
       {
         "id": "content.broken_links",
-        "r": "pass"
+        "r": "warn",
+        "ev": "1/30 crawled link(s) broken (https://tirurmunicipality.lsgkerala.gov.in/ml/en/members-list)"
       },
       {
         "id": "content.broken_pdfs",
@@ -545,10 +546,10 @@
     ]
   },
   "score": {
-    "overall": 65,
+    "overall": 64,
     "security": 76,
     "accessibility": 70,
-    "content": 56,
+    "content": 46,
     "gigw": 20,
     "performance": 76,
     "identity": 96
@@ -569,6 +570,11 @@
       "id": "content.legacy_font",
       "sev": "H",
       "ev": "ml-user"
+    },
+    {
+      "id": "content.broken_links",
+      "sev": "H",
+      "ev": "1/30 crawled link(s) broken (https://tirurmunicipality.lsgkerala.gov.in/ml/en/members-list)"
     },
     {
       "id": "gigw.rti",
@@ -603,12 +609,12 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "27188.284499999987ms"
+      "ev": "28365.259500000007ms"
     },
     {
       "id": "perf.weight",
       "sev": "M",
-      "ev": "13.6MB"
+      "ev": "13.7MB"
     },
     {
       "id": "sec.csp",
@@ -617,7 +623,7 @@
     {
       "id": "a11y.axe_moderate_minor",
       "sev": "L",
-      "ev": "10 moderate/minor violation(s)"
+      "ev": "11 moderate/minor violation(s)"
     },
     {
       "id": "a11y.headings",
@@ -667,7 +673,7 @@
     {
       "d": "2026-12-12",
       "up": true,
-      "score": 65
+      "score": 64
     },
     {
       "d": "2026-12-11",
@@ -1070,5 +1076,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

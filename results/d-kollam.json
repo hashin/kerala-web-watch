@@ -29,13 +29,13 @@
     "suspect": true
   },
   "deep": {
-    "at": "2026-12-06T02:37:45.119Z",
-    "run": "1796524567687",
+    "at": "2026-12-12T11:24:08.607Z",
+    "run": "1797074593956",
     "vantage": "gh-us",
     "lighthouse": {
       "performance": 55,
       "accessibility": 96,
-      "best_practices": 46,
+      "best_practices": 50,
       "seo": 92
     },
     "axe": {
@@ -51,7 +51,7 @@
     },
     "tech": {
       "cms": null,
-      "server": "Apache",
+      "server": null,
       "jquery": null
     },
     "checks": [
@@ -218,7 +218,7 @@
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "24697.569999999996ms"
+        "ev": "24971.765999999996ms"
       },
       {
         "id": "perf.cls",
@@ -226,8 +226,8 @@
       },
       {
         "id": "perf.weight",
-        "r": "fail",
-        "ev": "9.0MB"
+        "r": "warn",
+        "ev": "5.1MB"
       },
       {
         "id": "perf.viewport",
@@ -282,7 +282,7 @@
       {
         "id": "content.broken_images",
         "r": "fail",
-        "ev": "5 broken image(s)"
+        "ev": "6 broken image(s)"
       },
       {
         "id": "content.malayalam",
@@ -303,7 +303,7 @@
       {
         "id": "content.console_errors",
         "r": "fail",
-        "ev": "21 console error(s): Refused to apply style from 'https://kollam.nic.in/wp-content/themes/dbim-theme/css/sliderhelper.css' because its MIME type ('text/html') is not a supported stylesheet MIME type, and strict MIME checking is enabled."
+        "ev": "11 console error(s): Failed to load resource: the server responded with a status of 404 (Not Found)"
       },
       {
         "id": "gigw.contact",
@@ -429,7 +429,7 @@
       },
       {
         "host": "digitalindia.gov.in",
-        "count": 2,
+        "count": 1,
         "texts": []
       },
       {
@@ -474,16 +474,21 @@
         "host": "s3waas.gov.in",
         "count": 1,
         "texts": []
+      },
+      {
+        "host": "india.gov.in",
+        "count": 1,
+        "texts": []
       }
     ]
   },
   "score": {
-    "overall": 61,
+    "overall": 62,
     "security": 48,
     "accessibility": 60,
     "content": 52,
     "gigw": 60,
-    "performance": 76,
+    "performance": 81,
     "identity": 96
   },
   "status": "needs-work",
@@ -532,12 +537,12 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "24697.569999999996ms"
+      "ev": "24971.765999999996ms"
     },
     {
       "id": "perf.weight",
       "sev": "M",
-      "ev": "9.0MB"
+      "ev": "5.1MB"
     },
     {
       "id": "sec.csp",
@@ -569,12 +574,12 @@
     {
       "id": "content.broken_images",
       "sev": "L",
-      "ev": "5 broken image(s)"
+      "ev": "6 broken image(s)"
     },
     {
       "id": "content.console_errors",
       "sev": "L",
-      "ev": "21 console error(s): Refused to apply style from 'https://kollam.nic.in/wp-content/themes/dbim-theme/css/sliderhelper.css' because its MIME type ('text/html') is not a supported stylesheet MIME type, and strict MIME checking is enabled."
+      "ev": "11 console error(s): Failed to load resource: the server responded with a status of 404 (Not Found)"
     },
     {
       "id": "gigw.terms",
@@ -615,7 +620,7 @@
     {
       "d": "2026-12-12",
       "up": true,
-      "score": 61
+      "score": 62
     },
     {
       "d": "2026-12-11",
@@ -1018,5 +1023,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }
