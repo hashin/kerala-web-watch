@@ -2,15 +2,18 @@
   "id": "ksfe",
   "url": "https://www.ksfe.com",
   "light": {
-    "at": "2026-12-11T13:07:49.344Z",
-    "status_class": "http_403",
+    "at": "2026-12-12T09:09:04.791Z",
+    "status_class": "ok",
     "dns": true,
-    "status": 403,
-    "final_url": "https://www.ksfe.com",
-    "redirects": [],
-    "ttfb_ms": 965,
-    "title": "403 Forbidden",
-    "byte_size": 118,
+    "status": 200,
+    "final_url": "https://ksfe.com/",
+    "redirects": [
+      "https://www.ksfe.com -> http://ksfe.com/",
+      "http://ksfe.com/ -> https://ksfe.com/"
+    ],
+    "ttfb_ms": 928,
+    "title": null,
+    "byte_size": 91504,
     "tls": {
       "valid": true,
       "protocol": "TLSv1.3",
@@ -24,10 +27,10 @@
       "xfo": true,
       "xcto": true,
       "referrer": false,
-      "server": "awselb/2.0"
+      "server": "nginx"
     },
-    "content_hash": "922d13df28f67c2eaf5aeaa49a684ef33a2bdb6e1bee77120e7072ed82de3980",
-    "http_redirects_to_https": false,
+    "content_hash": "e3eeadf1c85d3ded27aa45abb8d8fdc79a89e53c1f9aaf6c3afd7099c3375b1f",
+    "http_redirects_to_https": true,
     "geo_block_suspect": false,
     "domain": "ksfe.com",
     "final_domain": "ksfe.com",
@@ -593,6 +596,11 @@
   ],
   "history": [
     {
+      "d": "2026-12-12",
+      "up": false,
+      "score": null
+    },
+    {
       "d": "2026-12-11",
       "up": false,
       "score": null
@@ -993,5 +1001,5 @@
       "score": null
     }
   ],
-  "deep_bump": false
+  "deep_bump": true
 }
