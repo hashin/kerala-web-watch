@@ -35,11 +35,11 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-11-13T02:23:42.624Z",
-    "run": "1794536614251",
+    "at": "2026-12-13T09:34:04.288Z",
+    "run": "1797154434926",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 79,
+      "performance": 73,
       "accessibility": 98,
       "best_practices": 81,
       "seo": 58
@@ -215,11 +215,12 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "79/100"
+        "ev": "73/100"
       },
       {
         "id": "perf.lcp",
-        "r": "pass"
+        "r": "fail",
+        "ev": "4927.697ms"
       },
       {
         "id": "perf.cls",
@@ -374,7 +375,7 @@
       {
         "id": "id.domain_expiry",
         "r": "fail",
-        "ev": "53 days left"
+        "ev": "23 days left"
       },
       {
         "id": "id.www_consistency",
@@ -409,7 +410,7 @@
       {
         "id": "id.third_party",
         "r": "warn",
-        "ev": "https://www.googletagmanager.com/gtag/js?id=G-S4HMJ5EXYY&amp;cx=c&amp;gtm=4e6bb1, https://www.googletagmanager.com/gtag/js?id=UA-26575989-44"
+        "ev": "https://www.googletagmanager.com/gtag/js?id=G-S4HMJ5EXYY&amp;cx=c&amp;gtm=4e6c91, https://www.googletagmanager.com/gtag/js?id=UA-26575989-44"
       }
     ],
     "screenshot": {
@@ -458,7 +459,7 @@
     {
       "id": "id.domain_expiry",
       "sev": "H",
-      "ev": "53 days left"
+      "ev": "23 days left"
     },
     {
       "id": "sec.hsts",
@@ -487,6 +488,11 @@
     {
       "id": "gigw.last_updated",
       "sev": "M"
+    },
+    {
+      "id": "perf.lcp",
+      "sev": "M",
+      "ev": "4927.697ms"
     },
     {
       "id": "sec.csp",
@@ -570,7 +576,7 @@
     {
       "id": "id.third_party",
       "sev": "I",
-      "ev": "https://www.googletagmanager.com/gtag/js?id=G-S4HMJ5EXYY&amp;cx=c&amp;gtm=4e6bb1, https://www.googletagmanager.com/gtag/js?id=UA-26575989-44"
+      "ev": "https://www.googletagmanager.com/gtag/js?id=G-S4HMJ5EXYY&amp;cx=c&amp;gtm=4e6c91, https://www.googletagmanager.com/gtag/js?id=UA-26575989-44"
     }
   ],
   "history": [
@@ -965,5 +971,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

@@ -35,8 +35,8 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-12T11:24:08.607Z",
-    "run": "1797074593956",
+    "at": "2026-12-13T09:18:15.298Z",
+    "run": "1797153428468",
     "vantage": "gh-us",
     "lighthouse": {
       "performance": 55,
@@ -53,7 +53,7 @@
     "crawl": {
       "pages": 30,
       "pdfs": 0,
-      "broken": 0
+      "broken": 2
     },
     "tech": {
       "cms": null,
@@ -224,7 +224,7 @@
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "24971.765999999996ms"
+        "ev": "27242.309499999996ms"
       },
       {
         "id": "perf.cls",
@@ -279,7 +279,8 @@
       },
       {
         "id": "content.broken_links",
-        "r": "pass"
+        "r": "warn",
+        "ev": "2/30 crawled link(s) broken (https://kollam.nic.in/en/courts/, https://kollam.nic.in/en/sir-2026-asd-list/)"
       },
       {
         "id": "content.broken_pdfs",
@@ -489,10 +490,10 @@
     ]
   },
   "score": {
-    "overall": 62,
+    "overall": 60,
     "security": 48,
     "accessibility": 60,
-    "content": 52,
+    "content": 42,
     "gigw": 60,
     "performance": 81,
     "identity": 96
@@ -520,6 +521,11 @@
       "ev": "ml-IN"
     },
     {
+      "id": "content.broken_links",
+      "sev": "H",
+      "ev": "2/30 crawled link(s) broken (https://kollam.nic.in/en/courts/, https://kollam.nic.in/en/sir-2026-asd-list/)"
+    },
+    {
       "id": "sec.hsts",
       "sev": "M"
     },
@@ -543,7 +549,7 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "24971.765999999996ms"
+      "ev": "27242.309499999996ms"
     },
     {
       "id": "perf.weight",
@@ -626,7 +632,7 @@
     {
       "d": "2026-12-13",
       "up": true,
-      "score": 62
+      "score": 60
     },
     {
       "d": "2026-12-12",
@@ -1034,5 +1040,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

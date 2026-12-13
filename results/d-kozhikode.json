@@ -35,11 +35,11 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-12T11:24:29.175Z",
-    "run": "1797074611286",
+    "at": "2026-12-13T09:19:03.856Z",
+    "run": "1797153429331",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 54,
+      "performance": 52,
       "accessibility": 96,
       "best_practices": 46,
       "seo": 83
@@ -53,7 +53,7 @@
     "crawl": {
       "pages": 30,
       "pdfs": 0,
-      "broken": 0
+      "broken": 6
     },
     "tech": {
       "cms": null,
@@ -221,12 +221,12 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "54/100"
+        "ev": "52/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "64928.90721000001ms"
+        "ev": "83772.50809250017ms"
       },
       {
         "id": "perf.cls",
@@ -281,7 +281,8 @@
       },
       {
         "id": "content.broken_links",
-        "r": "pass"
+        "r": "fail",
+        "ev": "6/30 crawled link(s) broken (https://kozhikode.nic.in/en, https://kozhikode.nic.in/en/about-district/adminstration/panchayaths/, https://kozhikode.nic.in/en/directory/, ...)"
       },
       {
         "id": "content.broken_pdfs",
@@ -417,7 +418,7 @@
       {
         "id": "id.third_party",
         "r": "warn",
-        "ev": "https://www.googletagmanager.com/gtag/js?id=G-9HR295F7RX&amp;cx=c&amp;gtm=4e6c91h1, https://www.googletagmanager.com/gtag/js?id=UA-131902160-1"
+        "ev": "https://www.googletagmanager.com/gtag/js?id=G-9HR295F7RX&amp;cx=c&amp;gtm=4e6c91, https://www.googletagmanager.com/gtag/js?id=UA-131902160-1"
       }
     ],
     "screenshot": {
@@ -505,10 +506,10 @@
     ]
   },
   "score": {
-    "overall": 58,
+    "overall": 55,
     "security": 48,
     "accessibility": 40,
-    "content": 52,
+    "content": 32,
     "gigw": 70,
     "performance": 76,
     "identity": 96
@@ -534,6 +535,11 @@
       "id": "content.legacy_font",
       "sev": "H",
       "ev": "ml-IN"
+    },
+    {
+      "id": "content.broken_links",
+      "sev": "H",
+      "ev": "6/30 crawled link(s) broken (https://kozhikode.nic.in/en, https://kozhikode.nic.in/en/about-district/adminstration/panchayaths/, https://kozhikode.nic.in/en/directory/, ...)"
     },
     {
       "id": "sec.hsts",
@@ -565,7 +571,7 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "64928.90721000001ms"
+      "ev": "83772.50809250017ms"
     },
     {
       "id": "perf.weight",
@@ -645,14 +651,14 @@
     {
       "id": "id.third_party",
       "sev": "I",
-      "ev": "https://www.googletagmanager.com/gtag/js?id=G-9HR295F7RX&amp;cx=c&amp;gtm=4e6c91h1, https://www.googletagmanager.com/gtag/js?id=UA-131902160-1"
+      "ev": "https://www.googletagmanager.com/gtag/js?id=G-9HR295F7RX&amp;cx=c&amp;gtm=4e6c91, https://www.googletagmanager.com/gtag/js?id=UA-131902160-1"
     }
   ],
   "history": [
     {
       "d": "2026-12-13",
       "up": true,
-      "score": 58
+      "score": 55
     },
     {
       "d": "2026-12-12",
@@ -1060,5 +1066,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

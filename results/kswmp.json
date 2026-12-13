@@ -35,11 +35,11 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-12T11:40:58.248Z",
-    "run": "1797075497047",
+    "at": "2026-12-13T09:33:44.846Z",
+    "run": "1797154341364",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 55,
+      "performance": 53,
       "accessibility": 81,
       "best_practices": 65,
       "seo": 54
@@ -95,7 +95,8 @@
       },
       {
         "id": "avail.ttfb",
-        "r": "pass"
+        "r": "warn",
+        "ev": "3860ms"
       },
       {
         "id": "avail.geo_blocked",
@@ -222,12 +223,12 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "55/100"
+        "ev": "53/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "16556.551999999996ms"
+        "ev": "24747.329499999993ms"
       },
       {
         "id": "perf.cls",
@@ -534,6 +535,11 @@
       "ev": "kswmp.org"
     },
     {
+      "id": "avail.ttfb",
+      "sev": "M",
+      "ev": "3860ms"
+    },
+    {
       "id": "a11y.axe_serious",
       "sev": "M",
       "ev": "20 serious violation(s)"
@@ -568,7 +574,7 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "16556.551999999996ms"
+      "ev": "24747.329499999993ms"
     },
     {
       "id": "perf.weight",
@@ -1076,5 +1082,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

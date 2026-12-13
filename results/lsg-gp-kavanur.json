@@ -35,12 +35,12 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-11-26T04:16:37.085Z",
-    "run": "1795666551164",
+    "at": "2026-12-13T09:46:27.993Z",
+    "run": "1797155139103",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 60,
-      "accessibility": 89,
+      "performance": 61,
+      "accessibility": 85,
       "best_practices": 78,
       "seo": 92
     },
@@ -53,7 +53,7 @@
     "crawl": {
       "pages": 30,
       "pdfs": 0,
-      "broken": 0
+      "broken": 1
     },
     "tech": {
       "cms": "Drupal 11",
@@ -217,17 +217,17 @@
       {
         "id": "a11y.lighthouse",
         "r": "pass",
-        "ev": "89/100"
+        "ev": "85/100"
       },
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "60/100"
+        "ev": "61/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "8077.486500000001ms"
+        "ev": "10403.099000000002ms"
       },
       {
         "id": "perf.cls",
@@ -236,7 +236,7 @@
       {
         "id": "perf.weight",
         "r": "fail",
-        "ev": "8.6MB"
+        "ev": "8.7MB"
       },
       {
         "id": "perf.viewport",
@@ -282,7 +282,8 @@
       },
       {
         "id": "content.broken_links",
-        "r": "pass"
+        "r": "warn",
+        "ev": "1/30 crawled link(s) broken (https://lsgkerala.gov.in/ml/act-rule)"
       },
       {
         "id": "content.broken_pdfs",
@@ -374,7 +375,7 @@
       },
       {
         "id": "gigw.emblem",
-        "r": "warn"
+        "r": "pass"
       },
       {
         "id": "id.gov_domain",
@@ -544,6 +545,11 @@
       "ev": "ml-user"
     },
     {
+      "id": "content.broken_links",
+      "sev": "H",
+      "ev": "1/30 crawled link(s) broken (https://lsgkerala.gov.in/ml/act-rule)"
+    },
+    {
       "id": "gigw.rti",
       "sev": "H"
     },
@@ -581,12 +587,12 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "8077.486500000001ms"
+      "ev": "10403.099000000002ms"
     },
     {
       "id": "perf.weight",
       "sev": "M",
-      "ev": "8.6MB"
+      "ev": "8.7MB"
     },
     {
       "id": "perf.tap_targets",
@@ -651,10 +657,6 @@
       "id": "id.sitemap_xml",
       "sev": "L",
       "ev": "sitemap.xml returned 404"
-    },
-    {
-      "id": "gigw.emblem",
-      "sev": "I"
     },
     {
       "id": "id.canonical",
@@ -1073,5 +1075,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

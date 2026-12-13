@@ -35,11 +35,11 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-11T11:33:21.341Z",
-    "run": "1796988738506",
+    "at": "2026-12-13T09:40:13.809Z",
+    "run": "1797154741656",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 31,
+      "performance": 30,
       "accessibility": 86,
       "best_practices": 88,
       "seo": 92
@@ -95,7 +95,8 @@
       },
       {
         "id": "avail.ttfb",
-        "r": "pass"
+        "r": "warn",
+        "ev": "6068ms"
       },
       {
         "id": "avail.geo_blocked",
@@ -219,17 +220,17 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "31/100"
+        "ev": "30/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "7842.146999999997ms"
+        "ev": "15342.694500000007ms"
       },
       {
         "id": "perf.cls",
         "r": "fail",
-        "ev": "1.56"
+        "ev": "0.91"
       },
       {
         "id": "perf.weight",
@@ -515,6 +516,11 @@
       "ev": "ksdp.co.in"
     },
     {
+      "id": "avail.ttfb",
+      "sev": "M",
+      "ev": "6068ms"
+    },
+    {
       "id": "sec.hsts",
       "sev": "M"
     },
@@ -555,7 +561,7 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "7842.146999999997ms"
+      "ev": "15342.694500000007ms"
     },
     {
       "id": "perf.weight",
@@ -638,7 +644,7 @@
     {
       "id": "perf.cls",
       "sev": "L",
-      "ev": "1.56"
+      "ev": "0.91"
     },
     {
       "id": "perf.images",
@@ -1071,5 +1077,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

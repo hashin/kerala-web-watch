@@ -35,11 +35,11 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-09T06:38:54.918Z",
-    "run": "1796798301349",
+    "at": "2026-12-13T09:41:18.713Z",
+    "run": "1797154838426",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 75,
+      "performance": 64,
       "accessibility": 74,
       "best_practices": 69,
       "seo": 82
@@ -53,7 +53,7 @@
     "crawl": {
       "pages": 25,
       "pdfs": 0,
-      "broken": 0
+      "broken": 20
     },
     "tech": {
       "cms": "WordPress 6.9.12",
@@ -156,7 +156,8 @@
       },
       {
         "id": "sec.vuln_js",
-        "r": "pass"
+        "r": "fail",
+        "ev": "gsap 2.1.3"
       },
       {
         "id": "sec.safe_browsing",
@@ -217,12 +218,12 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "75/100"
+        "ev": "64/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "4135.13ms"
+        "ev": "5553.4015ms"
       },
       {
         "id": "perf.cls",
@@ -263,7 +264,8 @@
       },
       {
         "id": "content.legacy_font",
-        "r": "pass"
+        "r": "fail",
+        "ev": "ml-user"
       },
       {
         "id": "content.obsolete_tech",
@@ -275,7 +277,8 @@
       },
       {
         "id": "content.broken_links",
-        "r": "pass"
+        "r": "fail",
+        "ev": "20/25 crawled link(s) broken (https://kfdc.kerala.gov.in/?page_id=975, https://kfdc.kerala.gov.in/?page_id=2042, https://kfdc.kerala.gov.in/?page_id=2073, ...)"
       },
       {
         "id": "content.broken_pdfs",
@@ -422,15 +425,15 @@
     "outlinks": []
   },
   "score": {
-    "overall": 58,
-    "security": 28,
+    "overall": 47,
+    "security": 8,
     "accessibility": 76,
-    "content": 72,
+    "content": 32,
     "gigw": 22,
     "performance": 90,
     "identity": 92
   },
-  "status": "needs-work",
+  "status": "poor",
   "issues": [
     {
       "id": "sec.http_redirect",
@@ -442,9 +445,24 @@
       "ev": "src=\"http://html5shim.googlecode.com/svn/trunk/html5.js\""
     },
     {
+      "id": "sec.vuln_js",
+      "sev": "H",
+      "ev": "gsap 2.1.3"
+    },
+    {
       "id": "content.last_updated",
       "sev": "H",
       "ev": "no \"last updated\" date found"
+    },
+    {
+      "id": "content.legacy_font",
+      "sev": "H",
+      "ev": "ml-user"
+    },
+    {
+      "id": "content.broken_links",
+      "sev": "H",
+      "ev": "20/25 crawled link(s) broken (https://kfdc.kerala.gov.in/?page_id=975, https://kfdc.kerala.gov.in/?page_id=2042, https://kfdc.kerala.gov.in/?page_id=2073, ...)"
     },
     {
       "id": "sec.hsts",
@@ -487,7 +505,7 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "4135.13ms"
+      "ev": "5553.4015ms"
     },
     {
       "id": "sec.csp",
@@ -562,7 +580,7 @@
     {
       "d": "2026-12-13",
       "up": true,
-      "score": 58
+      "score": 47
     },
     {
       "d": "2026-12-12",
@@ -970,5 +988,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

@@ -35,11 +35,11 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-12T11:26:19.502Z",
-    "run": "1797074719625",
+    "at": "2026-12-13T09:16:47.357Z",
+    "run": "1797153332199",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 69,
+      "performance": 64,
       "accessibility": 93,
       "best_practices": 73,
       "seo": 73
@@ -53,7 +53,7 @@
     "crawl": {
       "pages": 30,
       "pdfs": 0,
-      "broken": 0
+      "broken": 1
     },
     "tech": {
       "cms": null,
@@ -220,12 +220,12 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "69/100"
+        "ev": "64/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "5737.071499999999ms"
+        "ev": "6374.746999999999ms"
       },
       {
         "id": "perf.cls",
@@ -279,7 +279,8 @@
       },
       {
         "id": "content.broken_links",
-        "r": "pass"
+        "r": "warn",
+        "ev": "1/30 crawled link(s) broken (https://pathanamthitta.nic.in/en/government-district-orders/)"
       },
       {
         "id": "content.broken_pdfs",
@@ -478,10 +479,10 @@
     ]
   },
   "score": {
-    "overall": 60,
+    "overall": 59,
     "security": 48,
     "accessibility": 50,
-    "content": 52,
+    "content": 42,
     "gigw": 64,
     "performance": 86,
     "identity": 96
@@ -507,6 +508,11 @@
       "id": "content.legacy_font",
       "sev": "H",
       "ev": "ml-IN"
+    },
+    {
+      "id": "content.broken_links",
+      "sev": "H",
+      "ev": "1/30 crawled link(s) broken (https://pathanamthitta.nic.in/en/government-district-orders/)"
     },
     {
       "id": "sec.hsts",
@@ -537,7 +543,7 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "5737.071499999999ms"
+      "ev": "6374.746999999999ms"
     },
     {
       "id": "sec.csp",
@@ -614,7 +620,7 @@
     {
       "d": "2026-12-13",
       "up": true,
-      "score": 60
+      "score": 59
     },
     {
       "d": "2026-12-12",
@@ -1022,5 +1028,5 @@
       "score": 58
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

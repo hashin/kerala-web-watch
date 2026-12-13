@@ -35,15 +35,10 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-12T11:55:42.308Z",
-    "run": "1797076484560",
+    "at": "2026-12-13T09:31:43.769Z",
+    "run": "1797154245733",
     "vantage": "gh-us",
-    "lighthouse": {
-      "performance": 38,
-      "accessibility": 37,
-      "best_practices": 77,
-      "seo": 67
-    },
+    "lighthouse": null,
     "axe": {
       "critical": 11,
       "serious": 15,
@@ -53,7 +48,7 @@
     "crawl": {
       "pages": 30,
       "pdfs": 0,
-      "broken": 0
+      "broken": 1
     },
     "tech": {
       "cms": null,
@@ -213,22 +208,19 @@
       },
       {
         "id": "a11y.lighthouse",
-        "r": "pass",
-        "ev": "37/100"
+        "r": "na"
       },
       {
         "id": "perf.lighthouse",
-        "r": "pass",
-        "ev": "38/100"
+        "r": "na"
       },
       {
         "id": "perf.lcp",
-        "r": "fail",
-        "ev": "26017.932000000004ms"
+        "r": "na"
       },
       {
         "id": "perf.cls",
-        "r": "pass"
+        "r": "na"
       },
       {
         "id": "perf.weight",
@@ -241,11 +233,11 @@
       },
       {
         "id": "perf.tap_targets",
-        "r": "fail"
+        "r": "na"
       },
       {
         "id": "perf.images",
-        "r": "fail"
+        "r": "na"
       },
       {
         "id": "content.copyright_year",
@@ -280,7 +272,8 @@
       },
       {
         "id": "content.broken_links",
-        "r": "pass"
+        "r": "warn",
+        "ev": "1/30 crawled link(s) broken (https://www.oushadhi.org/product/ayush-kwath)"
       },
       {
         "id": "content.broken_pdfs",
@@ -453,12 +446,12 @@
     ]
   },
   "score": {
-    "overall": 46,
+    "overall": 47,
     "security": 48,
     "accessibility": 46,
-    "content": 38,
+    "content": 28,
     "gigw": 18,
-    "performance": 66,
+    "performance": 90,
     "identity": 72
   },
   "status": "poor",
@@ -482,6 +475,11 @@
       "id": "content.legacy_font",
       "sev": "H",
       "ev": "ml-user"
+    },
+    {
+      "id": "content.broken_links",
+      "sev": "H",
+      "ev": "1/30 crawled link(s) broken (https://www.oushadhi.org/product/ayush-kwath)"
     },
     {
       "id": "id.gov_domain",
@@ -537,18 +535,9 @@
       "sev": "M"
     },
     {
-      "id": "perf.lcp",
-      "sev": "M",
-      "ev": "26017.932000000004ms"
-    },
-    {
       "id": "perf.weight",
       "sev": "M",
       "ev": "18.0MB"
-    },
-    {
-      "id": "perf.tap_targets",
-      "sev": "M"
     },
     {
       "id": "sec.csp",
@@ -614,10 +603,6 @@
       "sev": "L"
     },
     {
-      "id": "perf.images",
-      "sev": "L"
-    },
-    {
       "id": "id.www_consistency",
       "sev": "L"
     },
@@ -644,7 +629,7 @@
     {
       "d": "2026-12-13",
       "up": true,
-      "score": 46
+      "score": 47
     },
     {
       "d": "2026-12-12",
@@ -1057,5 +1042,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }
