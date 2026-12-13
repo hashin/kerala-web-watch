@@ -2,23 +2,20 @@
   "id": "ksfe",
   "url": "https://www.ksfe.com",
   "light": {
-    "at": "2026-12-12T09:09:04.791Z",
-    "status_class": "ok",
+    "at": "2026-12-13T03:46:23.329Z",
+    "status_class": "http_403",
     "dns": true,
-    "status": 200,
-    "final_url": "https://ksfe.com/",
-    "redirects": [
-      "https://www.ksfe.com -> http://ksfe.com/",
-      "http://ksfe.com/ -> https://ksfe.com/"
-    ],
-    "ttfb_ms": 928,
-    "title": null,
-    "byte_size": 91504,
+    "status": 403,
+    "final_url": "https://www.ksfe.com",
+    "redirects": [],
+    "ttfb_ms": 1004,
+    "title": "403 Forbidden",
+    "byte_size": 118,
     "tls": {
       "valid": true,
       "protocol": "TLSv1.3",
       "expires": "May 28 00:21:05 2027 GMT",
-      "days_left": 167,
+      "days_left": 166,
       "issuer": "Amazon"
     },
     "headers": {
@@ -27,15 +24,15 @@
       "xfo": true,
       "xcto": true,
       "referrer": false,
-      "server": "nginx"
+      "server": "awselb/2.0"
     },
-    "content_hash": "e3eeadf1c85d3ded27aa45abb8d8fdc79a89e53c1f9aaf6c3afd7099c3375b1f",
-    "http_redirects_to_https": true,
+    "content_hash": "922d13df28f67c2eaf5aeaa49a684ef33a2bdb6e1bee77120e7072ed82de3980",
+    "http_redirects_to_https": false,
     "geo_block_suspect": false,
     "domain": "ksfe.com",
     "final_domain": "ksfe.com",
     "vantage": "gh-us",
-    "suspect": false
+    "suspect": true
   },
   "deep": {
     "at": "2026-12-12T11:30:56.558Z",
@@ -596,6 +593,11 @@
   ],
   "history": [
     {
+      "d": "2026-12-13",
+      "up": false,
+      "score": null
+    },
+    {
       "d": "2026-12-12",
       "up": false,
       "score": null
@@ -1001,5 +1003,5 @@
       "score": null
     }
   ],
-  "deep_bump": false
+  "deep_bump": true
 }
