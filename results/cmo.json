@@ -35,14 +35,14 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-13T09:16:25.173Z",
-    "run": "1797153317222",
+    "at": "2026-12-14T09:39:24.164Z",
+    "run": "1797241103157",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 52,
-      "accessibility": 79,
-      "best_practices": 92,
-      "seo": 85
+      "performance": 0,
+      "accessibility": 0,
+      "best_practices": 0,
+      "seo": 0
     },
     "axe": {
       "critical": 2,
@@ -95,7 +95,8 @@
       },
       {
         "id": "avail.ttfb",
-        "r": "pass"
+        "r": "warn",
+        "ev": "3922ms"
       },
       {
         "id": "avail.geo_blocked",
@@ -216,21 +217,20 @@
       {
         "id": "a11y.lighthouse",
         "r": "pass",
-        "ev": "79/100"
+        "ev": "0/100"
       },
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "52/100"
+        "ev": "0/100"
       },
       {
         "id": "perf.lcp",
-        "r": "fail",
-        "ev": "36819.76150000001ms"
+        "r": "na"
       },
       {
         "id": "perf.cls",
-        "r": "pass"
+        "r": "na"
       },
       {
         "id": "perf.weight",
@@ -463,12 +463,12 @@
     ]
   },
   "score": {
-    "overall": 50,
+    "overall": 51,
     "security": 72,
     "accessibility": 40,
     "content": 32,
     "gigw": 0,
-    "performance": 71,
+    "performance": 81,
     "identity": 100
   },
   "status": "needs-work",
@@ -507,6 +507,11 @@
       "sev": "H"
     },
     {
+      "id": "avail.ttfb",
+      "sev": "M",
+      "ev": "3922ms"
+    },
+    {
       "id": "a11y.axe_serious",
       "sev": "M",
       "ev": "3 serious violation(s)"
@@ -536,11 +541,6 @@
     {
       "id": "gigw.last_updated",
       "sev": "M"
-    },
-    {
-      "id": "perf.lcp",
-      "sev": "M",
-      "ev": "36819.76150000001ms"
     },
     {
       "id": "perf.weight",
@@ -617,6 +617,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-14",
+      "up": true,
+      "score": 51
+    },
     {
       "d": "2026-12-13",
       "up": true,
@@ -1033,5 +1038,5 @@
       "score": 48
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

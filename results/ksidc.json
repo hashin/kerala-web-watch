@@ -35,11 +35,11 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-13T09:22:37.138Z",
-    "run": "1797153709916",
+    "at": "2026-12-14T09:43:36.916Z",
+    "run": "1797241348172",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 56,
+      "performance": 62,
       "accessibility": 93,
       "best_practices": 92,
       "seo": 91
@@ -53,7 +53,7 @@
     "crawl": {
       "pages": 30,
       "pdfs": 0,
-      "broken": 0
+      "broken": 1
     },
     "tech": {
       "cms": null,
@@ -111,7 +111,7 @@
       },
       {
         "id": "sec.http_redirect",
-        "r": "pass"
+        "r": "fail"
       },
       {
         "id": "sec.cert_valid",
@@ -216,12 +216,12 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "56/100"
+        "ev": "62/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "7670.499999999999ms"
+        "ev": "6845.3330000000005ms"
       },
       {
         "id": "perf.cls",
@@ -277,7 +277,8 @@
       },
       {
         "id": "content.broken_links",
-        "r": "pass"
+        "r": "warn",
+        "ev": "1/30 crawled link(s) broken (https://www.ksidc.org/tenders)"
       },
       {
         "id": "content.broken_pdfs",
@@ -380,11 +381,11 @@
       },
       {
         "id": "id.domain_expiry",
-        "r": "pass"
+        "r": "na"
       },
       {
         "id": "id.www_consistency",
-        "r": "fail"
+        "r": "na"
       },
       {
         "id": "id.robots",
@@ -452,16 +453,20 @@
     ]
   },
   "score": {
-    "overall": 68,
-    "security": 96,
+    "overall": 62,
+    "security": 76,
     "accessibility": 82,
-    "content": 38,
+    "content": 28,
     "gigw": 32,
     "performance": 66,
-    "identity": 68
+    "identity": 72
   },
   "status": "needs-work",
   "issues": [
+    {
+      "id": "sec.http_redirect",
+      "sev": "H"
+    },
     {
       "id": "content.last_updated",
       "sev": "H",
@@ -471,6 +476,11 @@
       "id": "content.legacy_font",
       "sev": "H",
       "ev": "Manorama"
+    },
+    {
+      "id": "content.broken_links",
+      "sev": "H",
+      "ev": "1/30 crawled link(s) broken (https://www.ksidc.org/tenders)"
     },
     {
       "id": "id.gov_domain",
@@ -506,7 +516,7 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "7670.499999999999ms"
+      "ev": "6845.3330000000005ms"
     },
     {
       "id": "perf.weight",
@@ -578,10 +588,6 @@
       "sev": "L"
     },
     {
-      "id": "id.www_consistency",
-      "sev": "L"
-    },
-    {
       "id": "id.robots",
       "sev": "L",
       "ev": "robots.txt returned 404"
@@ -602,6 +608,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-14",
+      "up": true,
+      "score": 62
+    },
     {
       "d": "2026-12-13",
       "up": true,
@@ -1018,5 +1029,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

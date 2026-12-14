@@ -35,12 +35,12 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-13T09:46:24.543Z",
-    "run": "1797155097000",
+    "at": "2026-12-14T09:59:07.704Z",
+    "run": "1797242276090",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 42,
-      "accessibility": 71,
+      "performance": 46,
+      "accessibility": 67,
       "best_practices": 69,
       "seo": 77
     },
@@ -95,7 +95,8 @@
       },
       {
         "id": "avail.ttfb",
-        "r": "pass"
+        "r": "warn",
+        "ev": "4007ms"
       },
       {
         "id": "avail.geo_blocked",
@@ -217,27 +218,26 @@
       {
         "id": "a11y.lighthouse",
         "r": "pass",
-        "ev": "71/100"
+        "ev": "67/100"
       },
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "42/100"
+        "ev": "46/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "19974.937499999993ms"
+        "ev": "23610.377999999997ms"
       },
       {
         "id": "perf.cls",
-        "r": "fail",
-        "ev": "0.26"
+        "r": "pass"
       },
       {
         "id": "perf.weight",
         "r": "fail",
-        "ev": "8.1MB"
+        "ev": "9.3MB"
       },
       {
         "id": "perf.viewport",
@@ -312,7 +312,7 @@
       {
         "id": "content.console_errors",
         "r": "fail",
-        "ev": "12 console error(s): Access to font at 'e:xampphtdocsKSBCDC/wp-content/fonts/montserrat/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCtr6Hw5aXx-p7K4GLs.woff' from origin 'https://ksbcdc.com' has been blocked by CORS policy: Cross origin requests are only supported for protocol schemes: chrome, chrome-untrusted, data, http, https."
+        "ev": "12 console error(s): Cannot read properties of null (reading 'addEventListener')"
       },
       {
         "id": "gigw.contact",
@@ -423,7 +423,7 @@
     "screenshot": {
       "desktop": "ksbcdc.webp",
       "mobile": "ksbcdc-m.webp",
-      "phash": "7f7f7f7f28200000"
+      "phash": "7f7f7f7f00e0f701"
     },
     "outlinks": [
       {
@@ -509,7 +509,7 @@
     "accessibility": 30,
     "content": 52,
     "gigw": 36,
-    "performance": 62,
+    "performance": 66,
     "identity": 80
   },
   "status": "poor",
@@ -538,6 +538,11 @@
       "id": "id.gov_domain",
       "sev": "H",
       "ev": "ksbcdc.com"
+    },
+    {
+      "id": "avail.ttfb",
+      "sev": "M",
+      "ev": "4007ms"
     },
     {
       "id": "sec.hsts",
@@ -586,12 +591,12 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "19974.937499999993ms"
+      "ev": "23610.377999999997ms"
     },
     {
       "id": "perf.weight",
       "sev": "M",
-      "ev": "8.1MB"
+      "ev": "9.3MB"
     },
     {
       "id": "perf.tap_targets",
@@ -627,7 +632,7 @@
     {
       "id": "content.console_errors",
       "sev": "L",
-      "ev": "12 console error(s): Access to font at 'e:xampphtdocsKSBCDC/wp-content/fonts/montserrat/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCtr6Hw5aXx-p7K4GLs.woff' from origin 'https://ksbcdc.com' has been blocked by CORS policy: Cross origin requests are only supported for protocol schemes: chrome, chrome-untrusted, data, http, https."
+      "ev": "12 console error(s): Cannot read properties of null (reading 'addEventListener')"
     },
     {
       "id": "gigw.feedback",
@@ -654,11 +659,6 @@
       "sev": "L"
     },
     {
-      "id": "perf.cls",
-      "sev": "L",
-      "ev": "0.26"
-    },
-    {
       "id": "perf.images",
       "sev": "L"
     },
@@ -668,6 +668,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-14",
+      "up": true,
+      "score": 48
+    },
     {
       "d": "2026-12-13",
       "up": true,
@@ -1084,5 +1089,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

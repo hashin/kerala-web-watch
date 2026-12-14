@@ -35,8 +35,8 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-13T09:22:26.923Z",
-    "run": "1797153672652",
+    "at": "2026-12-14T09:44:31.451Z",
+    "run": "1797241419268",
     "vantage": "gh-us",
     "lighthouse": {
       "performance": 57,
@@ -53,7 +53,7 @@
     "crawl": {
       "pages": 30,
       "pdfs": 1,
-      "broken": 1
+      "broken": 0
     },
     "tech": {
       "cms": "Drupal 8",
@@ -95,7 +95,8 @@
       },
       {
         "id": "avail.ttfb",
-        "r": "pass"
+        "r": "warn",
+        "ev": "5456ms"
       },
       {
         "id": "avail.geo_blocked",
@@ -120,7 +121,7 @@
       {
         "id": "sec.cert_expiry",
         "r": "fail",
-        "ev": "3 days left"
+        "ev": "2 days left"
       },
       {
         "id": "sec.tls_version",
@@ -227,7 +228,7 @@
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "11979.659000000001ms"
+        "ev": "12201.717ms"
       },
       {
         "id": "perf.cls",
@@ -282,8 +283,7 @@
       },
       {
         "id": "content.broken_links",
-        "r": "warn",
-        "ev": "1/30 crawled link(s) broken (https://lsgkerala.gov.in/ml/lsgd/department/principal-directorate)"
+        "r": "pass"
       },
       {
         "id": "content.broken_pdfs",
@@ -483,10 +483,10 @@
     ]
   },
   "score": {
-    "overall": 47,
+    "overall": 49,
     "security": 36,
     "accessibility": 50,
-    "content": 32,
+    "content": 42,
     "gigw": 22,
     "performance": 86,
     "identity": 91
@@ -496,7 +496,7 @@
     {
       "id": "sec.cert_expiry",
       "sev": "H",
-      "ev": "3 days left"
+      "ev": "2 days left"
     },
     {
       "id": "sec.mixed_content",
@@ -524,9 +524,9 @@
       "ev": "ml-lsgd"
     },
     {
-      "id": "content.broken_links",
-      "sev": "H",
-      "ev": "1/30 crawled link(s) broken (https://lsgkerala.gov.in/ml/lsgd/department/principal-directorate)"
+      "id": "avail.ttfb",
+      "sev": "M",
+      "ev": "5456ms"
     },
     {
       "id": "a11y.axe_serious",
@@ -566,7 +566,7 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "11979.659000000001ms"
+      "ev": "12201.717ms"
     },
     {
       "id": "id.tech",
@@ -649,6 +649,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-14",
+      "up": true,
+      "score": 49
+    },
     {
       "d": "2026-12-13",
       "up": true,
@@ -1070,5 +1075,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

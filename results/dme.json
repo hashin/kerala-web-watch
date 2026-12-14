@@ -35,11 +35,11 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-13T09:18:35.722Z",
-    "run": "1797153429256",
+    "at": "2026-12-14T09:41:09.526Z",
+    "run": "1797241168665",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 41,
+      "performance": 40,
       "accessibility": 80,
       "best_practices": 73,
       "seo": 54
@@ -95,7 +95,8 @@
       },
       {
         "id": "avail.ttfb",
-        "r": "pass"
+        "r": "warn",
+        "ev": "4996ms"
       },
       {
         "id": "avail.geo_blocked",
@@ -222,12 +223,12 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "41/100"
+        "ev": "40/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "39010.27200000001ms"
+        "ev": "29785.81250000001ms"
       },
       {
         "id": "perf.cls",
@@ -237,7 +238,7 @@
       {
         "id": "perf.weight",
         "r": "fail",
-        "ev": "17.9MB"
+        "ev": "34.2MB"
       },
       {
         "id": "perf.viewport",
@@ -312,7 +313,7 @@
       {
         "id": "content.console_errors",
         "r": "fail",
-        "ev": "8 console error(s): Failed to load resource: the server responded with a status of 403 (Forbidden)"
+        "ev": "14 console error(s): Failed to load resource: the server responded with a status of 403 (Forbidden)"
       },
       {
         "id": "gigw.contact",
@@ -473,6 +474,11 @@
       "ev": "ml-user"
     },
     {
+      "id": "avail.ttfb",
+      "sev": "M",
+      "ev": "4996ms"
+    },
+    {
       "id": "a11y.axe_serious",
       "sev": "M",
       "ev": "26 serious violation(s)"
@@ -511,12 +517,12 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "39010.27200000001ms"
+      "ev": "29785.81250000001ms"
     },
     {
       "id": "perf.weight",
       "sev": "M",
-      "ev": "17.9MB"
+      "ev": "34.2MB"
     },
     {
       "id": "perf.tap_targets",
@@ -548,7 +554,7 @@
     {
       "id": "content.console_errors",
       "sev": "L",
-      "ev": "8 console error(s): Failed to load resource: the server responded with a status of 403 (Forbidden)"
+      "ev": "14 console error(s): Failed to load resource: the server responded with a status of 403 (Forbidden)"
     },
     {
       "id": "gigw.feedback",
@@ -589,6 +595,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-14",
+      "up": true,
+      "score": 56
+    },
     {
       "d": "2026-12-13",
       "up": true,
@@ -1005,5 +1016,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }
