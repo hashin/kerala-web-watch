@@ -35,11 +35,11 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-08T07:25:39.334Z",
-    "run": "1796714692146",
+    "at": "2026-12-15T15:44:42.420Z",
+    "run": "1797349434617",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 46,
+      "performance": 49,
       "accessibility": 76,
       "best_practices": 100,
       "seo": 92
@@ -57,25 +57,26 @@
     },
     "tech": {
       "cms": null,
-      "server": "nginx/1.4.6 (Ubuntu)",
+      "server": null,
       "jquery": null
     },
     "checks": [
       {
         "id": "avail.dns",
-        "r": "pass"
+        "r": "fail",
+        "ev": "ktu.edu.in did not resolve"
       },
       {
         "id": "avail.connect",
-        "r": "pass"
+        "r": "na"
       },
       {
         "id": "avail.status",
-        "r": "pass"
+        "r": "na"
       },
       {
         "id": "avail.redirect_offsite",
-        "r": "pass"
+        "r": "na"
       },
       {
         "id": "avail.parked",
@@ -95,7 +96,7 @@
       },
       {
         "id": "avail.ttfb",
-        "r": "pass"
+        "r": "na"
       },
       {
         "id": "avail.geo_blocked",
@@ -107,23 +108,23 @@
       },
       {
         "id": "sec.https",
-        "r": "pass"
+        "r": "na"
       },
       {
         "id": "sec.http_redirect",
-        "r": "fail"
+        "r": "na"
       },
       {
         "id": "sec.cert_valid",
-        "r": "pass"
+        "r": "na"
       },
       {
         "id": "sec.cert_expiry",
-        "r": "pass"
+        "r": "na"
       },
       {
         "id": "sec.tls_version",
-        "r": "pass"
+        "r": "na"
       },
       {
         "id": "sec.hsts",
@@ -131,7 +132,7 @@
       },
       {
         "id": "sec.mixed_content",
-        "r": "pass"
+        "r": "na"
       },
       {
         "id": "sec.csp",
@@ -156,8 +157,7 @@
       },
       {
         "id": "sec.vuln_js",
-        "r": "fail",
-        "ev": "pdf.js 2.12.313"
+        "r": "pass"
       },
       {
         "id": "sec.safe_browsing",
@@ -222,12 +222,12 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "46/100"
+        "ev": "49/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "19746.134000000002ms"
+        "ev": "15393.293ms"
       },
       {
         "id": "perf.cls",
@@ -236,7 +236,7 @@
       {
         "id": "perf.weight",
         "r": "fail",
-        "ev": "9.6MB"
+        "ev": "8.7MB"
       },
       {
         "id": "perf.viewport",
@@ -422,7 +422,7 @@
     "screenshot": {
       "desktop": "ktu.webp",
       "mobile": "ktu-m.webp",
-      "phash": "00ff48fec000fe00"
+      "phash": "00ff3e08fe7e1f00"
     },
     "outlinks": [
       {
@@ -459,25 +459,13 @@
       }
     ]
   },
-  "score": {
-    "overall": 37,
-    "security": 24,
-    "accessibility": 22,
-    "content": 66,
-    "gigw": 0,
-    "performance": 66,
-    "identity": 92
-  },
-  "status": "poor",
+  "score": null,
+  "status": "down",
   "issues": [
     {
-      "id": "sec.http_redirect",
-      "sev": "H"
-    },
-    {
-      "id": "sec.vuln_js",
-      "sev": "H",
-      "ev": "pdf.js 2.12.313"
+      "id": "avail.dns",
+      "sev": "C",
+      "ev": "ktu.edu.in did not resolve"
     },
     {
       "id": "a11y.axe_critical",
@@ -553,12 +541,12 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "19746.134000000002ms"
+      "ev": "15393.293ms"
     },
     {
       "id": "perf.weight",
       "sev": "M",
-      "ev": "9.6MB"
+      "ev": "8.7MB"
     },
     {
       "id": "perf.tap_targets",
@@ -653,8 +641,8 @@
   "history": [
     {
       "d": "2026-12-15",
-      "up": true,
-      "score": 37
+      "up": false,
+      "score": null
     },
     {
       "d": "2026-12-14",
@@ -1072,5 +1060,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

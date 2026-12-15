@@ -35,18 +35,18 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-14T09:42:28.170Z",
-    "run": "1797241327810",
+    "at": "2026-12-15T15:42:28.263Z",
+    "run": "1797349322926",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 0,
-      "accessibility": 0,
-      "best_practices": 0,
-      "seo": 0
+      "performance": 99,
+      "accessibility": 50,
+      "best_practices": 96,
+      "seo": 73
     },
     "axe": {
       "critical": 0,
-      "serious": 1,
+      "serious": 2,
       "moderate": 2,
       "minor": 0
     },
@@ -71,8 +71,7 @@
       },
       {
         "id": "avail.status",
-        "r": "fail",
-        "ev": "final response was 500"
+        "r": "pass"
       },
       {
         "id": "avail.redirect_offsite",
@@ -88,7 +87,8 @@
       },
       {
         "id": "avail.blank",
-        "r": "pass"
+        "r": "fail",
+        "ev": "52 visible characters"
       },
       {
         "id": "avail.under_construction",
@@ -136,11 +136,11 @@
       },
       {
         "id": "sec.csp",
-        "r": "fail"
+        "r": "pass"
       },
       {
         "id": "sec.xfo",
-        "r": "fail"
+        "r": "pass"
       },
       {
         "id": "sec.xcto",
@@ -173,7 +173,7 @@
       {
         "id": "a11y.axe_serious",
         "r": "fail",
-        "ev": "1 serious violation(s)"
+        "ev": "2 serious violation(s)"
       },
       {
         "id": "a11y.axe_moderate_minor",
@@ -194,7 +194,8 @@
       },
       {
         "id": "a11y.headings",
-        "r": "pass"
+        "r": "fail",
+        "ev": "no <h1>"
       },
       {
         "id": "a11y.labels",
@@ -211,20 +212,20 @@
       {
         "id": "a11y.lighthouse",
         "r": "pass",
-        "ev": "0/100"
+        "ev": "50/100"
       },
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "0/100"
+        "ev": "99/100"
       },
       {
         "id": "perf.lcp",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "perf.cls",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "perf.weight",
@@ -240,7 +241,7 @@
       },
       {
         "id": "perf.images",
-        "r": "fail"
+        "r": "pass"
       },
       {
         "id": "content.copyright_year",
@@ -290,7 +291,8 @@
       },
       {
         "id": "content.title",
-        "r": "pass"
+        "r": "fail",
+        "ev": "missing <title>"
       },
       {
         "id": "content.meta_desc",
@@ -302,8 +304,7 @@
       },
       {
         "id": "content.console_errors",
-        "r": "fail",
-        "ev": "1 console error(s): Failed to load resource: the server responded with a status of 500 ()"
+        "r": "pass"
       },
       {
         "id": "gigw.contact",
@@ -379,17 +380,15 @@
       },
       {
         "id": "id.www_consistency",
-        "r": "fail"
+        "r": "pass"
       },
       {
         "id": "id.robots",
-        "r": "fail",
-        "ev": "robots.txt returned 500"
+        "r": "pass"
       },
       {
         "id": "id.sitemap_xml",
-        "r": "fail",
-        "ev": "sitemap.xml returned 500"
+        "r": "pass"
       },
       {
         "id": "id.soft_404",
@@ -402,7 +401,7 @@
       {
         "id": "id.charset_doctype",
         "r": "fail",
-        "ev": "missing UTF-8 charset, HTML5 doctype"
+        "ev": "missing HTML5 doctype"
       },
       {
         "id": "id.tech",
@@ -421,12 +420,12 @@
     "outlinks": []
   },
   "score": null,
-  "status": "down",
+  "status": "broken",
   "issues": [
     {
-      "id": "avail.status",
+      "id": "avail.blank",
       "sev": "C",
-      "ev": "final response was 500"
+      "ev": "52 visible characters"
     },
     {
       "id": "sec.http_redirect",
@@ -454,18 +453,19 @@
       "sev": "M"
     },
     {
-      "id": "sec.xfo",
-      "sev": "M"
-    },
-    {
       "id": "a11y.axe_serious",
       "sev": "M",
-      "ev": "1 serious violation(s)"
+      "ev": "2 serious violation(s)"
     },
     {
       "id": "content.malayalam",
       "sev": "M",
       "ev": "Malayalam ratio 0.00, no language toggle found"
+    },
+    {
+      "id": "content.title",
+      "sev": "M",
+      "ev": "missing <title>"
     },
     {
       "id": "gigw.sitemap",
@@ -492,10 +492,6 @@
       "sev": "M"
     },
     {
-      "id": "sec.csp",
-      "sev": "L"
-    },
-    {
       "id": "sec.xcto",
       "sev": "L"
     },
@@ -509,17 +505,17 @@
       "ev": "2 moderate/minor violation(s)"
     },
     {
+      "id": "a11y.headings",
+      "sev": "L",
+      "ev": "no <h1>"
+    },
+    {
       "id": "content.meta_desc",
       "sev": "L"
     },
     {
       "id": "content.favicon",
       "sev": "L"
-    },
-    {
-      "id": "content.console_errors",
-      "sev": "L",
-      "ev": "1 console error(s): Failed to load resource: the server responded with a status of 500 ()"
     },
     {
       "id": "gigw.feedback",
@@ -554,27 +550,9 @@
       "sev": "L"
     },
     {
-      "id": "perf.images",
-      "sev": "L"
-    },
-    {
-      "id": "id.www_consistency",
-      "sev": "L"
-    },
-    {
-      "id": "id.robots",
-      "sev": "L",
-      "ev": "robots.txt returned 500"
-    },
-    {
-      "id": "id.sitemap_xml",
-      "sev": "L",
-      "ev": "sitemap.xml returned 500"
-    },
-    {
       "id": "id.charset_doctype",
       "sev": "L",
-      "ev": "missing UTF-8 charset, HTML5 doctype"
+      "ev": "missing HTML5 doctype"
     },
     {
       "id": "gigw.emblem",
@@ -1007,5 +985,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

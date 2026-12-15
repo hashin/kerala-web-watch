@@ -35,8 +35,8 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-08T07:40:15.130Z",
-    "run": "1796715522301",
+    "at": "2026-12-15T16:00:03.547Z",
+    "run": "1797350333119",
     "vantage": "gh-us",
     "lighthouse": {
       "performance": 59,
@@ -53,7 +53,7 @@
     "crawl": {
       "pages": 30,
       "pdfs": 5,
-      "broken": 1
+      "broken": 0
     },
     "tech": {
       "cms": null,
@@ -225,7 +225,7 @@
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "63601.82449999999ms"
+        "ev": "66569.82199999999ms"
       },
       {
         "id": "perf.cls",
@@ -280,8 +280,7 @@
       },
       {
         "id": "content.broken_links",
-        "r": "warn",
-        "ev": "1/30 crawled link(s) broken (https://lms.ssus.ac.in/)"
+        "r": "pass"
       },
       {
         "id": "content.broken_pdfs",
@@ -424,6 +423,14 @@
     },
     "outlinks": [
       {
+        "host": "ugc.gov.in",
+        "count": 2,
+        "texts": [
+          "Link",
+          "UGC"
+        ]
+      },
+      {
         "host": "facebook.com",
         "count": 1,
         "texts": []
@@ -450,13 +457,6 @@
           "eGrantz",
           "Government of Kerala",
           "Unispark"
-        ]
-      },
-      {
-        "host": "ugc.gov.in",
-        "count": 1,
-        "texts": [
-          "UGC"
         ]
       },
       {
@@ -490,10 +490,10 @@
     ]
   },
   "score": {
-    "overall": 54,
+    "overall": 56,
     "security": 72,
     "accessibility": 42,
-    "content": 50,
+    "content": 60,
     "gigw": 12,
     "performance": 66,
     "identity": 96
@@ -519,11 +519,6 @@
       "id": "content.legacy_font",
       "sev": "H",
       "ev": "ml-"
-    },
-    {
-      "id": "content.broken_links",
-      "sev": "H",
-      "ev": "1/30 crawled link(s) broken (https://lms.ssus.ac.in/)"
     },
     {
       "id": "gigw.contact",
@@ -563,7 +558,7 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "63601.82449999999ms"
+      "ev": "66569.82199999999ms"
     },
     {
       "id": "perf.weight",
@@ -642,7 +637,7 @@
     {
       "d": "2026-12-15",
       "up": true,
-      "score": 54
+      "score": 56
     },
     {
       "d": "2026-12-14",
@@ -1065,5 +1060,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

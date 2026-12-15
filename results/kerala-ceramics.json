@@ -35,13 +35,18 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-14T09:40:07.978Z",
-    "run": "1797241165811",
+    "at": "2026-12-15T15:41:39.390Z",
+    "run": "1797349211234",
     "vantage": "gh-us",
-    "lighthouse": null,
+    "lighthouse": {
+      "performance": 44,
+      "accessibility": 78,
+      "best_practices": 92,
+      "seo": 58
+    },
     "axe": {
       "critical": 3,
-      "serious": 45,
+      "serious": 44,
       "moderate": 6,
       "minor": 0
     },
@@ -90,7 +95,8 @@
       },
       {
         "id": "avail.ttfb",
-        "r": "pass"
+        "r": "warn",
+        "ev": "3433ms"
       },
       {
         "id": "avail.geo_blocked",
@@ -169,7 +175,7 @@
       {
         "id": "a11y.axe_serious",
         "r": "fail",
-        "ev": "45 serious violation(s)"
+        "ev": "44 serious violation(s)"
       },
       {
         "id": "a11y.axe_moderate_minor",
@@ -188,7 +194,7 @@
       {
         "id": "a11y.contrast",
         "r": "fail",
-        "ev": "27 low-contrast element(s)"
+        "ev": "26 low-contrast element(s)"
       },
       {
         "id": "a11y.headings",
@@ -211,19 +217,22 @@
       },
       {
         "id": "a11y.lighthouse",
-        "r": "na"
+        "r": "pass",
+        "ev": "78/100"
       },
       {
         "id": "perf.lighthouse",
-        "r": "na"
+        "r": "pass",
+        "ev": "44/100"
       },
       {
         "id": "perf.lcp",
-        "r": "na"
+        "r": "fail",
+        "ev": "10996.029ms"
       },
       {
         "id": "perf.cls",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "perf.weight",
@@ -236,11 +245,11 @@
       },
       {
         "id": "perf.tap_targets",
-        "r": "na"
+        "r": "fail"
       },
       {
         "id": "perf.images",
-        "r": "na"
+        "r": "fail"
       },
       {
         "id": "content.copyright_year",
@@ -436,12 +445,12 @@
     ]
   },
   "score": {
-    "overall": 45,
+    "overall": 42,
     "security": 32,
     "accessibility": 30,
     "content": 52,
     "gigw": 32,
-    "performance": 95,
+    "performance": 71,
     "identity": 72
   },
   "status": "poor",
@@ -476,6 +485,11 @@
       "ev": "keralaceramics.com"
     },
     {
+      "id": "avail.ttfb",
+      "sev": "M",
+      "ev": "3433ms"
+    },
+    {
       "id": "sec.hsts",
       "sev": "M"
     },
@@ -486,7 +500,7 @@
     {
       "id": "a11y.axe_serious",
       "sev": "M",
-      "ev": "45 serious violation(s)"
+      "ev": "44 serious violation(s)"
     },
     {
       "id": "a11y.alt",
@@ -496,7 +510,7 @@
     {
       "id": "a11y.contrast",
       "sev": "M",
-      "ev": "27 low-contrast element(s)"
+      "ev": "26 low-contrast element(s)"
     },
     {
       "id": "a11y.labels",
@@ -520,9 +534,18 @@
       "sev": "M"
     },
     {
+      "id": "perf.lcp",
+      "sev": "M",
+      "ev": "10996.029ms"
+    },
+    {
       "id": "perf.weight",
       "sev": "M",
       "ev": "5.9MB"
+    },
+    {
+      "id": "perf.tap_targets",
+      "sev": "M"
     },
     {
       "id": "sec.xcto",
@@ -585,6 +608,10 @@
       "sev": "L"
     },
     {
+      "id": "perf.images",
+      "sev": "L"
+    },
+    {
       "id": "id.robots",
       "sev": "L",
       "ev": "robots.txt returned 404"
@@ -603,7 +630,7 @@
     {
       "d": "2026-12-15",
       "up": true,
-      "score": 45
+      "score": 42
     },
     {
       "d": "2026-12-14",
@@ -986,5 +1013,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

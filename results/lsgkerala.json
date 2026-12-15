@@ -35,14 +35,14 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-14T09:44:31.451Z",
-    "run": "1797241419268",
+    "at": "2026-12-15T15:44:01.352Z",
+    "run": "1797349388716",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 57,
+      "performance": 56,
       "accessibility": 77,
       "best_practices": 92,
-      "seo": 92
+      "seo": 85
     },
     "axe": {
       "critical": 2,
@@ -95,8 +95,7 @@
       },
       {
         "id": "avail.ttfb",
-        "r": "warn",
-        "ev": "5456ms"
+        "r": "pass"
       },
       {
         "id": "avail.geo_blocked",
@@ -120,8 +119,7 @@
       },
       {
         "id": "sec.cert_expiry",
-        "r": "fail",
-        "ev": "2 days left"
+        "r": "pass"
       },
       {
         "id": "sec.tls_version",
@@ -223,12 +221,12 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "57/100"
+        "ev": "56/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "12201.717ms"
+        "ev": "12030.307ms"
       },
       {
         "id": "perf.cls",
@@ -419,7 +417,7 @@
       {
         "id": "id.third_party",
         "r": "warn",
-        "ev": "https://www.googletagmanager.com/gtag/js?id=G-Q595STPSXP&amp;cx=c&amp;gtm=4e6c91, https://www.googletagmanager.com/gtag/js?id=UA-12419584-1"
+        "ev": "https://www.googletagmanager.com/gtag/js?id=G-Q595STPSXP&amp;cx=c&amp;gtm=4e6cb1, https://www.googletagmanager.com/gtag/js?id=UA-12419584-1"
       }
     ],
     "screenshot": {
@@ -483,21 +481,16 @@
     ]
   },
   "score": {
-    "overall": 49,
-    "security": 36,
+    "overall": 54,
+    "security": 56,
     "accessibility": 50,
     "content": 42,
     "gigw": 22,
     "performance": 86,
     "identity": 91
   },
-  "status": "poor",
+  "status": "needs-work",
   "issues": [
-    {
-      "id": "sec.cert_expiry",
-      "sev": "H",
-      "ev": "2 days left"
-    },
     {
       "id": "sec.mixed_content",
       "sev": "H",
@@ -522,11 +515,6 @@
       "id": "content.legacy_font",
       "sev": "H",
       "ev": "ml-lsgd"
-    },
-    {
-      "id": "avail.ttfb",
-      "sev": "M",
-      "ev": "5456ms"
     },
     {
       "id": "a11y.axe_serious",
@@ -566,7 +554,7 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "12201.717ms"
+      "ev": "12030.307ms"
     },
     {
       "id": "id.tech",
@@ -645,14 +633,14 @@
     {
       "id": "id.third_party",
       "sev": "I",
-      "ev": "https://www.googletagmanager.com/gtag/js?id=G-Q595STPSXP&amp;cx=c&amp;gtm=4e6c91, https://www.googletagmanager.com/gtag/js?id=UA-12419584-1"
+      "ev": "https://www.googletagmanager.com/gtag/js?id=G-Q595STPSXP&amp;cx=c&amp;gtm=4e6cb1, https://www.googletagmanager.com/gtag/js?id=UA-12419584-1"
     }
   ],
   "history": [
     {
       "d": "2026-12-15",
       "up": true,
-      "score": 49
+      "score": 54
     },
     {
       "d": "2026-12-14",
@@ -1080,5 +1068,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

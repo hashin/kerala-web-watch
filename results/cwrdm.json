@@ -35,10 +35,15 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-14T09:53:13.573Z",
-    "run": "1797241902439",
+    "at": "2026-12-15T16:03:08.744Z",
+    "run": "1797350511808",
     "vantage": "gh-us",
-    "lighthouse": null,
+    "lighthouse": {
+      "performance": 56,
+      "accessibility": 83,
+      "best_practices": 88,
+      "seo": 92
+    },
     "axe": {
       "critical": 0,
       "serious": 31,
@@ -208,19 +213,22 @@
       },
       {
         "id": "a11y.lighthouse",
-        "r": "na"
+        "r": "pass",
+        "ev": "83/100"
       },
       {
         "id": "perf.lighthouse",
-        "r": "na"
+        "r": "pass",
+        "ev": "56/100"
       },
       {
         "id": "perf.lcp",
-        "r": "na"
+        "r": "fail",
+        "ev": "14142.5945ms"
       },
       {
         "id": "perf.cls",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "perf.weight",
@@ -233,11 +241,11 @@
       },
       {
         "id": "perf.tap_targets",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "perf.images",
-        "r": "na"
+        "r": "fail"
       },
       {
         "id": "content.copyright_year",
@@ -499,12 +507,12 @@
     ]
   },
   "score": {
-    "overall": 67,
+    "overall": 65,
     "security": 46,
     "accessibility": 74,
     "content": 62,
     "gigw": 56,
-    "performance": 95,
+    "performance": 81,
     "identity": 96
   },
   "status": "needs-work",
@@ -550,6 +558,11 @@
     {
       "id": "gigw.ownership",
       "sev": "M"
+    },
+    {
+      "id": "perf.lcp",
+      "sev": "M",
+      "ev": "14142.5945ms"
     },
     {
       "id": "perf.weight",
@@ -605,6 +618,10 @@
       "sev": "L"
     },
     {
+      "id": "perf.images",
+      "sev": "L"
+    },
+    {
       "id": "id.sitemap_xml",
       "sev": "L",
       "ev": "sitemap.xml returned 404"
@@ -618,7 +635,7 @@
     {
       "d": "2026-12-15",
       "up": true,
-      "score": 67
+      "score": 65
     },
     {
       "d": "2026-12-14",
@@ -1046,5 +1063,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

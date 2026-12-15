@@ -35,14 +35,14 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-14T09:39:24.164Z",
-    "run": "1797241103157",
+    "at": "2026-12-15T15:37:28.319Z",
+    "run": "1797348963814",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 0,
-      "accessibility": 0,
-      "best_practices": 0,
-      "seo": 0
+      "performance": 51,
+      "accessibility": 79,
+      "best_practices": 92,
+      "seo": 85
     },
     "axe": {
       "critical": 2,
@@ -95,8 +95,7 @@
       },
       {
         "id": "avail.ttfb",
-        "r": "warn",
-        "ev": "3922ms"
+        "r": "pass"
       },
       {
         "id": "avail.geo_blocked",
@@ -217,20 +216,21 @@
       {
         "id": "a11y.lighthouse",
         "r": "pass",
-        "ev": "0/100"
+        "ev": "79/100"
       },
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "0/100"
+        "ev": "51/100"
       },
       {
         "id": "perf.lcp",
-        "r": "na"
+        "r": "fail",
+        "ev": "32453.29225ms"
       },
       {
         "id": "perf.cls",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "perf.weight",
@@ -463,12 +463,12 @@
     ]
   },
   "score": {
-    "overall": 51,
+    "overall": 50,
     "security": 72,
     "accessibility": 40,
     "content": 32,
     "gigw": 0,
-    "performance": 81,
+    "performance": 71,
     "identity": 100
   },
   "status": "needs-work",
@@ -507,11 +507,6 @@
       "sev": "H"
     },
     {
-      "id": "avail.ttfb",
-      "sev": "M",
-      "ev": "3922ms"
-    },
-    {
       "id": "a11y.axe_serious",
       "sev": "M",
       "ev": "3 serious violation(s)"
@@ -541,6 +536,11 @@
     {
       "id": "gigw.last_updated",
       "sev": "M"
+    },
+    {
+      "id": "perf.lcp",
+      "sev": "M",
+      "ev": "32453.29225ms"
     },
     {
       "id": "perf.weight",
@@ -620,7 +620,7 @@
     {
       "d": "2026-12-15",
       "up": true,
-      "score": 51
+      "score": 50
     },
     {
       "d": "2026-12-14",
@@ -1043,5 +1043,5 @@
       "score": 48
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

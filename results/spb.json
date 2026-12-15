@@ -35,18 +35,18 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-14T09:45:57.659Z",
-    "run": "1797241416917",
+    "at": "2026-12-15T15:46:25.347Z",
+    "run": "1797349441354",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 34,
-      "accessibility": 90,
-      "best_practices": 88,
+      "performance": 33,
+      "accessibility": 81,
+      "best_practices": 92,
       "seo": 69
     },
     "axe": {
       "critical": 2,
-      "serious": 6,
+      "serious": 8,
       "moderate": 7,
       "minor": 1
     },
@@ -96,7 +96,7 @@
       {
         "id": "avail.ttfb",
         "r": "warn",
-        "ev": "3732ms"
+        "ev": "3846ms"
       },
       {
         "id": "avail.geo_blocked",
@@ -158,7 +158,7 @@
       {
         "id": "sec.vuln_js",
         "r": "fail",
-        "ev": "chart.js 2.5.0, swiper 8.4.5"
+        "ev": "chart.js 2.5.0"
       },
       {
         "id": "sec.safe_browsing",
@@ -176,7 +176,7 @@
       {
         "id": "a11y.axe_serious",
         "r": "fail",
-        "ev": "6 serious violation(s)"
+        "ev": "8 serious violation(s)"
       },
       {
         "id": "a11y.axe_moderate_minor",
@@ -194,7 +194,8 @@
       },
       {
         "id": "a11y.contrast",
-        "r": "pass"
+        "r": "fail",
+        "ev": "2 low-contrast element(s)"
       },
       {
         "id": "a11y.headings",
@@ -218,17 +219,17 @@
       {
         "id": "a11y.lighthouse",
         "r": "pass",
-        "ev": "90/100"
+        "ev": "81/100"
       },
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "34/100"
+        "ev": "33/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "36493.32399999998ms"
+        "ev": "40836.23650000004ms"
       },
       {
         "id": "perf.cls",
@@ -237,7 +238,7 @@
       {
         "id": "perf.weight",
         "r": "fail",
-        "ev": "19.4MB"
+        "ev": "19.3MB"
       },
       {
         "id": "perf.viewport",
@@ -245,7 +246,7 @@
       },
       {
         "id": "perf.tap_targets",
-        "r": "pass"
+        "r": "fail"
       },
       {
         "id": "perf.images",
@@ -479,12 +480,12 @@
     ]
   },
   "score": {
-    "overall": 46,
+    "overall": 42,
     "security": 32,
-    "accessibility": 40,
+    "accessibility": 30,
     "content": 34,
     "gigw": 32,
-    "performance": 76,
+    "performance": 66,
     "identity": 100
   },
   "status": "poor",
@@ -501,7 +502,7 @@
     {
       "id": "sec.vuln_js",
       "sev": "H",
-      "ev": "chart.js 2.5.0, swiper 8.4.5"
+      "ev": "chart.js 2.5.0"
     },
     {
       "id": "a11y.axe_critical",
@@ -526,17 +527,22 @@
     {
       "id": "avail.ttfb",
       "sev": "M",
-      "ev": "3732ms"
+      "ev": "3846ms"
     },
     {
       "id": "a11y.axe_serious",
       "sev": "M",
-      "ev": "6 serious violation(s)"
+      "ev": "8 serious violation(s)"
     },
     {
       "id": "a11y.alt",
       "sev": "M",
       "ev": "1 image(s) missing alt text"
+    },
+    {
+      "id": "a11y.contrast",
+      "sev": "M",
+      "ev": "2 low-contrast element(s)"
     },
     {
       "id": "a11y.labels",
@@ -562,12 +568,16 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "36493.32399999998ms"
+      "ev": "40836.23650000004ms"
     },
     {
       "id": "perf.weight",
       "sev": "M",
-      "ev": "19.4MB"
+      "ev": "19.3MB"
+    },
+    {
+      "id": "perf.tap_targets",
+      "sev": "M"
     },
     {
       "id": "sec.xcto",
@@ -647,7 +657,7 @@
     {
       "d": "2026-12-15",
       "up": true,
-      "score": 46
+      "score": 42
     },
     {
       "d": "2026-12-14",
@@ -1070,5 +1080,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }
