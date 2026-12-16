@@ -29,28 +29,28 @@
     "suspect": true
   },
   "deep": {
-    "at": "2026-12-12T12:01:25.221Z",
-    "run": "1797076656924",
+    "at": "2026-12-16T09:56:10.288Z",
+    "run": "1797414942171",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 35,
-      "accessibility": 84,
-      "best_practices": 96,
-      "seo": 77
+      "performance": 0,
+      "accessibility": 0,
+      "best_practices": 0,
+      "seo": 0
     },
     "axe": {
-      "critical": 1,
-      "serious": 25,
+      "critical": 0,
+      "serious": 1,
       "moderate": 2,
       "minor": 0
     },
     "crawl": {
-      "pages": 30,
+      "pages": 0,
       "pdfs": 0,
       "broken": 0
     },
     "tech": {
-      "cms": "WordPress 7.2",
+      "cms": null,
       "server": "Apache",
       "jquery": null
     },
@@ -65,7 +65,8 @@
       },
       {
         "id": "avail.status",
-        "r": "pass"
+        "r": "fail",
+        "ev": "final response was 500"
       },
       {
         "id": "avail.redirect_offsite",
@@ -89,8 +90,7 @@
       },
       {
         "id": "avail.ttfb",
-        "r": "warn",
-        "ev": "4175ms"
+        "r": "pass"
       },
       {
         "id": "avail.geo_blocked",
@@ -126,8 +126,7 @@
       },
       {
         "id": "sec.mixed_content",
-        "r": "fail",
-        "ev": "href=\"http://www.cdit.org\""
+        "r": "pass"
       },
       {
         "id": "sec.csp",
@@ -163,13 +162,12 @@
       },
       {
         "id": "a11y.axe_critical",
-        "r": "fail",
-        "ev": "1 critical violation(s)"
+        "r": "pass"
       },
       {
         "id": "a11y.axe_serious",
         "r": "fail",
-        "ev": "25 serious violation(s)"
+        "ev": "1 serious violation(s)"
       },
       {
         "id": "a11y.axe_moderate_minor",
@@ -182,18 +180,15 @@
       },
       {
         "id": "a11y.alt",
-        "r": "fail",
-        "ev": "1 image(s) missing alt text"
+        "r": "pass"
       },
       {
         "id": "a11y.contrast",
-        "r": "fail",
-        "ev": "4 low-contrast element(s)"
+        "r": "pass"
       },
       {
         "id": "a11y.headings",
-        "r": "fail",
-        "ev": "heading levels skipped"
+        "r": "pass"
       },
       {
         "id": "a11y.labels",
@@ -205,41 +200,37 @@
       },
       {
         "id": "a11y.keyboard",
-        "r": "warn",
-        "ev": "tabindex=\"-1\" alongside outline:none"
+        "r": "pass"
       },
       {
         "id": "a11y.lighthouse",
         "r": "pass",
-        "ev": "84/100"
+        "ev": "0/100"
       },
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "35/100"
+        "ev": "0/100"
       },
       {
         "id": "perf.lcp",
-        "r": "fail",
-        "ev": "13586.274000000001ms"
+        "r": "na"
       },
       {
         "id": "perf.cls",
-        "r": "fail",
-        "ev": "0.58"
+        "r": "na"
       },
       {
         "id": "perf.weight",
-        "r": "fail",
-        "ev": "67.4MB"
+        "r": "pass"
       },
       {
         "id": "perf.viewport",
-        "r": "pass"
+        "r": "fail"
       },
       {
         "id": "perf.tap_targets",
-        "r": "pass"
+        "r": "fail"
       },
       {
         "id": "perf.images",
@@ -247,7 +238,7 @@
       },
       {
         "id": "content.copyright_year",
-        "r": "pass"
+        "r": "na"
       },
       {
         "id": "content.last_updated",
@@ -264,8 +255,7 @@
       },
       {
         "id": "content.legacy_font",
-        "r": "fail",
-        "ev": "ml-IN"
+        "r": "pass"
       },
       {
         "id": "content.obsolete_tech",
@@ -289,7 +279,8 @@
       },
       {
         "id": "content.malayalam",
-        "r": "pass"
+        "r": "fail",
+        "ev": "Malayalam ratio 0.00, no language toggle found"
       },
       {
         "id": "content.title",
@@ -301,15 +292,16 @@
       },
       {
         "id": "content.favicon",
-        "r": "pass"
+        "r": "fail"
       },
       {
         "id": "content.console_errors",
-        "r": "pass"
+        "r": "fail",
+        "ev": "1 console error(s): Failed to load resource: the server responded with a status of 500 (Internal Server Error)"
       },
       {
         "id": "gigw.contact",
-        "r": "pass"
+        "r": "fail"
       },
       {
         "id": "gigw.feedback",
@@ -353,11 +345,11 @@
       },
       {
         "id": "gigw.rti",
-        "r": "pass"
+        "r": "fail"
       },
       {
         "id": "gigw.search",
-        "r": "pass"
+        "r": "fail"
       },
       {
         "id": "gigw.ownership",
@@ -381,15 +373,17 @@
       },
       {
         "id": "id.www_consistency",
-        "r": "pass"
+        "r": "fail"
       },
       {
         "id": "id.robots",
-        "r": "pass"
+        "r": "fail",
+        "ev": "robots.txt returned 500"
       },
       {
         "id": "id.sitemap_xml",
-        "r": "pass"
+        "r": "fail",
+        "ev": "sitemap.xml returned 500"
       },
       {
         "id": "id.soft_404",
@@ -397,16 +391,16 @@
       },
       {
         "id": "id.canonical",
-        "r": "pass"
+        "r": "fail"
       },
       {
         "id": "id.charset_doctype",
-        "r": "pass"
+        "r": "fail",
+        "ev": "missing UTF-8 charset, HTML5 doctype"
       },
       {
         "id": "id.tech",
-        "r": "pass",
-        "ev": "WordPress 7.2"
+        "r": "pass"
       },
       {
         "id": "id.third_party",
@@ -416,73 +410,17 @@
     "screenshot": {
       "desktop": "dckerala.webp",
       "mobile": "dckerala-m.webp",
-      "phash": "1fffff8f8efc1800"
+      "phash": "03e7ffffffffffff"
     },
-    "outlinks": [
-      {
-        "host": "cdsco.gov.in",
-        "count": 2,
-        "texts": [
-          "സെൻട്രൽ ഡ്രഗ്‌സ് സ്റ്റാൻഡേർഡ് കൺട്രോൾ ഓർഗനൈസേഷൻ"
-        ]
-      },
-      {
-        "host": "nppaindia.nic.in",
-        "count": 1,
-        "texts": [
-          "ദേശീയ ഫാർമസ്യൂട്ടിക്കൽ പ്രൈസിംഗ് അതോറിറ്റി"
-        ]
-      },
-      {
-        "host": "kspconline.in",
-        "count": 1,
-        "texts": [
-          "സംസ്ഥാന ഫർമസി കൌൺസിൽ"
-        ]
-      },
-      {
-        "host": "nppaimis.nic.in",
-        "count": 1,
-        "texts": [
-          "ഫർമാ ജൻ സമാധാൻ"
-        ]
-      },
-      {
-        "host": "eraktkosh.in",
-        "count": 1,
-        "texts": [
-          "e-RaktKosh"
-        ]
-      },
-      {
-        "host": "cdit.org",
-        "count": 1,
-        "texts": [
-          "CDIT"
-        ]
-      }
-    ]
+    "outlinks": []
   },
-  "score": {
-    "overall": 51,
-    "security": 48,
-    "accessibility": 40,
-    "content": 56,
-    "gigw": 22,
-    "performance": 72,
-    "identity": 100
-  },
-  "status": "needs-work",
+  "score": null,
+  "status": "down",
   "issues": [
     {
-      "id": "sec.mixed_content",
-      "sev": "H",
-      "ev": "href=\"http://www.cdit.org\""
-    },
-    {
-      "id": "a11y.axe_critical",
-      "sev": "H",
-      "ev": "1 critical violation(s)"
+      "id": "avail.status",
+      "sev": "C",
+      "ev": "final response was 500"
     },
     {
       "id": "content.last_updated",
@@ -490,14 +428,16 @@
       "ev": "no \"last updated\" date found"
     },
     {
-      "id": "content.legacy_font",
-      "sev": "H",
-      "ev": "ml-IN"
+      "id": "gigw.contact",
+      "sev": "H"
     },
     {
-      "id": "avail.ttfb",
-      "sev": "M",
-      "ev": "4175ms"
+      "id": "gigw.rti",
+      "sev": "H"
+    },
+    {
+      "id": "perf.viewport",
+      "sev": "H"
     },
     {
       "id": "sec.hsts",
@@ -510,17 +450,12 @@
     {
       "id": "a11y.axe_serious",
       "sev": "M",
-      "ev": "25 serious violation(s)"
+      "ev": "1 serious violation(s)"
     },
     {
-      "id": "a11y.alt",
+      "id": "content.malayalam",
       "sev": "M",
-      "ev": "1 image(s) missing alt text"
-    },
-    {
-      "id": "a11y.contrast",
-      "sev": "M",
-      "ev": "4 low-contrast element(s)"
+      "ev": "Malayalam ratio 0.00, no language toggle found"
     },
     {
       "id": "gigw.sitemap",
@@ -543,14 +478,8 @@
       "sev": "M"
     },
     {
-      "id": "perf.lcp",
-      "sev": "M",
-      "ev": "13586.274000000001ms"
-    },
-    {
-      "id": "perf.weight",
-      "sev": "M",
-      "ev": "67.4MB"
+      "id": "perf.tap_targets",
+      "sev": "M"
     },
     {
       "id": "sec.csp",
@@ -570,18 +499,17 @@
       "ev": "2 moderate/minor violation(s)"
     },
     {
-      "id": "a11y.headings",
-      "sev": "L",
-      "ev": "heading levels skipped"
-    },
-    {
-      "id": "a11y.keyboard",
-      "sev": "L",
-      "ev": "tabindex=\"-1\" alongside outline:none"
-    },
-    {
       "id": "content.meta_desc",
       "sev": "L"
+    },
+    {
+      "id": "content.favicon",
+      "sev": "L"
+    },
+    {
+      "id": "content.console_errors",
+      "sev": "L",
+      "ev": "1 console error(s): Failed to load resource: the server responded with a status of 500 (Internal Server Error)"
     },
     {
       "id": "gigw.feedback",
@@ -612,24 +540,46 @@
       "sev": "L"
     },
     {
-      "id": "perf.cls",
-      "sev": "L",
-      "ev": "0.58"
+      "id": "gigw.search",
+      "sev": "L"
     },
     {
       "id": "perf.images",
       "sev": "L"
     },
     {
+      "id": "id.www_consistency",
+      "sev": "L"
+    },
+    {
+      "id": "id.robots",
+      "sev": "L",
+      "ev": "robots.txt returned 500"
+    },
+    {
+      "id": "id.sitemap_xml",
+      "sev": "L",
+      "ev": "sitemap.xml returned 500"
+    },
+    {
+      "id": "id.charset_doctype",
+      "sev": "L",
+      "ev": "missing UTF-8 charset, HTML5 doctype"
+    },
+    {
       "id": "gigw.emblem",
+      "sev": "I"
+    },
+    {
+      "id": "id.canonical",
       "sev": "I"
     }
   ],
   "history": [
     {
       "d": "2026-12-16",
-      "up": true,
-      "score": 51
+      "up": false,
+      "score": null
     },
     {
       "d": "2026-12-15",
@@ -1052,5 +1002,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

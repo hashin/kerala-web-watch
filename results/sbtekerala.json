@@ -35,11 +35,11 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-15T15:58:36.161Z",
-    "run": "1797350286439",
+    "at": "2026-12-16T09:59:00.653Z",
+    "run": "1797415117902",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 44,
+      "performance": 41,
       "accessibility": 76,
       "best_practices": 100,
       "seo": 67
@@ -53,7 +53,7 @@
     "crawl": {
       "pages": 7,
       "pdfs": 0,
-      "broken": 1
+      "broken": 0
     },
     "tech": {
       "cms": null,
@@ -221,12 +221,12 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "44/100"
+        "ev": "41/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "11079.221ms"
+        "ev": "11109.9885ms"
       },
       {
         "id": "perf.cls",
@@ -282,8 +282,7 @@
       },
       {
         "id": "content.broken_links",
-        "r": "warn",
-        "ev": "1/7 crawled link(s) broken (https://www.kerala.gov.in/)"
+        "r": "pass"
       },
       {
         "id": "content.broken_pdfs",
@@ -457,15 +456,15 @@
     ]
   },
   "score": {
-    "overall": 49,
+    "overall": 50,
     "security": 66,
     "accessibility": 40,
-    "content": 36,
+    "content": 46,
     "gigw": 0,
     "performance": 77,
     "identity": 92
   },
-  "status": "poor",
+  "status": "needs-work",
   "issues": [
     {
       "id": "sec.vuln_js",
@@ -486,11 +485,6 @@
       "id": "content.legacy_font",
       "sev": "H",
       "ev": "ml-container"
-    },
-    {
-      "id": "content.broken_links",
-      "sev": "H",
-      "ev": "1/7 crawled link(s) broken (https://www.kerala.gov.in/)"
     },
     {
       "id": "gigw.contact",
@@ -543,7 +537,7 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "11079.221ms"
+      "ev": "11109.9885ms"
     },
     {
       "id": "perf.weight",
@@ -632,7 +626,7 @@
     {
       "d": "2026-12-16",
       "up": true,
-      "score": 49
+      "score": 50
     },
     {
       "d": "2026-12-15",
@@ -1060,5 +1054,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

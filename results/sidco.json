@@ -37,11 +37,11 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-15T15:56:55.333Z",
-    "run": "1797350170969",
+    "at": "2026-12-16T09:53:42.553Z",
+    "run": "1797414777231",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 34,
+      "performance": 32,
       "accessibility": 79,
       "best_practices": 73,
       "seo": 85
@@ -97,7 +97,8 @@
       },
       {
         "id": "avail.ttfb",
-        "r": "pass"
+        "r": "warn",
+        "ev": "3103ms"
       },
       {
         "id": "avail.geo_blocked",
@@ -222,22 +223,22 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "34/100"
+        "ev": "32/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "7584.670999999998ms"
+        "ev": "8709.429ms"
       },
       {
         "id": "perf.cls",
         "r": "fail",
-        "ev": "0.78"
+        "ev": "0.77"
       },
       {
         "id": "perf.weight",
         "r": "warn",
-        "ev": "3.8MB"
+        "ev": "3.7MB"
       },
       {
         "id": "perf.viewport",
@@ -312,7 +313,7 @@
       {
         "id": "content.console_errors",
         "r": "fail",
-        "ev": "2 console error(s): Creating a worker from 'blob:https://keralasidco.com/3b99f8e9-60d2-44ec-80ff-94b7c9f2049d' violates the following Content Security Policy directive: \"child-src 'self' https://www.google.com https://maps.google.com https://www.youtube.com https://www.youtube-nocookie.com\". Note that 'worker-src' was not explicitly set, so 'child-src' is used as a fallback. The action has been blocked."
+        "ev": "2 console error(s): Creating a worker from 'blob:https://keralasidco.com/3f23a7fe-4f44-4214-9785-8ecc0c28e9f5' violates the following Content Security Policy directive: \"child-src 'self' https://www.google.com https://maps.google.com https://www.youtube.com https://www.youtube-nocookie.com\". Note that 'worker-src' was not explicitly set, so 'child-src' is used as a fallback. The action has been blocked."
       },
       {
         "id": "gigw.contact",
@@ -482,6 +483,11 @@
       "ev": "www.keralasidco.com"
     },
     {
+      "id": "avail.ttfb",
+      "sev": "M",
+      "ev": "3103ms"
+    },
+    {
       "id": "sec.hsts",
       "sev": "M"
     },
@@ -522,12 +528,12 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "7584.670999999998ms"
+      "ev": "8709.429ms"
     },
     {
       "id": "perf.weight",
       "sev": "M",
-      "ev": "3.8MB"
+      "ev": "3.7MB"
     },
     {
       "id": "sec.xcto",
@@ -559,7 +565,7 @@
     {
       "id": "content.console_errors",
       "sev": "L",
-      "ev": "2 console error(s): Creating a worker from 'blob:https://keralasidco.com/3b99f8e9-60d2-44ec-80ff-94b7c9f2049d' violates the following Content Security Policy directive: \"child-src 'self' https://www.google.com https://maps.google.com https://www.youtube.com https://www.youtube-nocookie.com\". Note that 'worker-src' was not explicitly set, so 'child-src' is used as a fallback. The action has been blocked."
+      "ev": "2 console error(s): Creating a worker from 'blob:https://keralasidco.com/3f23a7fe-4f44-4214-9785-8ecc0c28e9f5' violates the following Content Security Policy directive: \"child-src 'self' https://www.google.com https://maps.google.com https://www.youtube.com https://www.youtube-nocookie.com\". Note that 'worker-src' was not explicitly set, so 'child-src' is used as a fallback. The action has been blocked."
     },
     {
       "id": "gigw.feedback",
@@ -592,7 +598,7 @@
     {
       "id": "perf.cls",
       "sev": "L",
-      "ev": "0.78"
+      "ev": "0.77"
     },
     {
       "id": "perf.images",
@@ -1030,5 +1036,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

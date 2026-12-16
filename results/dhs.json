@@ -35,8 +35,8 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-15T15:43:35.626Z",
-    "run": "1797349166024",
+    "at": "2026-12-16T09:40:42.620Z",
+    "run": "1797413823753",
     "vantage": "gh-us",
     "lighthouse": {
       "performance": 55,
@@ -96,7 +96,7 @@
       {
         "id": "avail.ttfb",
         "r": "warn",
-        "ev": "6816ms"
+        "ev": "5575ms"
       },
       {
         "id": "avail.geo_blocked",
@@ -227,7 +227,7 @@
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "15871.574999999997ms"
+        "ev": "18046.8975ms"
       },
       {
         "id": "perf.cls",
@@ -236,7 +236,7 @@
       {
         "id": "perf.weight",
         "r": "fail",
-        "ev": "19.9MB"
+        "ev": "10.6MB"
       },
       {
         "id": "perf.viewport",
@@ -310,7 +310,8 @@
       },
       {
         "id": "content.console_errors",
-        "r": "pass"
+        "r": "fail",
+        "ev": "4 console error(s): Access to fetch at 'https://www.youtube.com/s/player/fa0822aa/www-player.css' from origin 'https://dhs.kerala.gov.in' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource."
       },
       {
         "id": "gigw.contact",
@@ -455,7 +456,7 @@
     "overall": 48,
     "security": 46,
     "accessibility": 44,
-    "content": 56,
+    "content": 52,
     "gigw": 12,
     "performance": 66,
     "identity": 91
@@ -494,7 +495,7 @@
     {
       "id": "avail.ttfb",
       "sev": "M",
-      "ev": "6816ms"
+      "ev": "5575ms"
     },
     {
       "id": "sec.hsts",
@@ -534,12 +535,12 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "15871.574999999997ms"
+      "ev": "18046.8975ms"
     },
     {
       "id": "perf.weight",
       "sev": "M",
-      "ev": "19.9MB"
+      "ev": "10.6MB"
     },
     {
       "id": "perf.tap_targets",
@@ -567,6 +568,11 @@
     {
       "id": "content.meta_desc",
       "sev": "L"
+    },
+    {
+      "id": "content.console_errors",
+      "sev": "L",
+      "ev": "4 console error(s): Access to fetch at 'https://www.youtube.com/s/player/fa0822aa/www-player.css' from origin 'https://dhs.kerala.gov.in' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource."
     },
     {
       "id": "gigw.feedback",
@@ -1042,5 +1048,5 @@
       "score": 45
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

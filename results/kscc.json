@@ -35,11 +35,11 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-15T16:08:35.020Z",
-    "run": "1797350872323",
+    "at": "2026-12-16T10:02:49.917Z",
+    "run": "1797415326945",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 30,
+      "performance": 31,
       "accessibility": 90,
       "best_practices": 77,
       "seo": 85
@@ -119,8 +119,7 @@
       },
       {
         "id": "sec.cert_expiry",
-        "r": "warn",
-        "ev": "29 days left"
+        "r": "pass"
       },
       {
         "id": "sec.tls_version",
@@ -220,12 +219,12 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "30/100"
+        "ev": "31/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "5478.4439999999995ms"
+        "ev": "5293.32ms"
       },
       {
         "id": "perf.cls",
@@ -424,8 +423,8 @@
     "outlinks": []
   },
   "score": {
-    "overall": 52,
-    "security": 38,
+    "overall": 55,
+    "security": 48,
     "accessibility": 60,
     "content": 56,
     "gigw": 18,
@@ -434,11 +433,6 @@
   },
   "status": "needs-work",
   "issues": [
-    {
-      "id": "sec.cert_expiry",
-      "sev": "H",
-      "ev": "29 days left"
-    },
     {
       "id": "sec.vuln_js",
       "sev": "H",
@@ -500,7 +494,7 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "5478.4439999999995ms"
+      "ev": "5293.32ms"
     },
     {
       "id": "sec.csp",
@@ -574,7 +568,7 @@
     {
       "d": "2026-12-16",
       "up": true,
-      "score": 52
+      "score": 55
     },
     {
       "d": "2026-12-15",
@@ -1002,5 +996,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

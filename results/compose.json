@@ -35,18 +35,18 @@
     "suspect": true
   },
   "deep": {
-    "at": "2026-11-12T02:44:13.827Z",
-    "run": "1794451410984",
+    "at": "2026-12-16T09:58:45.797Z",
+    "run": "1797415075306",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 28,
+      "performance": 26,
       "accessibility": 55,
       "best_practices": 54,
       "seo": 82
     },
     "axe": {
       "critical": 18,
-      "serious": 14,
+      "serious": 23,
       "moderate": 17,
       "minor": 0
     },
@@ -119,7 +119,8 @@
       },
       {
         "id": "sec.cert_expiry",
-        "r": "pass"
+        "r": "warn",
+        "ev": "29 days left"
       },
       {
         "id": "sec.tls_version",
@@ -152,8 +153,7 @@
       },
       {
         "id": "sec.server_banner",
-        "r": "fail",
-        "ev": "Apache/2.4.27 (Unix) OpenSSL/1.0.2k-fips mod_jk/1.2.44"
+        "r": "pass"
       },
       {
         "id": "sec.vuln_js",
@@ -176,7 +176,7 @@
       {
         "id": "a11y.axe_serious",
         "r": "fail",
-        "ev": "14 serious violation(s)"
+        "ev": "23 serious violation(s)"
       },
       {
         "id": "a11y.axe_moderate_minor",
@@ -195,7 +195,7 @@
       {
         "id": "a11y.contrast",
         "r": "fail",
-        "ev": "11 low-contrast element(s)"
+        "ev": "17 low-contrast element(s)"
       },
       {
         "id": "a11y.headings",
@@ -222,12 +222,12 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "28/100"
+        "ev": "26/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "9348.575ms"
+        "ev": "9376.6725ms"
       },
       {
         "id": "perf.cls",
@@ -295,8 +295,7 @@
       },
       {
         "id": "content.malayalam",
-        "r": "fail",
-        "ev": "Malayalam ratio 0.00, no language toggle found"
+        "r": "pass"
       },
       {
         "id": "content.title",
@@ -497,15 +496,20 @@
   },
   "score": {
     "overall": 46,
-    "security": 52,
+    "security": 46,
     "accessibility": 42,
-    "content": 22,
+    "content": 32,
     "gigw": 20,
     "performance": 76,
     "identity": 88
   },
   "status": "poor",
   "issues": [
+    {
+      "id": "sec.cert_expiry",
+      "sev": "H",
+      "ev": "29 days left"
+    },
     {
       "id": "sec.mixed_content",
       "sev": "H",
@@ -543,7 +547,7 @@
     {
       "id": "a11y.axe_serious",
       "sev": "M",
-      "ev": "14 serious violation(s)"
+      "ev": "23 serious violation(s)"
     },
     {
       "id": "a11y.alt",
@@ -553,17 +557,12 @@
     {
       "id": "a11y.contrast",
       "sev": "M",
-      "ev": "11 low-contrast element(s)"
+      "ev": "17 low-contrast element(s)"
     },
     {
       "id": "content.obsolete_tech",
       "sev": "M",
       "ev": "<marquee"
-    },
-    {
-      "id": "content.malayalam",
-      "sev": "M",
-      "ev": "Malayalam ratio 0.00, no language toggle found"
     },
     {
       "id": "gigw.sitemap",
@@ -584,7 +583,7 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "9348.575ms"
+      "ev": "9376.6725ms"
     },
     {
       "id": "perf.tap_targets",
@@ -593,11 +592,6 @@
     {
       "id": "sec.referrer",
       "sev": "L"
-    },
-    {
-      "id": "sec.server_banner",
-      "sev": "L",
-      "ev": "Apache/2.4.27 (Unix) OpenSSL/1.0.2k-fips mod_jk/1.2.44"
     },
     {
       "id": "a11y.axe_moderate_minor",
@@ -1093,5 +1087,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

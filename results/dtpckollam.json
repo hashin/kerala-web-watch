@@ -35,11 +35,11 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-15T15:59:33.723Z",
-    "run": "1797350311381",
+    "at": "2026-12-16T10:03:23.642Z",
+    "run": "1797415339857",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 52,
+      "performance": 57,
       "accessibility": 84,
       "best_practices": 88,
       "seo": 92
@@ -119,8 +119,7 @@
       },
       {
         "id": "sec.cert_expiry",
-        "r": "warn",
-        "ev": "29 days left"
+        "r": "pass"
       },
       {
         "id": "sec.tls_version",
@@ -221,12 +220,12 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "52/100"
+        "ev": "57/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "8375.013ms"
+        "ev": "7549.073499999999ms"
       },
       {
         "id": "perf.cls",
@@ -235,7 +234,7 @@
       {
         "id": "perf.weight",
         "r": "fail",
-        "ev": "255.2MB"
+        "ev": "202.1MB"
       },
       {
         "id": "perf.viewport",
@@ -384,8 +383,7 @@
       },
       {
         "id": "id.domain_expiry",
-        "r": "fail",
-        "ev": "54 days left"
+        "r": "na"
       },
       {
         "id": "id.www_consistency",
@@ -455,21 +453,16 @@
     ]
   },
   "score": {
-    "overall": 49,
-    "security": 28,
+    "overall": 53,
+    "security": 38,
     "accessibility": 70,
     "content": 46,
     "gigw": 26,
     "performance": 76,
-    "identity": 56
+    "identity": 76
   },
-  "status": "poor",
+  "status": "needs-work",
   "issues": [
-    {
-      "id": "sec.cert_expiry",
-      "sev": "H",
-      "ev": "29 days left"
-    },
     {
       "id": "sec.mixed_content",
       "sev": "H",
@@ -505,11 +498,6 @@
       "ev": "www.dtpckollam.com"
     },
     {
-      "id": "id.domain_expiry",
-      "sev": "H",
-      "ev": "54 days left"
-    },
-    {
       "id": "sec.hsts",
       "sev": "M"
     },
@@ -538,12 +526,12 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "8375.013ms"
+      "ev": "7549.073499999999ms"
     },
     {
       "id": "perf.weight",
       "sev": "M",
-      "ev": "255.2MB"
+      "ev": "202.1MB"
     },
     {
       "id": "sec.csp",
@@ -620,7 +608,7 @@
     {
       "d": "2026-12-16",
       "up": true,
-      "score": 49
+      "score": 53
     },
     {
       "d": "2026-12-15",
@@ -1048,5 +1036,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

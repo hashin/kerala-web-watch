@@ -35,11 +35,11 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-11-28T03:35:25.832Z",
-    "run": "1795836871041",
+    "at": "2026-12-16T09:41:56.000Z",
+    "run": "1797414063217",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 33,
+      "performance": 32,
       "accessibility": 77,
       "best_practices": 73,
       "seo": 100
@@ -119,7 +119,8 @@
       },
       {
         "id": "sec.cert_expiry",
-        "r": "pass"
+        "r": "warn",
+        "ev": "19 days left"
       },
       {
         "id": "sec.tls_version",
@@ -220,17 +221,17 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "33/100"
+        "ev": "32/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "18021.791999999994ms"
+        "ev": "17663.2625ms"
       },
       {
         "id": "perf.cls",
         "r": "fail",
-        "ev": "0.37"
+        "ev": "1.22"
       },
       {
         "id": "perf.weight",
@@ -428,10 +429,10 @@
     },
     "outlinks": [
       {
-        "host": "bajajallianz.com",
+        "host": "sbigeneral.in",
         "count": 1,
         "texts": [
-          "ആരോഗ്യ ഇൻഷുറൻസ് ടോപ് അപ്പ് ചെയ്യുക"
+          "എസ്‌ബി‌ഐ ആരോഗ്യ ഇൻഷുറൻസ്"
         ]
       },
       {
@@ -492,8 +493,8 @@
     ]
   },
   "score": {
-    "overall": 45,
-    "security": 48,
+    "overall": 42,
+    "security": 38,
     "accessibility": 50,
     "content": 36,
     "gigw": 0,
@@ -502,6 +503,11 @@
   },
   "status": "poor",
   "issues": [
+    {
+      "id": "sec.cert_expiry",
+      "sev": "H",
+      "ev": "19 days left"
+    },
     {
       "id": "sec.mixed_content",
       "sev": "H",
@@ -582,7 +588,7 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "18021.791999999994ms"
+      "ev": "17663.2625ms"
     },
     {
       "id": "perf.weight",
@@ -648,7 +654,7 @@
     {
       "id": "perf.cls",
       "sev": "L",
-      "ev": "0.37"
+      "ev": "1.22"
     },
     {
       "id": "perf.images",
@@ -668,7 +674,7 @@
     {
       "d": "2026-12-16",
       "up": true,
-      "score": 45
+      "score": 42
     },
     {
       "d": "2026-12-15",
@@ -1091,5 +1097,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

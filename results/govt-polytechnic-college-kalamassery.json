@@ -37,11 +37,11 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-15T15:59:22.539Z",
-    "run": "1797350326517",
+    "at": "2026-12-16T10:01:29.213Z",
+    "run": "1797415253199",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 58,
+      "performance": 77,
       "accessibility": 71,
       "best_practices": 96,
       "seo": 91
@@ -134,7 +134,7 @@
       {
         "id": "sec.mixed_content",
         "r": "fail",
-        "ev": "href=\"http://www.aicte-india.org\""
+        "ev": "href=\"http://www.aicte.gov.in\""
       },
       {
         "id": "sec.csp",
@@ -224,17 +224,16 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "58/100"
+        "ev": "77/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "6234.798999999998ms"
+        "ev": "4524.497ms"
       },
       {
         "id": "perf.cls",
-        "r": "fail",
-        "ev": "0.26"
+        "r": "pass"
       },
       {
         "id": "perf.weight",
@@ -437,22 +436,17 @@
       },
       {
         "host": "aicte.gov.in",
-        "count": 1,
+        "count": 2,
         "texts": [
-          "E-books"
-        ]
-      },
-      {
-        "host": "aicte-india.org",
-        "count": 1,
-        "texts": [
+          "E-books",
           "AICTE"
         ]
       },
       {
         "host": "kerala.gov.in",
-        "count": 1,
+        "count": 2,
         "texts": [
+          "Govt. of Kerala",
           "SBTE Kerala"
         ]
       },
@@ -478,6 +472,13 @@
         ]
       },
       {
+        "host": "cag.gov.in",
+        "count": 1,
+        "texts": [
+          "AG Kerala"
+        ]
+      },
+      {
         "host": "spark.gov.in",
         "count": 1,
         "texts": [
@@ -497,7 +498,7 @@
     "accessibility": 40,
     "content": 60,
     "gigw": 0,
-    "performance": 62,
+    "performance": 66,
     "identity": 88
   },
   "status": "poor",
@@ -505,7 +506,7 @@
     {
       "id": "sec.mixed_content",
       "sev": "H",
-      "ev": "href=\"http://www.aicte-india.org\""
+      "ev": "href=\"http://www.aicte.gov.in\""
     },
     {
       "id": "a11y.axe_critical",
@@ -572,7 +573,7 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "6234.798999999998ms"
+      "ev": "4524.497ms"
     },
     {
       "id": "perf.weight",
@@ -642,11 +643,6 @@
     {
       "id": "gigw.search",
       "sev": "L"
-    },
-    {
-      "id": "perf.cls",
-      "sev": "L",
-      "ev": "0.26"
     },
     {
       "id": "perf.images",
@@ -1082,5 +1078,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

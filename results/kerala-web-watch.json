@@ -35,8 +35,8 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-15T15:41:49.265Z",
-    "run": "1797349275048",
+    "at": "2026-12-16T09:40:49.212Z",
+    "run": "1797414013304",
     "vantage": "gh-us",
     "lighthouse": null,
     "axe": {
@@ -48,7 +48,7 @@
     "crawl": {
       "pages": 30,
       "pdfs": 0,
-      "broken": 0
+      "broken": 1
     },
     "tech": {
       "cms": null,
@@ -263,7 +263,8 @@
       },
       {
         "id": "content.broken_links",
-        "r": "pass"
+        "r": "warn",
+        "ev": "1/30 crawled link(s) broken (https://govwebsite.hashin.me/about/)"
       },
       {
         "id": "content.broken_pdfs",
@@ -415,16 +416,21 @@
     ]
   },
   "score": {
-    "overall": 89,
+    "overall": 88,
     "security": 68,
     "accessibility": 96,
-    "content": 100,
+    "content": 90,
     "gigw": 100,
     "performance": 100,
     "identity": 80
   },
   "status": "healthy",
   "issues": [
+    {
+      "id": "content.broken_links",
+      "sev": "H",
+      "ev": "1/30 crawled link(s) broken (https://govwebsite.hashin.me/about/)"
+    },
     {
       "id": "id.gov_domain",
       "sev": "H",
@@ -464,7 +470,7 @@
     {
       "d": "2026-12-16",
       "up": true,
-      "score": 89
+      "score": 88
     },
     {
       "d": "2026-12-15",
@@ -877,5 +883,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

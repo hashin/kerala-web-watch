@@ -29,11 +29,11 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-08T07:41:21.473Z",
-    "run": "1796715576568",
+    "at": "2026-12-16T09:59:16.718Z",
+    "run": "1797415064679",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 44,
+      "performance": 53,
       "accessibility": 86,
       "best_practices": 73,
       "seo": 92
@@ -114,7 +114,8 @@
       },
       {
         "id": "sec.cert_expiry",
-        "r": "pass"
+        "r": "warn",
+        "ev": "26 days left"
       },
       {
         "id": "sec.tls_version",
@@ -213,12 +214,12 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "44/100"
+        "ev": "53/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "14420.921500000004ms"
+        "ev": "12469.479ms"
       },
       {
         "id": "perf.cls",
@@ -457,6 +458,11 @@
       "ev": "final response was 503"
     },
     {
+      "id": "sec.cert_expiry",
+      "sev": "H",
+      "ev": "26 days left"
+    },
+    {
       "id": "sec.vuln_js",
       "sev": "H",
       "ev": "lodash 4.17.21"
@@ -523,7 +529,7 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "14420.921500000004ms"
+      "ev": "12469.479ms"
     },
     {
       "id": "perf.weight",
@@ -1009,5 +1015,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }
