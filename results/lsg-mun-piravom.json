@@ -37,11 +37,11 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-12T11:46:22.953Z",
-    "run": "1797075943129",
+    "at": "2026-12-17T02:11:17.974Z",
+    "run": "1797473433701",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 56,
+      "performance": 57,
       "accessibility": 82,
       "best_practices": 100,
       "seo": 85
@@ -55,7 +55,7 @@
     "crawl": {
       "pages": 30,
       "pdfs": 0,
-      "broken": 0
+      "broken": 1
     },
     "tech": {
       "cms": "Drupal 11",
@@ -222,12 +222,12 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "56/100"
+        "ev": "57/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "64018.63599999995ms"
+        "ev": "50372.95199999996ms"
       },
       {
         "id": "perf.cls",
@@ -236,7 +236,7 @@
       {
         "id": "perf.weight",
         "r": "fail",
-        "ev": "24.0MB"
+        "ev": "24.6MB"
       },
       {
         "id": "perf.viewport",
@@ -282,7 +282,8 @@
       },
       {
         "id": "content.broken_links",
-        "r": "pass"
+        "r": "warn",
+        "ev": "1/30 crawled link(s) broken (https://piravommunicipality.lsgkerala.gov.in/ml/.well-known/traffic-advice)"
       },
       {
         "id": "content.broken_pdfs",
@@ -557,10 +558,10 @@
     ]
   },
   "score": {
-    "overall": 68,
+    "overall": 66,
     "security": 76,
     "accessibility": 70,
-    "content": 56,
+    "content": 46,
     "gigw": 36,
     "performance": 76,
     "identity": 96
@@ -586,6 +587,11 @@
       "id": "content.legacy_font",
       "sev": "H",
       "ev": "ml-user"
+    },
+    {
+      "id": "content.broken_links",
+      "sev": "H",
+      "ev": "1/30 crawled link(s) broken (https://piravommunicipality.lsgkerala.gov.in/ml/.well-known/traffic-advice)"
     },
     {
       "id": "a11y.axe_serious",
@@ -616,12 +622,12 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "64018.63599999995ms"
+      "ev": "50372.95199999996ms"
     },
     {
       "id": "perf.weight",
       "sev": "M",
-      "ev": "24.0MB"
+      "ev": "24.6MB"
     },
     {
       "id": "sec.csp",
@@ -681,6 +687,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-17",
+      "up": true,
+      "score": 66
+    },
     {
       "d": "2026-12-16",
       "up": true,
@@ -1117,5 +1128,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

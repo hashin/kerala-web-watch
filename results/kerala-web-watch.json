@@ -35,10 +35,15 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-16T09:40:49.212Z",
-    "run": "1797414013304",
+    "at": "2026-12-17T02:00:07.906Z",
+    "run": "1797472775491",
     "vantage": "gh-us",
-    "lighthouse": null,
+    "lighthouse": {
+      "performance": 92,
+      "accessibility": 100,
+      "best_practices": 100,
+      "seo": 100
+    },
     "axe": {
       "critical": 0,
       "serious": 0,
@@ -48,7 +53,7 @@
     "crawl": {
       "pages": 30,
       "pdfs": 0,
-      "broken": 1
+      "broken": 0
     },
     "tech": {
       "cms": null,
@@ -203,19 +208,21 @@
       },
       {
         "id": "a11y.lighthouse",
-        "r": "na"
+        "r": "pass",
+        "ev": "100/100"
       },
       {
         "id": "perf.lighthouse",
-        "r": "na"
+        "r": "pass",
+        "ev": "92/100"
       },
       {
         "id": "perf.lcp",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "perf.cls",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "perf.weight",
@@ -227,11 +234,11 @@
       },
       {
         "id": "perf.tap_targets",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "perf.images",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "content.copyright_year",
@@ -263,8 +270,7 @@
       },
       {
         "id": "content.broken_links",
-        "r": "warn",
-        "ev": "1/30 crawled link(s) broken (https://govwebsite.hashin.me/about/)"
+        "r": "pass"
       },
       {
         "id": "content.broken_pdfs",
@@ -416,21 +422,16 @@
     ]
   },
   "score": {
-    "overall": 88,
+    "overall": 89,
     "security": 68,
     "accessibility": 96,
-    "content": 90,
+    "content": 100,
     "gigw": 100,
     "performance": 100,
     "identity": 80
   },
   "status": "healthy",
   "issues": [
-    {
-      "id": "content.broken_links",
-      "sev": "H",
-      "ev": "1/30 crawled link(s) broken (https://govwebsite.hashin.me/about/)"
-    },
     {
       "id": "id.gov_domain",
       "sev": "H",
@@ -467,6 +468,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-17",
+      "up": true,
+      "score": 89
+    },
     {
       "d": "2026-12-16",
       "up": true,
@@ -883,5 +889,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

@@ -35,11 +35,11 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-15T15:56:23.130Z",
-    "run": "1797350136670",
+    "at": "2026-12-17T02:09:11.478Z",
+    "run": "1797473297243",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 35,
+      "performance": 34,
       "accessibility": 83,
       "best_practices": 92,
       "seo": 75
@@ -95,7 +95,8 @@
       },
       {
         "id": "avail.ttfb",
-        "r": "pass"
+        "r": "warn",
+        "ev": "4444ms"
       },
       {
         "id": "avail.geo_blocked",
@@ -120,7 +121,7 @@
       {
         "id": "sec.cert_expiry",
         "r": "warn",
-        "ev": "22 days left"
+        "ev": "20 days left"
       },
       {
         "id": "sec.tls_version",
@@ -222,12 +223,12 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "35/100"
+        "ev": "34/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "6671.5154999999995ms"
+        "ev": "6939.0695000000005ms"
       },
       {
         "id": "perf.cls",
@@ -312,7 +313,7 @@
       {
         "id": "content.console_errors",
         "r": "fail",
-        "ev": "1 console error(s): Creating a worker from 'blob:https://keralabiodiversity.org/6f88fc02-6695-4d61-b228-03582cca8857' violates the following Content Security Policy directive: \"child-src 'self' https://www.google.com https://maps.google.com https://www.youtube.com https://www.youtube-nocookie.com\". Note that 'worker-src' was not explicitly set, so 'child-src' is used as a fallback. The action has been blocked."
+        "ev": "1 console error(s): Creating a worker from 'blob:https://keralabiodiversity.org/0e3c359d-624b-4ff1-a34d-733a9403d476' violates the following Content Security Policy directive: \"child-src 'self' https://www.google.com https://maps.google.com https://www.youtube.com https://www.youtube-nocookie.com\". Note that 'worker-src' was not explicitly set, so 'child-src' is used as a fallback. The action has been blocked."
       },
       {
         "id": "gigw.contact",
@@ -526,7 +527,7 @@
     {
       "id": "sec.cert_expiry",
       "sev": "H",
-      "ev": "22 days left"
+      "ev": "20 days left"
     },
     {
       "id": "sec.mixed_content",
@@ -552,6 +553,11 @@
       "id": "id.gov_domain",
       "sev": "H",
       "ev": "keralabiodiversity.org"
+    },
+    {
+      "id": "avail.ttfb",
+      "sev": "M",
+      "ev": "4444ms"
     },
     {
       "id": "a11y.axe_serious",
@@ -591,7 +597,7 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "6671.5154999999995ms"
+      "ev": "6939.0695000000005ms"
     },
     {
       "id": "perf.weight",
@@ -624,7 +630,7 @@
     {
       "id": "content.console_errors",
       "sev": "L",
-      "ev": "1 console error(s): Creating a worker from 'blob:https://keralabiodiversity.org/6f88fc02-6695-4d61-b228-03582cca8857' violates the following Content Security Policy directive: \"child-src 'self' https://www.google.com https://maps.google.com https://www.youtube.com https://www.youtube-nocookie.com\". Note that 'worker-src' was not explicitly set, so 'child-src' is used as a fallback. The action has been blocked."
+      "ev": "1 console error(s): Creating a worker from 'blob:https://keralabiodiversity.org/0e3c359d-624b-4ff1-a34d-733a9403d476' violates the following Content Security Policy directive: \"child-src 'self' https://www.google.com https://maps.google.com https://www.youtube.com https://www.youtube-nocookie.com\". Note that 'worker-src' was not explicitly set, so 'child-src' is used as a fallback. The action has been blocked."
     },
     {
       "id": "gigw.feedback",
@@ -675,6 +681,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-17",
+      "up": true,
+      "score": 52
+    },
     {
       "d": "2026-12-16",
       "up": true,
@@ -1111,5 +1122,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

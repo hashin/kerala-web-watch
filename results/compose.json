@@ -38,8 +38,8 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-16T09:58:45.797Z",
-    "run": "1797415075306",
+    "at": "2026-12-17T02:16:06.122Z",
+    "run": "1797473715734",
     "vantage": "gh-us",
     "lighthouse": {
       "performance": 26,
@@ -60,7 +60,7 @@
     },
     "tech": {
       "cms": null,
-      "server": "Apache",
+      "server": "Apache/2.4.27 (Unix) OpenSSL/1.0.2k-fips mod_jk/1.2.44",
       "jquery": "1.9.1"
     },
     "checks": [
@@ -98,7 +98,8 @@
       },
       {
         "id": "avail.ttfb",
-        "r": "pass"
+        "r": "warn",
+        "ev": "5914ms"
       },
       {
         "id": "avail.geo_blocked",
@@ -123,7 +124,7 @@
       {
         "id": "sec.cert_expiry",
         "r": "warn",
-        "ev": "29 days left"
+        "ev": "28 days left"
       },
       {
         "id": "sec.tls_version",
@@ -156,7 +157,8 @@
       },
       {
         "id": "sec.server_banner",
-        "r": "pass"
+        "r": "fail",
+        "ev": "Apache/2.4.27 (Unix) OpenSSL/1.0.2k-fips mod_jk/1.2.44"
       },
       {
         "id": "sec.vuln_js",
@@ -230,7 +232,7 @@
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "9376.6725ms"
+        "ev": "9290.949999999999ms"
       },
       {
         "id": "perf.cls",
@@ -498,8 +500,8 @@
     ]
   },
   "score": {
-    "overall": 46,
-    "security": 46,
+    "overall": 45,
+    "security": 42,
     "accessibility": 42,
     "content": 32,
     "gigw": 20,
@@ -511,7 +513,7 @@
     {
       "id": "sec.cert_expiry",
       "sev": "H",
-      "ev": "29 days left"
+      "ev": "28 days left"
     },
     {
       "id": "sec.mixed_content",
@@ -546,6 +548,11 @@
     {
       "id": "gigw.rti",
       "sev": "H"
+    },
+    {
+      "id": "avail.ttfb",
+      "sev": "M",
+      "ev": "5914ms"
     },
     {
       "id": "a11y.axe_serious",
@@ -586,7 +593,7 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "9376.6725ms"
+      "ev": "9290.949999999999ms"
     },
     {
       "id": "perf.tap_targets",
@@ -595,6 +602,11 @@
     {
       "id": "sec.referrer",
       "sev": "L"
+    },
+    {
+      "id": "sec.server_banner",
+      "sev": "L",
+      "ev": "Apache/2.4.27 (Unix) OpenSSL/1.0.2k-fips mod_jk/1.2.44"
     },
     {
       "id": "a11y.axe_moderate_minor",
@@ -664,6 +676,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-17",
+      "up": true,
+      "score": 45
+    },
     {
       "d": "2026-12-16",
       "up": true,
@@ -1090,5 +1107,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

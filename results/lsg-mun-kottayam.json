@@ -37,11 +37,11 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-12T11:51:02.982Z",
-    "run": "1797076221283",
+    "at": "2026-12-17T02:11:18.240Z",
+    "run": "1797473427783",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 66,
+      "performance": 65,
       "accessibility": 82,
       "best_practices": 100,
       "seo": 85
@@ -55,7 +55,7 @@
     "crawl": {
       "pages": 30,
       "pdfs": 0,
-      "broken": 0
+      "broken": 2
     },
     "tech": {
       "cms": "Drupal 11",
@@ -222,12 +222,12 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "66/100"
+        "ev": "65/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "7756.0555ms"
+        "ev": "6585.656999999999ms"
       },
       {
         "id": "perf.cls",
@@ -282,7 +282,8 @@
       },
       {
         "id": "content.broken_links",
-        "r": "pass"
+        "r": "warn",
+        "ev": "2/30 crawled link(s) broken (https://ksmart.lsgkerala.gov.in/ui/cr/public/quick-certificate-birth, https://ksmart.lsgkerala.gov.in/ui/cr/public/quick-certificate-death)"
       },
       {
         "id": "content.broken_pdfs",
@@ -556,10 +557,10 @@
     ]
   },
   "score": {
-    "overall": 63,
+    "overall": 61,
     "security": 76,
     "accessibility": 50,
-    "content": 56,
+    "content": 46,
     "gigw": 36,
     "performance": 76,
     "identity": 96
@@ -585,6 +586,11 @@
       "id": "content.legacy_font",
       "sev": "H",
       "ev": "ml-user"
+    },
+    {
+      "id": "content.broken_links",
+      "sev": "H",
+      "ev": "2/30 crawled link(s) broken (https://ksmart.lsgkerala.gov.in/ui/cr/public/quick-certificate-birth, https://ksmart.lsgkerala.gov.in/ui/cr/public/quick-certificate-death)"
     },
     {
       "id": "a11y.axe_serious",
@@ -615,7 +621,7 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "7756.0555ms"
+      "ev": "6585.656999999999ms"
     },
     {
       "id": "perf.weight",
@@ -680,6 +686,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-17",
+      "up": true,
+      "score": 61
+    },
     {
       "d": "2026-12-16",
       "up": true,
@@ -1106,5 +1117,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

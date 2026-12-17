@@ -35,8 +35,8 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-15T15:38:16.533Z",
-    "run": "1797349021228",
+    "at": "2026-12-17T01:56:45.707Z",
+    "run": "1797472518786",
     "vantage": "gh-us",
     "lighthouse": {
       "performance": 55,
@@ -53,7 +53,7 @@
     "crawl": {
       "pages": 30,
       "pdfs": 0,
-      "broken": 0
+      "broken": 2
     },
     "tech": {
       "cms": null,
@@ -226,7 +226,7 @@
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "19422.213500000005ms"
+        "ev": "18610.48ms"
       },
       {
         "id": "perf.cls",
@@ -281,7 +281,8 @@
       },
       {
         "id": "content.broken_links",
-        "r": "pass"
+        "r": "warn",
+        "ev": "2/30 crawled link(s) broken (https://kannur.nic.in/en/#SkipContent, https://kannur.nic.in/en/about-district/)"
       },
       {
         "id": "content.broken_pdfs",
@@ -493,10 +494,10 @@
     ]
   },
   "score": {
-    "overall": 57,
+    "overall": 55,
     "security": 48,
     "accessibility": 40,
-    "content": 56,
+    "content": 46,
     "gigw": 60,
     "performance": 76,
     "identity": 96
@@ -522,6 +523,11 @@
       "id": "content.legacy_font",
       "sev": "H",
       "ev": "ml-IN"
+    },
+    {
+      "id": "content.broken_links",
+      "sev": "H",
+      "ev": "2/30 crawled link(s) broken (https://kannur.nic.in/en/#SkipContent, https://kannur.nic.in/en/about-district/)"
     },
     {
       "id": "sec.hsts",
@@ -557,7 +563,7 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "19422.213500000005ms"
+      "ev": "18610.48ms"
     },
     {
       "id": "perf.weight",
@@ -631,6 +637,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-17",
+      "up": true,
+      "score": 55
+    },
     {
       "d": "2026-12-16",
       "up": true,
@@ -1057,5 +1068,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

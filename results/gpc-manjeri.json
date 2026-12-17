@@ -37,13 +37,13 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-16T10:07:04.340Z",
-    "run": "1797415589755",
+    "at": "2026-12-17T02:15:29.179Z",
+    "run": "1797473691264",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 75,
+      "performance": 61,
       "accessibility": 73,
-      "best_practices": 92,
+      "best_practices": 88,
       "seo": 67
     },
     "axe": {
@@ -224,11 +224,12 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "75/100"
+        "ev": "61/100"
       },
       {
         "id": "perf.lcp",
-        "r": "pass"
+        "r": "fail",
+        "ev": "7636.590619999999ms"
       },
       {
         "id": "perf.cls",
@@ -545,6 +546,11 @@
       "sev": "M"
     },
     {
+      "id": "perf.lcp",
+      "sev": "M",
+      "ev": "7636.590619999999ms"
+    },
+    {
       "id": "perf.weight",
       "sev": "M",
       "ev": "6.4MB"
@@ -644,6 +650,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-17",
+      "up": false,
+      "score": null
+    },
     {
       "d": "2026-12-16",
       "up": false,
@@ -1055,5 +1066,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

@@ -37,11 +37,11 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-16T09:42:33.779Z",
-    "run": "1797414057608",
+    "at": "2026-12-17T02:02:41.631Z",
+    "run": "1797472879910",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 48,
+      "performance": 19,
       "accessibility": 69,
       "best_practices": 88,
       "seo": 92
@@ -222,21 +222,22 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "48/100"
+        "ev": "19/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "11860.306999999999ms"
+        "ev": "16891.733ms"
       },
       {
         "id": "perf.cls",
-        "r": "pass"
+        "r": "fail",
+        "ev": "0.78"
       },
       {
         "id": "perf.weight",
         "r": "warn",
-        "ev": "4.6MB"
+        "ev": "4.8MB"
       },
       {
         "id": "perf.viewport",
@@ -313,7 +314,7 @@
       {
         "id": "content.console_errors",
         "r": "fail",
-        "ev": "4 console error(s): Failed to load resource: the server responded with a status of 404 ()"
+        "ev": "4 console error(s): $(...).live is not a function"
       },
       {
         "id": "gigw.contact",
@@ -419,7 +420,7 @@
       {
         "id": "id.third_party",
         "r": "warn",
-        "ev": "https://www.googletagmanager.com/gtag/js?id=G-32MQLJGSM2&amp;cx=c&amp;gtm=4e6ce1, https://www.googletagmanager.com/gtag/js?id=UA-103783083-2"
+        "ev": "https://www.googletagmanager.com/gtag/js?id=G-32MQLJGSM2&amp;cx=c&amp;gtm=4e6cf1, https://www.googletagmanager.com/gtag/js?id=UA-103783083-2"
       }
     ],
     "screenshot": {
@@ -564,12 +565,12 @@
     ]
   },
   "score": {
-    "overall": 54,
+    "overall": 53,
     "security": 42,
     "accessibility": 52,
     "content": 32,
     "gigw": 58,
-    "performance": 71,
+    "performance": 67,
     "identity": 96
   },
   "status": "needs-work",
@@ -638,12 +639,12 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "11860.306999999999ms"
+      "ev": "16891.733ms"
     },
     {
       "id": "perf.weight",
       "sev": "M",
-      "ev": "4.6MB"
+      "ev": "4.8MB"
     },
     {
       "id": "perf.tap_targets",
@@ -674,7 +675,7 @@
     {
       "id": "content.console_errors",
       "sev": "L",
-      "ev": "4 console error(s): Failed to load resource: the server responded with a status of 404 ()"
+      "ev": "4 console error(s): $(...).live is not a function"
     },
     {
       "id": "gigw.copyright_policy",
@@ -687,6 +688,11 @@
     {
       "id": "gigw.screen_reader",
       "sev": "L"
+    },
+    {
+      "id": "perf.cls",
+      "sev": "L",
+      "ev": "0.78"
     },
     {
       "id": "perf.images",
@@ -704,10 +710,15 @@
     {
       "id": "id.third_party",
       "sev": "I",
-      "ev": "https://www.googletagmanager.com/gtag/js?id=G-32MQLJGSM2&amp;cx=c&amp;gtm=4e6ce1, https://www.googletagmanager.com/gtag/js?id=UA-103783083-2"
+      "ev": "https://www.googletagmanager.com/gtag/js?id=G-32MQLJGSM2&amp;cx=c&amp;gtm=4e6cf1, https://www.googletagmanager.com/gtag/js?id=UA-103783083-2"
     }
   ],
   "history": [
+    {
+      "d": "2026-12-17",
+      "up": true,
+      "score": 53
+    },
     {
       "d": "2026-12-16",
       "up": true,
@@ -1144,5 +1155,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

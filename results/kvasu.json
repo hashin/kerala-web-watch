@@ -37,8 +37,8 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-16T09:49:48.283Z",
-    "run": "1797414547549",
+    "at": "2026-12-17T02:10:27.781Z",
+    "run": "1797473377515",
     "vantage": "gh-us",
     "lighthouse": {
       "performance": 32,
@@ -97,7 +97,8 @@
       },
       {
         "id": "avail.ttfb",
-        "r": "pass"
+        "r": "warn",
+        "ev": "3389ms"
       },
       {
         "id": "avail.geo_blocked",
@@ -228,7 +229,7 @@
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "45760.179000000004ms"
+        "ev": "45738.975ms"
       },
       {
         "id": "perf.cls",
@@ -499,6 +500,11 @@
       "ev": "ml-user"
     },
     {
+      "id": "avail.ttfb",
+      "sev": "M",
+      "ev": "3389ms"
+    },
+    {
       "id": "a11y.axe_serious",
       "sev": "M",
       "ev": "26 serious violation(s)"
@@ -541,7 +547,7 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "45760.179000000004ms"
+      "ev": "45738.975ms"
     },
     {
       "id": "perf.weight",
@@ -617,6 +623,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-17",
+      "up": true,
+      "score": 51
+    },
     {
       "d": "2026-12-16",
       "up": true,
@@ -1043,5 +1054,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

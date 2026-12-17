@@ -35,8 +35,8 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-16T09:38:28.198Z",
-    "run": "1797413844609",
+    "at": "2026-12-17T01:56:51.825Z",
+    "run": "1797472514643",
     "vantage": "gh-us",
     "lighthouse": {
       "performance": 31,
@@ -53,7 +53,7 @@
     "crawl": {
       "pages": 30,
       "pdfs": 0,
-      "broken": 0
+      "broken": 4
     },
     "tech": {
       "cms": null,
@@ -224,7 +224,7 @@
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "6795.231ms"
+        "ev": "7342.293500000001ms"
       },
       {
         "id": "perf.cls",
@@ -279,7 +279,8 @@
       },
       {
         "id": "content.broken_links",
-        "r": "pass"
+        "r": "warn",
+        "ev": "4/30 crawled link(s) broken (https://trivandrum.nic.in/en/, https://trivandrum.nic.in/en, https://trivandrum.nic.in/en/about-district/, ...)"
       },
       {
         "id": "content.broken_pdfs",
@@ -441,9 +442,9 @@
         "host": "s3waas.gov.in",
         "count": 31,
         "texts": [
-          "14/12/2026-02",
-          "14/12/2026-01",
-          "13/12/2026-01"
+          "16/12/2026-01",
+          "15/12/2026-01",
+          "14/12/2026-02"
         ]
       },
       {
@@ -496,10 +497,10 @@
     ]
   },
   "score": {
-    "overall": 61,
+    "overall": 60,
     "security": 48,
     "accessibility": 60,
-    "content": 52,
+    "content": 42,
     "gigw": 60,
     "performance": 76,
     "identity": 96
@@ -527,6 +528,11 @@
       "ev": "ml-IN"
     },
     {
+      "id": "content.broken_links",
+      "sev": "H",
+      "ev": "4/30 crawled link(s) broken (https://trivandrum.nic.in/en/, https://trivandrum.nic.in/en, https://trivandrum.nic.in/en/about-district/, ...)"
+    },
+    {
       "id": "sec.hsts",
       "sev": "M"
     },
@@ -550,7 +556,7 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "6795.231ms"
+      "ev": "7342.293500000001ms"
     },
     {
       "id": "perf.weight",
@@ -629,6 +635,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-17",
+      "up": true,
+      "score": 60
+    },
     {
       "d": "2026-12-16",
       "up": true,
@@ -1055,5 +1066,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

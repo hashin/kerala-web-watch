@@ -35,15 +35,10 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-16T10:06:43.160Z",
-    "run": "1797415550572",
+    "at": "2026-12-17T02:19:18.912Z",
+    "run": "1797473907532",
     "vantage": "gh-us",
-    "lighthouse": {
-      "performance": 55,
-      "accessibility": 76,
-      "best_practices": 69,
-      "seo": 85
-    },
+    "lighthouse": null,
     "axe": {
       "critical": 2,
       "serious": 11,
@@ -216,22 +211,19 @@
       },
       {
         "id": "a11y.lighthouse",
-        "r": "pass",
-        "ev": "76/100"
+        "r": "na"
       },
       {
         "id": "perf.lighthouse",
-        "r": "pass",
-        "ev": "55/100"
+        "r": "na"
       },
       {
         "id": "perf.lcp",
-        "r": "fail",
-        "ev": "23738.63125ms"
+        "r": "na"
       },
       {
         "id": "perf.cls",
-        "r": "pass"
+        "r": "na"
       },
       {
         "id": "perf.weight",
@@ -244,11 +236,11 @@
       },
       {
         "id": "perf.tap_targets",
-        "r": "fail"
+        "r": "na"
       },
       {
         "id": "perf.images",
-        "r": "fail"
+        "r": "na"
       },
       {
         "id": "content.copyright_year",
@@ -311,7 +303,7 @@
       {
         "id": "content.console_errors",
         "r": "fail",
-        "ev": "8 console error(s): Failed to load resource: the server responded with a status of 403 (Forbidden)"
+        "ev": "8 console error(s): Failed to load resource: net::ERR_CONNECTION_REFUSED"
       },
       {
         "id": "gigw.contact",
@@ -465,12 +457,12 @@
     ]
   },
   "score": {
-    "overall": 53,
+    "overall": 55,
     "security": 62,
     "accessibility": 30,
     "content": 68,
     "gigw": 16,
-    "performance": 71,
+    "performance": 95,
     "identity": 100
   },
   "status": "needs-work",
@@ -535,18 +527,9 @@
       "sev": "M"
     },
     {
-      "id": "perf.lcp",
-      "sev": "M",
-      "ev": "23738.63125ms"
-    },
-    {
       "id": "perf.weight",
       "sev": "M",
       "ev": "7.2MB"
-    },
-    {
-      "id": "perf.tap_targets",
-      "sev": "M"
     },
     {
       "id": "sec.xcto",
@@ -583,7 +566,7 @@
     {
       "id": "content.console_errors",
       "sev": "L",
-      "ev": "8 console error(s): Failed to load resource: the server responded with a status of 403 (Forbidden)"
+      "ev": "8 console error(s): Failed to load resource: net::ERR_CONNECTION_REFUSED"
     },
     {
       "id": "gigw.feedback",
@@ -608,13 +591,14 @@
     {
       "id": "gigw.help",
       "sev": "L"
-    },
-    {
-      "id": "perf.images",
-      "sev": "L"
     }
   ],
   "history": [
+    {
+      "d": "2026-12-17",
+      "up": true,
+      "score": 55
+    },
     {
       "d": "2026-12-16",
       "up": true,
@@ -1046,5 +1030,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

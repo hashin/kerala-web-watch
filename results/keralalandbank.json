@@ -35,11 +35,11 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-16T10:04:09.323Z",
-    "run": "1797415396134",
+    "at": "2026-12-17T02:22:32.272Z",
+    "run": "1797474104982",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 62,
+      "performance": 57,
       "accessibility": 78,
       "best_practices": 96,
       "seo": 69
@@ -95,7 +95,8 @@
       },
       {
         "id": "avail.ttfb",
-        "r": "pass"
+        "r": "warn",
+        "ev": "3282ms"
       },
       {
         "id": "avail.geo_blocked",
@@ -221,7 +222,7 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "62/100"
+        "ev": "57/100"
       },
       {
         "id": "perf.lcp",
@@ -230,7 +231,7 @@
       {
         "id": "perf.cls",
         "r": "fail",
-        "ev": "0.41"
+        "ev": "1.05"
       },
       {
         "id": "perf.weight",
@@ -383,7 +384,7 @@
       {
         "id": "id.domain_expiry",
         "r": "fail",
-        "ev": "6 days left"
+        "ev": "5 days left"
       },
       {
         "id": "id.www_consistency",
@@ -424,6 +425,13 @@
       "phash": "4eff330307df8707"
     },
     "outlinks": [
+      {
+        "host": "auctiontiger.net",
+        "count": 1,
+        "texts": [
+          "Bank Diary 2026 Online Tender link..."
+        ]
+      },
       {
         "host": "kerala.gov.in",
         "count": 1,
@@ -511,7 +519,12 @@
     {
       "id": "id.domain_expiry",
       "sev": "H",
-      "ev": "6 days left"
+      "ev": "5 days left"
+    },
+    {
+      "id": "avail.ttfb",
+      "sev": "M",
+      "ev": "3282ms"
     },
     {
       "id": "sec.hsts",
@@ -619,7 +632,7 @@
     {
       "id": "perf.cls",
       "sev": "L",
-      "ev": "0.41"
+      "ev": "1.05"
     },
     {
       "id": "perf.images",
@@ -631,6 +644,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-17",
+      "up": true,
+      "score": 46
+    },
     {
       "d": "2026-12-16",
       "up": true,
@@ -1067,5 +1085,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

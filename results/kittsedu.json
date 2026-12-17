@@ -35,11 +35,11 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-16T10:02:06.944Z",
-    "run": "1797415266173",
+    "at": "2026-12-17T02:24:49.659Z",
+    "run": "1797474230073",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 42,
+      "performance": 41,
       "accessibility": 81,
       "best_practices": 92,
       "seo": 69
@@ -119,8 +119,7 @@
       },
       {
         "id": "sec.cert_expiry",
-        "r": "warn",
-        "ev": "29 days left"
+        "r": "pass"
       },
       {
         "id": "sec.tls_version",
@@ -222,12 +221,12 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "42/100"
+        "ev": "41/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "17931.026249999995ms"
+        "ev": "18748.494749999998ms"
       },
       {
         "id": "perf.cls",
@@ -386,8 +385,7 @@
       },
       {
         "id": "id.domain_expiry",
-        "r": "fail",
-        "ev": "56 days left"
+        "r": "na"
       },
       {
         "id": "id.www_consistency",
@@ -457,24 +455,19 @@
     ]
   },
   "score": {
-    "overall": 43,
-    "security": 36,
+    "overall": 48,
+    "security": 46,
     "accessibility": 40,
     "content": 42,
     "gigw": 36,
     "performance": 71,
-    "identity": 52
+    "identity": 72
   },
   "status": "poor",
   "issues": [
     {
       "id": "sec.http_redirect",
       "sev": "H"
-    },
-    {
-      "id": "sec.cert_expiry",
-      "sev": "H",
-      "ev": "29 days left"
     },
     {
       "id": "sec.vuln_js",
@@ -500,11 +493,6 @@
       "id": "id.gov_domain",
       "sev": "H",
       "ev": "www.kittsedu.org"
-    },
-    {
-      "id": "id.domain_expiry",
-      "sev": "H",
-      "ev": "56 days left"
     },
     {
       "id": "sec.hsts",
@@ -549,7 +537,7 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "17931.026249999995ms"
+      "ev": "18748.494749999998ms"
     },
     {
       "id": "perf.weight",
@@ -633,6 +621,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-17",
+      "up": true,
+      "score": 48
+    },
     {
       "d": "2026-12-16",
       "up": true,
@@ -1064,5 +1057,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

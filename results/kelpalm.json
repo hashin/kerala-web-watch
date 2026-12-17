@@ -35,17 +35,17 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-10-18T23:36:31.314Z",
-    "run": "1792366567786",
+    "at": "2026-12-17T01:59:35.490Z",
+    "run": "1797472700999",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 55,
-      "accessibility": 56,
+      "performance": 47,
+      "accessibility": 48,
       "best_practices": 65,
       "seo": 92
     },
     "axe": {
-      "critical": 4,
+      "critical": 2,
       "serious": 5,
       "moderate": 3,
       "minor": 0
@@ -169,7 +169,7 @@
       {
         "id": "a11y.axe_critical",
         "r": "fail",
-        "ev": "4 critical violation(s)"
+        "ev": "2 critical violation(s)"
       },
       {
         "id": "a11y.axe_serious",
@@ -202,8 +202,7 @@
       },
       {
         "id": "a11y.labels",
-        "r": "fail",
-        "ev": "2 form control(s) without a label"
+        "r": "pass"
       },
       {
         "id": "a11y.skip_link",
@@ -216,12 +215,12 @@
       {
         "id": "a11y.lighthouse",
         "r": "pass",
-        "ev": "56/100"
+        "ev": "48/100"
       },
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "55/100"
+        "ev": "47/100"
       },
       {
         "id": "perf.lcp",
@@ -241,7 +240,7 @@
       },
       {
         "id": "perf.tap_targets",
-        "r": "pass"
+        "r": "fail"
       },
       {
         "id": "perf.images",
@@ -435,12 +434,12 @@
     ]
   },
   "score": {
-    "overall": 42,
+    "overall": 43,
     "security": 48,
-    "accessibility": 32,
+    "accessibility": 42,
     "content": 42,
     "gigw": 0,
-    "performance": 80,
+    "performance": 70,
     "identity": 76
   },
   "status": "poor",
@@ -453,7 +452,7 @@
     {
       "id": "a11y.axe_critical",
       "sev": "H",
-      "ev": "4 critical violation(s)"
+      "ev": "2 critical violation(s)"
     },
     {
       "id": "content.last_updated",
@@ -506,11 +505,6 @@
       "ev": "2 low-contrast element(s)"
     },
     {
-      "id": "a11y.labels",
-      "sev": "M",
-      "ev": "2 form control(s) without a label"
-    },
-    {
       "id": "content.obsolete_tech",
       "sev": "M",
       "ev": "<marquee"
@@ -533,6 +527,10 @@
     },
     {
       "id": "gigw.last_updated",
+      "sev": "M"
+    },
+    {
+      "id": "perf.tap_targets",
       "sev": "M"
     },
     {
@@ -614,6 +612,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-17",
+      "up": true,
+      "score": 43
+    },
     {
       "d": "2026-12-16",
       "up": true,
@@ -1000,5 +1003,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

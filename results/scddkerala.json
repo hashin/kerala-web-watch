@@ -35,13 +35,13 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-16T09:58:10.308Z",
-    "run": "1797415023577",
+    "at": "2026-12-17T02:14:32.359Z",
+    "run": "1797473611200",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 57,
+      "performance": 53,
       "accessibility": 100,
-      "best_practices": 100,
+      "best_practices": 77,
       "seo": 100
     },
     "axe": {
@@ -92,7 +92,7 @@
       {
         "id": "avail.under_construction",
         "r": "warn",
-        "ev": "\"അറ്റകുറ്റപ്പണി\" alongside 5577 other characters"
+        "ev": "\"അറ്റകുറ്റപ്പണി\" alongside 5578 other characters"
       },
       {
         "id": "avail.ttfb",
@@ -217,12 +217,12 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "57/100"
+        "ev": "53/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "10535.343499999999ms"
+        "ev": "11429.436999999998ms"
       },
       {
         "id": "perf.cls",
@@ -230,7 +230,8 @@
       },
       {
         "id": "perf.weight",
-        "r": "pass"
+        "r": "warn",
+        "ev": "3.3MB"
       },
       {
         "id": "perf.viewport",
@@ -392,8 +393,7 @@
       },
       {
         "id": "id.soft_404",
-        "r": "fail",
-        "ev": "a nonexistent path returned 200"
+        "r": "pass"
       },
       {
         "id": "id.canonical",
@@ -409,13 +409,14 @@
       },
       {
         "id": "id.third_party",
-        "r": "pass"
+        "r": "warn",
+        "ev": "https://www.googletagmanager.com/gtm.js?id=GTM-PNJTMKZV"
       }
     ],
     "screenshot": {
       "desktop": "scddkerala.webp",
       "mobile": "scddkerala-m.webp",
-      "phash": "0000001bff7fffff"
+      "phash": "00227e0480fcffff"
     },
     "outlinks": [
       {
@@ -497,15 +498,15 @@
     "accessibility": 92,
     "content": 70,
     "gigw": 22,
-    "performance": 86,
-    "identity": 96
+    "performance": 81,
+    "identity": 100
   },
   "status": "needs-work",
   "issues": [
     {
       "id": "avail.under_construction",
       "sev": "H",
-      "ev": "\"അറ്റകുറ്റപ്പണി\" alongside 5577 other characters"
+      "ev": "\"അറ്റകുറ്റപ്പണി\" alongside 5578 other characters"
     },
     {
       "id": "sec.vuln_js",
@@ -541,7 +542,12 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "10535.343499999999ms"
+      "ev": "11429.436999999998ms"
+    },
+    {
+      "id": "perf.weight",
+      "sev": "M",
+      "ev": "3.3MB"
     },
     {
       "id": "a11y.axe_moderate_minor",
@@ -586,12 +592,17 @@
       "sev": "L"
     },
     {
-      "id": "id.soft_404",
-      "sev": "L",
-      "ev": "a nonexistent path returned 200"
+      "id": "id.third_party",
+      "sev": "I",
+      "ev": "https://www.googletagmanager.com/gtm.js?id=GTM-PNJTMKZV"
     }
   ],
   "history": [
+    {
+      "d": "2026-12-17",
+      "up": true,
+      "score": 75
+    },
     {
       "d": "2026-12-16",
       "up": true,
@@ -1018,5 +1029,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

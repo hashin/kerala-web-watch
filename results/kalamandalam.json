@@ -35,10 +35,15 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-16T09:47:10.617Z",
-    "run": "1797414378370",
+    "at": "2026-12-17T02:07:44.607Z",
+    "run": "1797473215896",
     "vantage": "gh-us",
-    "lighthouse": null,
+    "lighthouse": {
+      "performance": 63,
+      "accessibility": 91,
+      "best_practices": 100,
+      "seo": 85
+    },
     "axe": {
       "critical": 0,
       "serious": 22,
@@ -115,7 +120,7 @@
       {
         "id": "sec.cert_expiry",
         "r": "fail",
-        "ev": "4 days left"
+        "ev": "3 days left"
       },
       {
         "id": "sec.tls_version",
@@ -206,19 +211,22 @@
       },
       {
         "id": "a11y.lighthouse",
-        "r": "na"
+        "r": "pass",
+        "ev": "91/100"
       },
       {
         "id": "perf.lighthouse",
-        "r": "na"
+        "r": "pass",
+        "ev": "63/100"
       },
       {
         "id": "perf.lcp",
-        "r": "na"
+        "r": "fail",
+        "ev": "16064.069500000001ms"
       },
       {
         "id": "perf.cls",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "perf.weight",
@@ -231,11 +239,11 @@
       },
       {
         "id": "perf.tap_targets",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "perf.images",
-        "r": "na"
+        "r": "fail"
       },
       {
         "id": "content.copyright_year",
@@ -408,7 +416,7 @@
     "screenshot": {
       "desktop": "kalamandalam.webp",
       "mobile": "kalamandalam-m.webp",
-      "phash": "000f1f3f7e0000f7"
+      "phash": "001e1e1f1f1e1700"
     },
     "outlinks": [
       {
@@ -420,7 +428,7 @@
       },
       {
         "host": "google.com",
-        "count": 7,
+        "count": 6,
         "texts": [
           "📌MPA 2 SEMESTER EXAM RE- NOTIFICATION -OCT.2026  .",
           "📌കേരള കലാമണ്ഡലത്തിലെ നിള ക്യാമ്പസ്സിൽ നടത്തി വരാറുള്ള പ്രതിമാസ കഥകളി അവതരണം സാങ്കേതിക കാരണങ്ങളാൽ ഈ മാസം (ഡിസംബർ ,12-12-2026 )ഉണ്ടായിരിക്കുന്നതല്ല .",
@@ -445,12 +453,12 @@
     ]
   },
   "score": {
-    "overall": 62,
+    "overall": 60,
     "security": 48,
     "accessibility": 76,
     "content": 56,
     "gigw": 22,
-    "performance": 90,
+    "performance": 76,
     "identity": 100
   },
   "status": "needs-work",
@@ -458,7 +466,7 @@
     {
       "id": "sec.cert_expiry",
       "sev": "H",
-      "ev": "4 days left"
+      "ev": "3 days left"
     },
     {
       "id": "content.last_updated",
@@ -507,6 +515,11 @@
     {
       "id": "gigw.last_updated",
       "sev": "M"
+    },
+    {
+      "id": "perf.lcp",
+      "sev": "M",
+      "ev": "16064.069500000001ms"
     },
     {
       "id": "perf.weight",
@@ -561,9 +574,18 @@
     {
       "id": "gigw.help",
       "sev": "L"
+    },
+    {
+      "id": "perf.images",
+      "sev": "L"
     }
   ],
   "history": [
+    {
+      "d": "2026-12-17",
+      "up": true,
+      "score": 60
+    },
     {
       "d": "2026-12-16",
       "up": true,
@@ -995,5 +1017,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

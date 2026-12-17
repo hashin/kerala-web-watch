@@ -35,18 +35,18 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-16T09:45:06.504Z",
-    "run": "1797414260026",
+    "at": "2026-12-17T02:05:15.948Z",
+    "run": "1797473066235",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 49,
+      "performance": 41,
       "accessibility": 77,
       "best_practices": 92,
       "seo": 92
     },
     "axe": {
       "critical": 6,
-      "serious": 2,
+      "serious": 5,
       "moderate": 22,
       "minor": 0
     },
@@ -119,8 +119,7 @@
       },
       {
         "id": "sec.cert_expiry",
-        "r": "fail",
-        "ev": "2 days left"
+        "r": "pass"
       },
       {
         "id": "sec.tls_version",
@@ -175,7 +174,7 @@
       {
         "id": "a11y.axe_serious",
         "r": "fail",
-        "ev": "2 serious violation(s)"
+        "ev": "5 serious violation(s)"
       },
       {
         "id": "a11y.axe_moderate_minor",
@@ -192,7 +191,8 @@
       },
       {
         "id": "a11y.contrast",
-        "r": "pass"
+        "r": "fail",
+        "ev": "3 low-contrast element(s)"
       },
       {
         "id": "a11y.headings",
@@ -220,12 +220,12 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "49/100"
+        "ev": "41/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "13047.91625ms"
+        "ev": "12572.512ms"
       },
       {
         "id": "perf.cls",
@@ -468,9 +468,9 @@
     ]
   },
   "score": {
-    "overall": 61,
-    "security": 60,
-    "accessibility": 60,
+    "overall": 63,
+    "security": 80,
+    "accessibility": 50,
     "content": 56,
     "gigw": 32,
     "performance": 76,
@@ -478,11 +478,6 @@
   },
   "status": "needs-work",
   "issues": [
-    {
-      "id": "sec.cert_expiry",
-      "sev": "H",
-      "ev": "2 days left"
-    },
     {
       "id": "sec.mixed_content",
       "sev": "H",
@@ -506,7 +501,12 @@
     {
       "id": "a11y.axe_serious",
       "sev": "M",
-      "ev": "2 serious violation(s)"
+      "ev": "5 serious violation(s)"
+    },
+    {
+      "id": "a11y.contrast",
+      "sev": "M",
+      "ev": "3 low-contrast element(s)"
     },
     {
       "id": "gigw.sitemap",
@@ -527,7 +527,7 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "13047.91625ms"
+      "ev": "12572.512ms"
     },
     {
       "id": "perf.tap_targets",
@@ -596,6 +596,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-17",
+      "up": true,
+      "score": 63
+    },
     {
       "d": "2026-12-16",
       "up": true,
@@ -1027,5 +1032,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }
