@@ -35,8 +35,8 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-11-07T01:32:41.344Z",
-    "run": "1794015115933",
+    "at": "2026-12-18T01:20:30.545Z",
+    "run": "1797556787607",
     "vantage": "gh-us",
     "lighthouse": {
       "performance": 0,
@@ -153,7 +153,7 @@
       {
         "id": "sec.server_banner",
         "r": "fail",
-        "ev": "PHP/8.2.35"
+        "ev": "PHP/8.2.37"
       },
       {
         "id": "sec.vuln_js",
@@ -293,7 +293,7 @@
       {
         "id": "content.broken_images",
         "r": "fail",
-        "ev": "29 broken image(s)"
+        "ev": "26 broken image(s)"
       },
       {
         "id": "content.malayalam",
@@ -314,7 +314,7 @@
       {
         "id": "content.console_errors",
         "r": "fail",
-        "ev": "48 console error(s): Failed to load resource: the server responded with a status of 404 ()"
+        "ev": "45 console error(s): Failed to load resource: the server responded with a status of 404 ()"
       },
       {
         "id": "gigw.contact",
@@ -387,12 +387,11 @@
       },
       {
         "id": "id.domain_expiry",
-        "r": "fail",
-        "ev": "15 days left"
+        "r": "pass"
       },
       {
         "id": "id.www_consistency",
-        "r": "fail"
+        "r": "na"
       },
       {
         "id": "id.robots",
@@ -533,13 +532,13 @@
     ]
   },
   "score": {
-    "overall": 32,
+    "overall": 34,
     "security": 24,
     "accessibility": 42,
     "content": 0,
     "gigw": 12,
     "performance": 86,
-    "identity": 48
+    "identity": 72
   },
   "status": "poor",
   "issues": [
@@ -581,11 +580,6 @@
       "id": "id.gov_domain",
       "sev": "H",
       "ev": "www.gpcezhukone.org"
-    },
-    {
-      "id": "id.domain_expiry",
-      "sev": "H",
-      "ev": "15 days left"
     },
     {
       "id": "sec.hsts",
@@ -660,7 +654,7 @@
     {
       "id": "sec.server_banner",
       "sev": "L",
-      "ev": "PHP/8.2.35"
+      "ev": "PHP/8.2.37"
     },
     {
       "id": "a11y.axe_moderate_minor",
@@ -675,7 +669,7 @@
     {
       "id": "content.broken_images",
       "sev": "L",
-      "ev": "29 broken image(s)"
+      "ev": "26 broken image(s)"
     },
     {
       "id": "content.meta_desc",
@@ -684,7 +678,7 @@
     {
       "id": "content.console_errors",
       "sev": "L",
-      "ev": "48 console error(s): Failed to load resource: the server responded with a status of 404 ()"
+      "ev": "45 console error(s): Failed to load resource: the server responded with a status of 404 ()"
     },
     {
       "id": "gigw.feedback",
@@ -719,10 +713,6 @@
       "sev": "L"
     },
     {
-      "id": "id.www_consistency",
-      "sev": "L"
-    },
-    {
       "id": "id.robots",
       "sev": "L",
       "ev": "robots.txt returned 404"
@@ -742,6 +732,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-18",
+      "up": true,
+      "score": 34
+    },
     {
       "d": "2026-12-17",
       "up": true,
@@ -1153,5 +1148,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

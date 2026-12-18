@@ -35,13 +35,18 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-17T02:00:43.188Z",
-    "run": "1797472803129",
+    "at": "2026-12-18T01:00:15.491Z",
+    "run": "1797555576748",
     "vantage": "gh-us",
-    "lighthouse": null,
+    "lighthouse": {
+      "performance": 41,
+      "accessibility": 75,
+      "best_practices": 92,
+      "seo": 69
+    },
     "axe": {
       "critical": 6,
-      "serious": 25,
+      "serious": 26,
       "moderate": 17,
       "minor": 0
     },
@@ -169,7 +174,7 @@
       {
         "id": "a11y.axe_serious",
         "r": "fail",
-        "ev": "25 serious violation(s)"
+        "ev": "26 serious violation(s)"
       },
       {
         "id": "a11y.axe_moderate_minor",
@@ -210,19 +215,23 @@
       },
       {
         "id": "a11y.lighthouse",
-        "r": "na"
+        "r": "pass",
+        "ev": "75/100"
       },
       {
         "id": "perf.lighthouse",
-        "r": "na"
+        "r": "pass",
+        "ev": "41/100"
       },
       {
         "id": "perf.lcp",
-        "r": "na"
+        "r": "fail",
+        "ev": "51946.311000000016ms"
       },
       {
         "id": "perf.cls",
-        "r": "na"
+        "r": "fail",
+        "ev": "0.47"
       },
       {
         "id": "perf.weight",
@@ -235,11 +244,11 @@
       },
       {
         "id": "perf.tap_targets",
-        "r": "na"
+        "r": "fail"
       },
       {
         "id": "perf.images",
-        "r": "na"
+        "r": "fail"
       },
       {
         "id": "content.copyright_year",
@@ -376,7 +385,7 @@
       },
       {
         "id": "id.domain_expiry",
-        "r": "pass"
+        "r": "na"
       },
       {
         "id": "id.www_consistency",
@@ -437,15 +446,15 @@
     ]
   },
   "score": {
-    "overall": 51,
+    "overall": 48,
     "security": 48,
     "accessibility": 40,
     "content": 42,
     "gigw": 36,
-    "performance": 90,
+    "performance": 62,
     "identity": 80
   },
-  "status": "needs-work",
+  "status": "poor",
   "issues": [
     {
       "id": "sec.vuln_js",
@@ -483,7 +492,7 @@
     {
       "id": "a11y.axe_serious",
       "sev": "M",
-      "ev": "25 serious violation(s)"
+      "ev": "26 serious violation(s)"
     },
     {
       "id": "a11y.alt",
@@ -517,9 +526,18 @@
       "sev": "M"
     },
     {
+      "id": "perf.lcp",
+      "sev": "M",
+      "ev": "51946.311000000016ms"
+    },
+    {
       "id": "perf.weight",
       "sev": "M",
       "ev": "14.0MB"
+    },
+    {
+      "id": "perf.tap_targets",
+      "sev": "M"
     },
     {
       "id": "sec.csp",
@@ -582,6 +600,15 @@
       "sev": "L"
     },
     {
+      "id": "perf.cls",
+      "sev": "L",
+      "ev": "0.47"
+    },
+    {
+      "id": "perf.images",
+      "sev": "L"
+    },
+    {
       "id": "gigw.emblem",
       "sev": "I"
     },
@@ -592,6 +619,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-18",
+      "up": true,
+      "score": 48
+    },
     {
       "d": "2026-12-17",
       "up": true,
@@ -993,5 +1025,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

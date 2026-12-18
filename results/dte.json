@@ -35,12 +35,12 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-17T01:56:21.347Z",
-    "run": "1797472526904",
+    "at": "2026-12-18T00:56:02.854Z",
+    "run": "1797555299236",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 64,
-      "accessibility": 75,
+      "performance": 60,
+      "accessibility": 72,
       "best_practices": 92,
       "seo": 73
     },
@@ -216,17 +216,17 @@
       {
         "id": "a11y.lighthouse",
         "r": "pass",
-        "ev": "75/100"
+        "ev": "72/100"
       },
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "64/100"
+        "ev": "60/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "9702.047999999999ms"
+        "ev": "10190.148000000001ms"
       },
       {
         "id": "perf.cls",
@@ -312,7 +312,7 @@
       {
         "id": "content.console_errors",
         "r": "fail",
-        "ev": "2 console error(s): Access to fetch at 'https://www.google.com/recaptcha/api.js' from origin 'https://dtekerala.gov.in' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource."
+        "ev": "4 console error(s): Failed to load resource: the server responded with a status of 403 ()"
       },
       {
         "id": "gigw.contact",
@@ -348,7 +348,7 @@
       },
       {
         "id": "gigw.accessibility_statement",
-        "r": "pass"
+        "r": "fail"
       },
       {
         "id": "gigw.screen_reader",
@@ -550,6 +550,10 @@
       "sev": "M"
     },
     {
+      "id": "gigw.accessibility_statement",
+      "sev": "M"
+    },
+    {
       "id": "gigw.ownership",
       "sev": "M"
     },
@@ -560,7 +564,7 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "9702.047999999999ms"
+      "ev": "10190.148000000001ms"
     },
     {
       "id": "perf.weight",
@@ -592,7 +596,7 @@
     {
       "id": "content.console_errors",
       "sev": "L",
-      "ev": "2 console error(s): Access to fetch at 'https://www.google.com/recaptcha/api.js' from origin 'https://dtekerala.gov.in' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource."
+      "ev": "4 console error(s): Failed to load resource: the server responded with a status of 403 ()"
     },
     {
       "id": "gigw.feedback",
@@ -650,6 +654,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-18",
+      "up": true,
+      "score": 43
+    },
     {
       "d": "2026-12-17",
       "up": true,
@@ -1081,5 +1090,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

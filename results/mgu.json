@@ -35,11 +35,11 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-17T02:03:04.992Z",
-    "run": "1797472912304",
+    "at": "2026-12-18T01:03:14.894Z",
+    "run": "1797555721217",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 75,
+      "performance": 65,
       "accessibility": 100,
       "best_practices": 92,
       "seo": 92
@@ -47,13 +47,13 @@
     "axe": {
       "critical": 8,
       "serious": 18,
-      "moderate": 57,
+      "moderate": 56,
       "minor": 0
     },
     "crawl": {
       "pages": 30,
-      "pdfs": 6,
-      "broken": 0
+      "pdfs": 7,
+      "broken": 1
     },
     "tech": {
       "cms": null,
@@ -181,7 +181,7 @@
       {
         "id": "a11y.axe_moderate_minor",
         "r": "fail",
-        "ev": "57 moderate/minor violation(s)"
+        "ev": "56 moderate/minor violation(s)"
       },
       {
         "id": "a11y.lang",
@@ -221,12 +221,12 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "75/100"
+        "ev": "65/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "4463.821ms"
+        "ev": "5485.67ms"
       },
       {
         "id": "perf.cls",
@@ -282,7 +282,8 @@
       },
       {
         "id": "content.broken_links",
-        "r": "pass"
+        "r": "warn",
+        "ev": "1/30 crawled link(s) broken (https://iqac.mgu.ac.in/ssr/)"
       },
       {
         "id": "content.broken_pdfs",
@@ -312,7 +313,7 @@
       {
         "id": "content.console_errors",
         "r": "fail",
-        "ev": "23 console error(s): Failed to load resource: the server responded with a status of 404 ()"
+        "ev": "25 console error(s): Failed to load resource: the server responded with a status of 404 ()"
       },
       {
         "id": "gigw.contact",
@@ -348,7 +349,7 @@
       },
       {
         "id": "gigw.accessibility_statement",
-        "r": "pass"
+        "r": "fail"
       },
       {
         "id": "gigw.screen_reader",
@@ -417,7 +418,7 @@
       {
         "id": "id.third_party",
         "r": "warn",
-        "ev": "https://www.googletagmanager.com/gtag/js?id=G-WJMEB38L75&amp;cx=c&amp;gtm=4e6cf1, https://www.googletagmanager.com/gtag/js?id=UA-108617030-1"
+        "ev": "https://www.googletagmanager.com/gtag/js?id=G-WJMEB38L75&amp;cx=c&amp;gtm=4e6cg1, https://www.googletagmanager.com/gtag/js?id=UA-108617030-1"
       }
     ],
     "screenshot": {
@@ -499,15 +500,15 @@
     ]
   },
   "score": {
-    "overall": 51,
+    "overall": 48,
     "security": 32,
     "accessibility": 52,
-    "content": 38,
-    "gigw": 46,
+    "content": 28,
+    "gigw": 36,
     "performance": 76,
     "identity": 100
   },
-  "status": "needs-work",
+  "status": "poor",
   "issues": [
     {
       "id": "sec.http_redirect",
@@ -539,6 +540,11 @@
       "ev": "ml-"
     },
     {
+      "id": "content.broken_links",
+      "sev": "H",
+      "ev": "1/30 crawled link(s) broken (https://iqac.mgu.ac.in/ssr/)"
+    },
+    {
       "id": "a11y.axe_serious",
       "sev": "M",
       "ev": "18 serious violation(s)"
@@ -558,6 +564,10 @@
       "sev": "M"
     },
     {
+      "id": "gigw.accessibility_statement",
+      "sev": "M"
+    },
+    {
       "id": "gigw.ownership",
       "sev": "M"
     },
@@ -568,7 +578,7 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "4463.821ms"
+      "ev": "5485.67ms"
     },
     {
       "id": "perf.weight",
@@ -587,7 +597,7 @@
     {
       "id": "a11y.axe_moderate_minor",
       "sev": "L",
-      "ev": "57 moderate/minor violation(s)"
+      "ev": "56 moderate/minor violation(s)"
     },
     {
       "id": "a11y.headings",
@@ -606,7 +616,7 @@
     {
       "id": "content.console_errors",
       "sev": "L",
-      "ev": "23 console error(s): Failed to load resource: the server responded with a status of 404 ()"
+      "ev": "25 console error(s): Failed to load resource: the server responded with a status of 404 ()"
     },
     {
       "id": "gigw.feedback",
@@ -643,10 +653,15 @@
     {
       "id": "id.third_party",
       "sev": "I",
-      "ev": "https://www.googletagmanager.com/gtag/js?id=G-WJMEB38L75&amp;cx=c&amp;gtm=4e6cf1, https://www.googletagmanager.com/gtag/js?id=UA-108617030-1"
+      "ev": "https://www.googletagmanager.com/gtag/js?id=G-WJMEB38L75&amp;cx=c&amp;gtm=4e6cg1, https://www.googletagmanager.com/gtag/js?id=UA-108617030-1"
     }
   ],
   "history": [
+    {
+      "d": "2026-12-18",
+      "up": true,
+      "score": 48
+    },
     {
       "d": "2026-12-17",
       "up": true,
@@ -1078,5 +1093,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

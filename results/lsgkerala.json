@@ -35,11 +35,11 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-17T02:03:35.343Z",
-    "run": "1797472961633",
+    "at": "2026-12-18T01:00:13.171Z",
+    "run": "1797555558394",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 53,
+      "performance": 57,
       "accessibility": 77,
       "best_practices": 92,
       "seo": 92
@@ -95,7 +95,8 @@
       },
       {
         "id": "avail.ttfb",
-        "r": "pass"
+        "r": "warn",
+        "ev": "4171ms"
       },
       {
         "id": "avail.geo_blocked",
@@ -221,12 +222,12 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "53/100"
+        "ev": "57/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "12321.633ms"
+        "ev": "12498.405999999999ms"
       },
       {
         "id": "perf.cls",
@@ -394,11 +395,12 @@
       },
       {
         "id": "id.sitemap_xml",
-        "r": "na"
+        "r": "fail",
+        "ev": "sitemap.xml returned 404"
       },
       {
         "id": "id.soft_404",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "id.canonical",
@@ -416,7 +418,7 @@
       {
         "id": "id.third_party",
         "r": "warn",
-        "ev": "https://www.googletagmanager.com/gtag/js?id=G-Q595STPSXP&amp;cx=c&amp;gtm=4e6cf1, https://www.googletagmanager.com/gtag/js?id=UA-12419584-1"
+        "ev": "https://www.googletagmanager.com/gtag/js?id=G-Q595STPSXP&amp;cx=c&amp;gtm=4e6cg1, https://www.googletagmanager.com/gtag/js?id=UA-12419584-1"
       }
     ],
     "screenshot": {
@@ -486,7 +488,7 @@
     "content": 42,
     "gigw": 22,
     "performance": 86,
-    "identity": 95
+    "identity": 91
   },
   "status": "needs-work",
   "issues": [
@@ -514,6 +516,11 @@
       "id": "content.legacy_font",
       "sev": "H",
       "ev": "ml-lsgd"
+    },
+    {
+      "id": "avail.ttfb",
+      "sev": "M",
+      "ev": "4171ms"
     },
     {
       "id": "a11y.axe_serious",
@@ -553,7 +560,7 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "12321.633ms"
+      "ev": "12498.405999999999ms"
     },
     {
       "id": "id.tech",
@@ -621,16 +628,26 @@
       "sev": "L"
     },
     {
+      "id": "id.sitemap_xml",
+      "sev": "L",
+      "ev": "sitemap.xml returned 404"
+    },
+    {
       "id": "gigw.emblem",
       "sev": "I"
     },
     {
       "id": "id.third_party",
       "sev": "I",
-      "ev": "https://www.googletagmanager.com/gtag/js?id=G-Q595STPSXP&amp;cx=c&amp;gtm=4e6cf1, https://www.googletagmanager.com/gtag/js?id=UA-12419584-1"
+      "ev": "https://www.googletagmanager.com/gtag/js?id=G-Q595STPSXP&amp;cx=c&amp;gtm=4e6cg1, https://www.googletagmanager.com/gtag/js?id=UA-12419584-1"
     }
   ],
   "history": [
+    {
+      "d": "2026-12-18",
+      "up": true,
+      "score": 54
+    },
     {
       "d": "2026-12-17",
       "up": true,
@@ -1072,5 +1089,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

@@ -35,11 +35,11 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-17T02:01:52.302Z",
-    "run": "1797472843190",
+    "at": "2026-12-18T01:01:22.501Z",
+    "run": "1797555615493",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 49,
+      "performance": 53,
       "accessibility": 100,
       "best_practices": 92,
       "seo": 91
@@ -87,8 +87,7 @@
       },
       {
         "id": "avail.blank",
-        "r": "fail",
-        "ev": "0 visible characters"
+        "r": "pass"
       },
       {
         "id": "avail.under_construction",
@@ -220,12 +219,12 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "49/100"
+        "ev": "53/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "12310.24325ms"
+        "ev": "12693.920750000001ms"
       },
       {
         "id": "perf.cls",
@@ -381,7 +380,7 @@
       },
       {
         "id": "id.domain_expiry",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "id.www_consistency",
@@ -454,14 +453,17 @@
       }
     ]
   },
-  "score": null,
-  "status": "broken",
+  "score": {
+    "overall": 64,
+    "security": 80,
+    "accessibility": 70,
+    "content": 76,
+    "gigw": 2,
+    "performance": 76,
+    "identity": 76
+  },
+  "status": "needs-work",
   "issues": [
-    {
-      "id": "avail.blank",
-      "sev": "C",
-      "ev": "0 visible characters"
-    },
     {
       "id": "sec.mixed_content",
       "sev": "H",
@@ -514,7 +516,7 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "12310.24325ms"
+      "ev": "12693.920750000001ms"
     },
     {
       "id": "perf.weight",
@@ -589,6 +591,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-18",
+      "up": true,
+      "score": 64
+    },
     {
       "d": "2026-12-17",
       "up": false,
@@ -1025,5 +1032,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }
