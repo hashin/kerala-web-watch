@@ -35,8 +35,8 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-17T02:22:12.960Z",
-    "run": "1797474093499",
+    "at": "2026-12-19T01:14:52.602Z",
+    "run": "1797642851178",
     "vantage": "gh-us",
     "lighthouse": {
       "performance": 32,
@@ -224,12 +224,12 @@
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "16865.493500000004ms"
+        "ev": "17536.386499999993ms"
       },
       {
         "id": "perf.cls",
         "r": "fail",
-        "ev": "0.82"
+        "ev": "0.83"
       },
       {
         "id": "perf.weight",
@@ -382,7 +382,7 @@
       {
         "id": "id.domain_expiry",
         "r": "fail",
-        "ev": "25 days left"
+        "ev": "23 days left"
       },
       {
         "id": "id.www_consistency",
@@ -394,12 +394,12 @@
       },
       {
         "id": "id.sitemap_xml",
-        "r": "fail",
-        "ev": "sitemap.xml returned 404"
+        "r": "pass"
       },
       {
         "id": "id.soft_404",
-        "r": "pass"
+        "r": "fail",
+        "ev": "a nonexistent path returned 200"
       },
       {
         "id": "id.canonical",
@@ -468,7 +468,7 @@
     {
       "id": "id.domain_expiry",
       "sev": "H",
-      "ev": "25 days left"
+      "ev": "23 days left"
     },
     {
       "id": "a11y.axe_serious",
@@ -503,7 +503,7 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "16865.493500000004ms"
+      "ev": "17536.386499999993ms"
     },
     {
       "id": "sec.xcto",
@@ -568,16 +568,16 @@
     {
       "id": "perf.cls",
       "sev": "L",
-      "ev": "0.82"
+      "ev": "0.83"
     },
     {
       "id": "perf.images",
       "sev": "L"
     },
     {
-      "id": "id.sitemap_xml",
+      "id": "id.soft_404",
       "sev": "L",
-      "ev": "sitemap.xml returned 404"
+      "ev": "a nonexistent path returned 200"
     },
     {
       "id": "gigw.emblem",
@@ -585,6 +585,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-19",
+      "up": true,
+      "score": 60
+    },
     {
       "d": "2026-12-18",
       "up": true,
@@ -1021,5 +1026,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

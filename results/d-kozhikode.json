@@ -35,12 +35,12 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-13T09:19:03.856Z",
-    "run": "1797153429331",
+    "at": "2026-12-19T00:52:44.879Z",
+    "run": "1797641507239",
     "vantage": "gh-us",
     "lighthouse": {
       "performance": 52,
-      "accessibility": 96,
+      "accessibility": 93,
       "best_practices": 46,
       "seo": 83
     },
@@ -53,7 +53,7 @@
     "crawl": {
       "pages": 30,
       "pdfs": 0,
-      "broken": 6
+      "broken": 0
     },
     "tech": {
       "cms": null,
@@ -216,7 +216,7 @@
       {
         "id": "a11y.lighthouse",
         "r": "pass",
-        "ev": "96/100"
+        "ev": "93/100"
       },
       {
         "id": "perf.lighthouse",
@@ -226,7 +226,7 @@
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "83772.50809250017ms"
+        "ev": "47238.588ms"
       },
       {
         "id": "perf.cls",
@@ -281,8 +281,7 @@
       },
       {
         "id": "content.broken_links",
-        "r": "fail",
-        "ev": "6/30 crawled link(s) broken (https://kozhikode.nic.in/en, https://kozhikode.nic.in/en/about-district/adminstration/panchayaths/, https://kozhikode.nic.in/en/directory/, ...)"
+        "r": "pass"
       },
       {
         "id": "content.broken_pdfs",
@@ -291,7 +290,7 @@
       {
         "id": "content.broken_images",
         "r": "fail",
-        "ev": "10 broken image(s)"
+        "ev": "4 broken image(s)"
       },
       {
         "id": "content.malayalam",
@@ -312,7 +311,7 @@
       {
         "id": "content.console_errors",
         "r": "fail",
-        "ev": "19 console error(s): Failed to load resource: the server responded with a status of 404 (Not Found)"
+        "ev": "13 console error(s): Failed to load resource: the server responded with a status of 404 (Not Found)"
       },
       {
         "id": "gigw.contact",
@@ -418,7 +417,7 @@
       {
         "id": "id.third_party",
         "r": "warn",
-        "ev": "https://www.googletagmanager.com/gtag/js?id=G-9HR295F7RX&amp;cx=c&amp;gtm=4e6c91, https://www.googletagmanager.com/gtag/js?id=UA-131902160-1"
+        "ev": "https://www.googletagmanager.com/gtag/js?id=G-9HR295F7RX&amp;cx=c&amp;gtm=4e6cg1, https://www.googletagmanager.com/gtag/js?id=UA-131902160-1"
       }
     ],
     "screenshot": {
@@ -506,10 +505,10 @@
     ]
   },
   "score": {
-    "overall": 55,
+    "overall": 58,
     "security": 48,
     "accessibility": 40,
-    "content": 32,
+    "content": 52,
     "gigw": 70,
     "performance": 76,
     "identity": 96
@@ -535,11 +534,6 @@
       "id": "content.legacy_font",
       "sev": "H",
       "ev": "ml-IN"
-    },
-    {
-      "id": "content.broken_links",
-      "sev": "H",
-      "ev": "6/30 crawled link(s) broken (https://kozhikode.nic.in/en, https://kozhikode.nic.in/en/about-district/adminstration/panchayaths/, https://kozhikode.nic.in/en/directory/, ...)"
     },
     {
       "id": "sec.hsts",
@@ -571,7 +565,7 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "83772.50809250017ms"
+      "ev": "47238.588ms"
     },
     {
       "id": "perf.weight",
@@ -608,12 +602,12 @@
     {
       "id": "content.broken_images",
       "sev": "L",
-      "ev": "10 broken image(s)"
+      "ev": "4 broken image(s)"
     },
     {
       "id": "content.console_errors",
       "sev": "L",
-      "ev": "19 console error(s): Failed to load resource: the server responded with a status of 404 (Not Found)"
+      "ev": "13 console error(s): Failed to load resource: the server responded with a status of 404 (Not Found)"
     },
     {
       "id": "gigw.terms",
@@ -651,10 +645,15 @@
     {
       "id": "id.third_party",
       "sev": "I",
-      "ev": "https://www.googletagmanager.com/gtag/js?id=G-9HR295F7RX&amp;cx=c&amp;gtm=4e6c91, https://www.googletagmanager.com/gtag/js?id=UA-131902160-1"
+      "ev": "https://www.googletagmanager.com/gtag/js?id=G-9HR295F7RX&amp;cx=c&amp;gtm=4e6cg1, https://www.googletagmanager.com/gtag/js?id=UA-131902160-1"
     }
   ],
   "history": [
+    {
+      "d": "2026-12-19",
+      "up": true,
+      "score": 58
+    },
     {
       "d": "2026-12-18",
       "up": true,
@@ -1091,5 +1090,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

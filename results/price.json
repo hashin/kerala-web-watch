@@ -37,11 +37,11 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-18T01:16:02.800Z",
-    "run": "1797556479070",
+    "at": "2026-12-19T01:15:21.880Z",
+    "run": "1797642838714",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 78,
+      "performance": 74,
       "accessibility": 87,
       "best_practices": 96,
       "seo": 54
@@ -221,11 +221,12 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "78/100"
+        "ev": "74/100"
       },
       {
         "id": "perf.lcp",
-        "r": "pass"
+        "r": "fail",
+        "ev": "4593.195ms"
       },
       {
         "id": "perf.cls",
@@ -234,7 +235,7 @@
       {
         "id": "perf.weight",
         "r": "warn",
-        "ev": "6.9MB"
+        "ev": "7.0MB"
       },
       {
         "id": "perf.viewport",
@@ -311,7 +312,7 @@
       {
         "id": "content.console_errors",
         "r": "fail",
-        "ev": "4 console error(s): Connecting to 'https://fonts.googleapis.com/css?family=Google+Sans+Text:400&text=%E2%86%90%E2%86%92%E2%86%91%E2%86%93&lang=en' violates the following Content Security Policy directive: \"connect-src 'self' http://localhost:8019 http://127.0.0.1:8019\". The action has been blocked."
+        "ev": "4 console error(s): Connecting to 'https://fonts.googleapis.com/css?family=Roboto:300,400,500,700|Google+Sans:400,500,700|Google+Sans+Text:400,500,700&lang=en' violates the following Content Security Policy directive: \"connect-src 'self' http://localhost:8019 http://127.0.0.1:8019\". The action has been blocked."
       },
       {
         "id": "gigw.contact",
@@ -496,12 +497,12 @@
     ]
   },
   "score": {
-    "overall": 64,
+    "overall": 63,
     "security": 80,
     "accessibility": 70,
     "content": 26,
     "gigw": 30,
-    "performance": 91,
+    "performance": 81,
     "identity": 88
   },
   "status": "needs-work",
@@ -558,9 +559,14 @@
       "sev": "M"
     },
     {
+      "id": "perf.lcp",
+      "sev": "M",
+      "ev": "4593.195ms"
+    },
+    {
       "id": "perf.weight",
       "sev": "M",
-      "ev": "6.9MB"
+      "ev": "7.0MB"
     },
     {
       "id": "a11y.axe_moderate_minor",
@@ -580,7 +586,7 @@
     {
       "id": "content.console_errors",
       "sev": "L",
-      "ev": "4 console error(s): Connecting to 'https://fonts.googleapis.com/css?family=Google+Sans+Text:400&text=%E2%86%90%E2%86%92%E2%86%91%E2%86%93&lang=en' violates the following Content Security Policy directive: \"connect-src 'self' http://localhost:8019 http://127.0.0.1:8019\". The action has been blocked."
+      "ev": "4 console error(s): Connecting to 'https://fonts.googleapis.com/css?family=Roboto:300,400,500,700|Google+Sans:400,500,700|Google+Sans+Text:400,500,700&lang=en' violates the following Content Security Policy directive: \"connect-src 'self' http://localhost:8019 http://127.0.0.1:8019\". The action has been blocked."
     },
     {
       "id": "gigw.feedback",
@@ -630,6 +636,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-19",
+      "up": true,
+      "score": 63
+    },
     {
       "d": "2026-12-18",
       "up": true,
@@ -1071,5 +1082,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

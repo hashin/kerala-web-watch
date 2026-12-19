@@ -29,11 +29,11 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-15T15:46:45.232Z",
-    "run": "1797349551826",
+    "at": "2026-12-19T00:59:23.914Z",
+    "run": "1797641919676",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 65,
+      "performance": 39,
       "accessibility": 87,
       "best_practices": 69,
       "seo": 69
@@ -113,7 +113,8 @@
       },
       {
         "id": "sec.cert_expiry",
-        "r": "pass"
+        "r": "warn",
+        "ev": "26 days left"
       },
       {
         "id": "sec.tls_version",
@@ -214,16 +215,17 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "65/100"
+        "ev": "39/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "4026.0460000000003ms"
+        "ev": "12039.776ms"
       },
       {
         "id": "perf.cls",
-        "r": "pass"
+        "r": "fail",
+        "ev": "0.51"
       },
       {
         "id": "perf.weight",
@@ -490,16 +492,21 @@
     ]
   },
   "score": {
-    "overall": 63,
-    "security": 60,
+    "overall": 60,
+    "security": 50,
     "accessibility": 70,
     "content": 52,
     "gigw": 32,
-    "performance": 76,
+    "performance": 72,
     "identity": 100
   },
   "status": "needs-work",
   "issues": [
+    {
+      "id": "sec.cert_expiry",
+      "sev": "H",
+      "ev": "26 days left"
+    },
     {
       "id": "sec.mixed_content",
       "sev": "H",
@@ -549,7 +556,7 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "4026.0460000000003ms"
+      "ev": "12039.776ms"
     },
     {
       "id": "perf.tap_targets",
@@ -608,6 +615,11 @@
       "sev": "L"
     },
     {
+      "id": "perf.cls",
+      "sev": "L",
+      "ev": "0.51"
+    },
+    {
       "id": "perf.images",
       "sev": "L"
     },
@@ -617,6 +629,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-19",
+      "up": true,
+      "score": 60
+    },
     {
       "d": "2026-12-18",
       "up": true,
@@ -1058,5 +1075,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

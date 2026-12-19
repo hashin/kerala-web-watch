@@ -35,11 +35,11 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-18T01:20:39.994Z",
-    "run": "1797556781192",
+    "at": "2026-12-19T01:25:17.961Z",
+    "run": "1797643454485",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 26,
+      "performance": 28,
       "accessibility": 83,
       "best_practices": 96,
       "seo": 85
@@ -95,7 +95,8 @@
       },
       {
         "id": "avail.ttfb",
-        "r": "pass"
+        "r": "warn",
+        "ev": "3010ms"
       },
       {
         "id": "avail.geo_blocked",
@@ -222,12 +223,12 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "26/100"
+        "ev": "28/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "24658.107000000004ms"
+        "ev": "23100.691499999997ms"
       },
       {
         "id": "perf.cls",
@@ -237,7 +238,7 @@
       {
         "id": "perf.weight",
         "r": "warn",
-        "ev": "5.5MB"
+        "ev": "5.3MB"
       },
       {
         "id": "perf.viewport",
@@ -271,7 +272,7 @@
       {
         "id": "content.legacy_font",
         "r": "fail",
-        "ev": "ml-user"
+        "ev": "ml-transform"
       },
       {
         "id": "content.obsolete_tech",
@@ -474,7 +475,7 @@
     {
       "id": "content.legacy_font",
       "sev": "H",
-      "ev": "ml-user"
+      "ev": "ml-transform"
     },
     {
       "id": "content.broken_links",
@@ -485,6 +486,11 @@
       "id": "id.gov_domain",
       "sev": "H",
       "ev": "homcokerala.com"
+    },
+    {
+      "id": "avail.ttfb",
+      "sev": "M",
+      "ev": "3010ms"
     },
     {
       "id": "sec.hsts",
@@ -524,12 +530,12 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "24658.107000000004ms"
+      "ev": "23100.691499999997ms"
     },
     {
       "id": "perf.weight",
       "sev": "M",
-      "ev": "5.5MB"
+      "ev": "5.3MB"
     },
     {
       "id": "sec.xcto",
@@ -606,6 +612,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-19",
+      "up": true,
+      "score": 43
+    },
     {
       "d": "2026-12-18",
       "up": true,
@@ -1052,5 +1063,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

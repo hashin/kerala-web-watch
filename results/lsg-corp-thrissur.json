@@ -35,11 +35,11 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-10-07T01:23:17.308Z",
-    "run": "1791336129647",
+    "at": "2026-12-19T01:09:52.805Z",
+    "run": "1797642542744",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 61,
+      "performance": 58,
       "accessibility": 88,
       "best_practices": 81,
       "seo": 85
@@ -53,7 +53,7 @@
     "crawl": {
       "pages": 30,
       "pdfs": 0,
-      "broken": 0
+      "broken": 1
     },
     "tech": {
       "cms": "Drupal 11",
@@ -219,12 +219,12 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "61/100"
+        "ev": "58/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "17618.03ms"
+        "ev": "52362.83449999998ms"
       },
       {
         "id": "perf.cls",
@@ -279,7 +279,8 @@
       },
       {
         "id": "content.broken_links",
-        "r": "pass"
+        "r": "warn",
+        "ev": "1/30 crawled link(s) broken (https://lsgkerala.gov.in/en/lbelection/electdistrict/2020/4)"
       },
       {
         "id": "content.broken_pdfs",
@@ -343,7 +344,7 @@
       },
       {
         "id": "gigw.accessibility_statement",
-        "r": "fail"
+        "r": "pass"
       },
       {
         "id": "gigw.screen_reader",
@@ -563,6 +564,11 @@
       "ev": "ml-user"
     },
     {
+      "id": "content.broken_links",
+      "sev": "H",
+      "ev": "1/30 crawled link(s) broken (https://lsgkerala.gov.in/en/lbelection/electdistrict/2020/4)"
+    },
+    {
       "id": "gigw.rti",
       "sev": "H"
     },
@@ -589,10 +595,6 @@
       "sev": "M"
     },
     {
-      "id": "gigw.accessibility_statement",
-      "sev": "M"
-    },
-    {
       "id": "gigw.ownership",
       "sev": "M"
     },
@@ -603,7 +605,7 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "17618.03ms"
+      "ev": "52362.83449999998ms"
     },
     {
       "id": "perf.weight",
@@ -672,6 +674,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-19",
+      "up": false,
+      "score": null
+    },
     {
       "d": "2026-12-18",
       "up": false,
@@ -1108,5 +1115,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

@@ -35,11 +35,11 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-18T01:21:06.521Z",
-    "run": "1797556802994",
+    "at": "2026-12-19T01:17:52.171Z",
+    "run": "1797643010174",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 58,
+      "performance": 41,
       "accessibility": 84,
       "best_practices": 88,
       "seo": 92
@@ -220,21 +220,22 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "58/100"
+        "ev": "41/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "7075.169499999998ms"
+        "ev": "6984.713ms"
       },
       {
         "id": "perf.cls",
-        "r": "pass"
+        "r": "fail",
+        "ev": "0.49"
       },
       {
         "id": "perf.weight",
         "r": "fail",
-        "ev": "238.0MB"
+        "ev": "255.2MB"
       },
       {
         "id": "perf.viewport",
@@ -383,7 +384,8 @@
       },
       {
         "id": "id.domain_expiry",
-        "r": "na"
+        "r": "fail",
+        "ev": "50 days left"
       },
       {
         "id": "id.www_consistency",
@@ -453,13 +455,13 @@
     ]
   },
   "score": {
-    "overall": 53,
+    "overall": 51,
     "security": 38,
     "accessibility": 70,
     "content": 46,
     "gigw": 26,
-    "performance": 76,
-    "identity": 76
+    "performance": 72,
+    "identity": 56
   },
   "status": "needs-work",
   "issues": [
@@ -498,6 +500,11 @@
       "ev": "www.dtpckollam.com"
     },
     {
+      "id": "id.domain_expiry",
+      "sev": "H",
+      "ev": "50 days left"
+    },
+    {
       "id": "sec.hsts",
       "sev": "M"
     },
@@ -526,12 +533,12 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "7075.169499999998ms"
+      "ev": "6984.713ms"
     },
     {
       "id": "perf.weight",
       "sev": "M",
-      "ev": "238.0MB"
+      "ev": "255.2MB"
     },
     {
       "id": "sec.csp",
@@ -590,6 +597,11 @@
       "sev": "L"
     },
     {
+      "id": "perf.cls",
+      "sev": "L",
+      "ev": "0.49"
+    },
+    {
       "id": "perf.images",
       "sev": "L"
     },
@@ -605,6 +617,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-19",
+      "up": true,
+      "score": 51
+    },
     {
       "d": "2026-12-18",
       "up": true,
@@ -1046,5 +1063,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

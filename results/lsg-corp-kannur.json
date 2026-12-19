@@ -37,25 +37,25 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-18T01:12:44.246Z",
-    "run": "1797556326807",
+    "at": "2026-12-19T01:11:57.375Z",
+    "run": "1797642666571",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 69,
+      "performance": 62,
       "accessibility": 93,
-      "best_practices": 96,
+      "best_practices": 92,
       "seo": 92
     },
     "axe": {
       "critical": 0,
       "serious": 7,
-      "moderate": 21,
+      "moderate": 24,
       "minor": 0
     },
     "crawl": {
-      "pages": 28,
+      "pages": 30,
       "pdfs": 0,
-      "broken": 1
+      "broken": 0
     },
     "tech": {
       "cms": "Drupal 11",
@@ -180,7 +180,7 @@
       {
         "id": "a11y.axe_moderate_minor",
         "r": "fail",
-        "ev": "21 moderate/minor violation(s)"
+        "ev": "24 moderate/minor violation(s)"
       },
       {
         "id": "a11y.lang",
@@ -221,12 +221,12 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "69/100"
+        "ev": "62/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "6527.0755ms"
+        "ev": "6329.817500000001ms"
       },
       {
         "id": "perf.cls",
@@ -280,8 +280,7 @@
       },
       {
         "id": "content.broken_links",
-        "r": "warn",
-        "ev": "1/28 crawled link(s) broken (https://kannurcorporation.lsgkerala.gov.in/ml/privacy-policy)"
+        "r": "pass"
       },
       {
         "id": "content.broken_pdfs",
@@ -289,7 +288,8 @@
       },
       {
         "id": "content.broken_images",
-        "r": "pass"
+        "r": "fail",
+        "ev": "2 broken image(s)"
       },
       {
         "id": "content.malayalam",
@@ -309,7 +309,8 @@
       },
       {
         "id": "content.console_errors",
-        "r": "pass"
+        "r": "fail",
+        "ev": "2 console error(s): Failed to load resource: the server responded with a status of 404 ()"
       },
       {
         "id": "gigw.contact",
@@ -485,7 +486,7 @@
     "overall": 60,
     "security": 62,
     "accessibility": 70,
-    "content": 46,
+    "content": 48,
     "gigw": 12,
     "performance": 86,
     "identity": 96
@@ -506,11 +507,6 @@
       "id": "content.legacy_font",
       "sev": "H",
       "ev": "ml-user"
-    },
-    {
-      "id": "content.broken_links",
-      "sev": "H",
-      "ev": "1/28 crawled link(s) broken (https://kannurcorporation.lsgkerala.gov.in/ml/privacy-policy)"
     },
     {
       "id": "gigw.contact",
@@ -545,7 +541,7 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "6527.0755ms"
+      "ev": "6329.817500000001ms"
     },
     {
       "id": "sec.csp",
@@ -558,7 +554,7 @@
     {
       "id": "a11y.axe_moderate_minor",
       "sev": "L",
-      "ev": "21 moderate/minor violation(s)"
+      "ev": "24 moderate/minor violation(s)"
     },
     {
       "id": "a11y.headings",
@@ -571,8 +567,18 @@
       "ev": "tabindex=\"-1\" alongside outline:none"
     },
     {
+      "id": "content.broken_images",
+      "sev": "L",
+      "ev": "2 broken image(s)"
+    },
+    {
       "id": "content.meta_desc",
       "sev": "L"
+    },
+    {
+      "id": "content.console_errors",
+      "sev": "L",
+      "ev": "2 console error(s): Failed to load resource: the server responded with a status of 404 ()"
     },
     {
       "id": "gigw.feedback",
@@ -617,6 +623,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-19",
+      "up": true,
+      "score": 60
+    },
     {
       "d": "2026-12-18",
       "up": true,
@@ -1053,5 +1064,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

@@ -35,12 +35,12 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-17T01:55:14.375Z",
-    "run": "1797472471200",
+    "at": "2026-12-19T00:53:54.321Z",
+    "run": "1797641590309",
     "vantage": "gh-us",
     "lighthouse": {
       "performance": 30,
-      "accessibility": 68,
+      "accessibility": 44,
       "best_practices": 69,
       "seo": 91
     },
@@ -185,7 +185,7 @@
       {
         "id": "a11y.lang",
         "r": "fail",
-        "ev": "<html lang=\"en\"> vs. 75% Malayalam content"
+        "ev": "<html lang=\"en\"> vs. 77% Malayalam content"
       },
       {
         "id": "a11y.alt",
@@ -217,7 +217,7 @@
       {
         "id": "a11y.lighthouse",
         "r": "pass",
-        "ev": "68/100"
+        "ev": "44/100"
       },
       {
         "id": "perf.lighthouse",
@@ -227,12 +227,12 @@
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "18444.964500000002ms"
+        "ev": "14343.888000000003ms"
       },
       {
         "id": "perf.cls",
         "r": "fail",
-        "ev": "1.72"
+        "ev": "1.83"
       },
       {
         "id": "perf.weight",
@@ -253,7 +253,8 @@
       },
       {
         "id": "content.copyright_year",
-        "r": "na"
+        "r": "fail",
+        "ev": "copyright year 2023"
       },
       {
         "id": "content.last_updated",
@@ -314,7 +315,7 @@
       {
         "id": "content.console_errors",
         "r": "fail",
-        "ev": "2 console error(s): Unexpected identifier 'loading'"
+        "ev": "3 console error(s): Unexpected identifier 'loading'"
       },
       {
         "id": "gigw.contact",
@@ -530,10 +531,10 @@
     ]
   },
   "score": {
-    "overall": 38,
+    "overall": 36,
     "security": 36,
     "accessibility": 22,
-    "content": 32,
+    "content": 22,
     "gigw": 16,
     "performance": 77,
     "identity": 84
@@ -562,7 +563,7 @@
     {
       "id": "a11y.lang",
       "sev": "H",
-      "ev": "<html lang=\"en\"> vs. 75% Malayalam content"
+      "ev": "<html lang=\"en\"> vs. 77% Malayalam content"
     },
     {
       "id": "content.last_updated",
@@ -599,6 +600,11 @@
       "ev": "3 form control(s) without a label"
     },
     {
+      "id": "content.copyright_year",
+      "sev": "M",
+      "ev": "copyright year 2023"
+    },
+    {
       "id": "content.obsolete_tech",
       "sev": "M",
       "ev": "<marquee"
@@ -622,7 +628,7 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "18444.964500000002ms"
+      "ev": "14343.888000000003ms"
     },
     {
       "id": "perf.weight",
@@ -650,7 +656,7 @@
     {
       "id": "content.console_errors",
       "sev": "L",
-      "ev": "2 console error(s): Unexpected identifier 'loading'"
+      "ev": "3 console error(s): Unexpected identifier 'loading'"
     },
     {
       "id": "gigw.feedback",
@@ -679,7 +685,7 @@
     {
       "id": "perf.cls",
       "sev": "L",
-      "ev": "1.72"
+      "ev": "1.83"
     },
     {
       "id": "perf.images",
@@ -710,6 +716,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-19",
+      "up": true,
+      "score": 36
+    },
     {
       "d": "2026-12-18",
       "up": true,
@@ -1156,5 +1167,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

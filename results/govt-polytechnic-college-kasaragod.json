@@ -37,29 +37,29 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-18T01:20:42.273Z",
-    "run": "1797556809105",
+    "at": "2026-12-19T01:19:10.497Z",
+    "run": "1797643112612",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 0,
-      "accessibility": 0,
-      "best_practices": 0,
-      "seo": 0
+      "performance": 35,
+      "accessibility": 69,
+      "best_practices": 92,
+      "seo": 77
     },
     "axe": {
-      "critical": 0,
-      "serious": 0,
-      "moderate": 3,
-      "minor": 0
+      "critical": 5,
+      "serious": 8,
+      "moderate": 13,
+      "minor": 6
     },
     "crawl": {
-      "pages": 0,
-      "pdfs": 0,
+      "pages": 30,
+      "pdfs": 2,
       "broken": 0
     },
     "tech": {
-      "cms": null,
-      "server": "Apache",
+      "cms": "WordPress 4.9.26",
+      "server": "hcdn",
       "jquery": null
     },
     "checks": [
@@ -89,8 +89,7 @@
       },
       {
         "id": "avail.blank",
-        "r": "fail",
-        "ev": "51 visible characters"
+        "r": "pass"
       },
       {
         "id": "avail.under_construction",
@@ -110,8 +109,7 @@
       },
       {
         "id": "sec.https",
-        "r": "fail",
-        "ev": "http://gpckasaragod.ac.in"
+        "r": "pass"
       },
       {
         "id": "sec.http_redirect",
@@ -119,8 +117,7 @@
       },
       {
         "id": "sec.cert_valid",
-        "r": "fail",
-        "ev": "certificate chain invalid, expired, or hostname mismatch"
+        "r": "pass"
       },
       {
         "id": "sec.cert_expiry",
@@ -136,7 +133,8 @@
       },
       {
         "id": "sec.mixed_content",
-        "r": "na"
+        "r": "fail",
+        "ev": "href=\"http://gmpg.org/xfn/11\""
       },
       {
         "id": "sec.csp",
@@ -144,23 +142,25 @@
       },
       {
         "id": "sec.xfo",
-        "r": "pass"
+        "r": "fail"
       },
       {
         "id": "sec.xcto",
-        "r": "pass"
+        "r": "fail"
       },
       {
         "id": "sec.referrer",
-        "r": "pass"
+        "r": "fail"
       },
       {
         "id": "sec.server_banner",
-        "r": "pass"
+        "r": "fail",
+        "ev": "PHP/7.4.33"
       },
       {
         "id": "sec.vuln_js",
-        "r": "pass"
+        "r": "fail",
+        "ev": "jquery 1.12.4, gsap 1.17.0, bootstrap 3.3.6"
       },
       {
         "id": "sec.safe_browsing",
@@ -172,16 +172,18 @@
       },
       {
         "id": "a11y.axe_critical",
-        "r": "pass"
+        "r": "fail",
+        "ev": "5 critical violation(s)"
       },
       {
         "id": "a11y.axe_serious",
-        "r": "pass"
+        "r": "fail",
+        "ev": "8 serious violation(s)"
       },
       {
         "id": "a11y.axe_moderate_minor",
         "r": "fail",
-        "ev": "3 moderate/minor violation(s)"
+        "ev": "19 moderate/minor violation(s)"
       },
       {
         "id": "a11y.lang",
@@ -189,11 +191,13 @@
       },
       {
         "id": "a11y.alt",
-        "r": "pass"
+        "r": "fail",
+        "ev": "3 image(s) missing alt text"
       },
       {
         "id": "a11y.contrast",
-        "r": "pass"
+        "r": "fail",
+        "ev": "3 low-contrast element(s)"
       },
       {
         "id": "a11y.headings",
@@ -215,20 +219,21 @@
       {
         "id": "a11y.lighthouse",
         "r": "pass",
-        "ev": "0/100"
+        "ev": "69/100"
       },
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "0/100"
+        "ev": "35/100"
       },
       {
         "id": "perf.lcp",
-        "r": "na"
+        "r": "fail",
+        "ev": "6650.054999999999ms"
       },
       {
         "id": "perf.cls",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "perf.weight",
@@ -240,7 +245,7 @@
       },
       {
         "id": "perf.tap_targets",
-        "r": "fail"
+        "r": "pass"
       },
       {
         "id": "perf.images",
@@ -248,7 +253,8 @@
       },
       {
         "id": "content.copyright_year",
-        "r": "na"
+        "r": "fail",
+        "ev": "copyright year 2019"
       },
       {
         "id": "content.last_updated",
@@ -265,7 +271,8 @@
       },
       {
         "id": "content.legacy_font",
-        "r": "pass"
+        "r": "fail",
+        "ev": "ml-widget"
       },
       {
         "id": "content.obsolete_tech",
@@ -301,7 +308,7 @@
       },
       {
         "id": "content.favicon",
-        "r": "pass"
+        "r": "fail"
       },
       {
         "id": "content.console_errors",
@@ -309,11 +316,11 @@
       },
       {
         "id": "gigw.contact",
-        "r": "fail"
+        "r": "pass"
       },
       {
         "id": "gigw.feedback",
-        "r": "fail"
+        "r": "pass"
       },
       {
         "id": "gigw.sitemap",
@@ -353,7 +360,7 @@
       },
       {
         "id": "gigw.rti",
-        "r": "fail"
+        "r": "pass"
       },
       {
         "id": "gigw.search",
@@ -381,7 +388,7 @@
       },
       {
         "id": "id.www_consistency",
-        "r": "na"
+        "r": "fail"
       },
       {
         "id": "id.robots",
@@ -389,16 +396,16 @@
       },
       {
         "id": "id.sitemap_xml",
-        "r": "pass"
+        "r": "fail",
+        "ev": "sitemap.xml returned 404"
       },
       {
         "id": "id.soft_404",
-        "r": "fail",
-        "ev": "a nonexistent path returned 200"
+        "r": "pass"
       },
       {
         "id": "id.canonical",
-        "r": "fail"
+        "r": "pass"
       },
       {
         "id": "id.charset_doctype",
@@ -406,7 +413,8 @@
       },
       {
         "id": "id.tech",
-        "r": "pass"
+        "r": "warn",
+        "ev": "WordPress 4.9.26 (unsupported major version)"
       },
       {
         "id": "id.third_party",
@@ -416,27 +424,156 @@
     "screenshot": {
       "desktop": "govt-polytechnic-college-kasaragod.webp",
       "mobile": "govt-polytechnic-college-kasaragod-m.webp",
-      "phash": "ffff0000ffffffff"
+      "phash": "ffff1e00000040ff"
     },
-    "outlinks": []
+    "outlinks": [
+      {
+        "host": "edugrievance.com",
+        "count": 1,
+        "texts": [
+          "Grievance Redressal"
+        ]
+      },
+      {
+        "host": "aicte-india.org",
+        "count": 1,
+        "texts": [
+          "AICTE Feedback"
+        ]
+      },
+      {
+        "host": "tekerala.org",
+        "count": 1,
+        "texts": [
+          "SBTE Kerala"
+        ]
+      },
+      {
+        "host": "sitttrkerala.ac.in",
+        "count": 1,
+        "texts": [
+          "SITTTR Kerala"
+        ]
+      },
+      {
+        "host": "dtekerala.gov.in",
+        "count": 1,
+        "texts": [
+          "DTE Kerala"
+        ]
+      },
+      {
+        "host": "delnet.in",
+        "count": 1,
+        "texts": [
+          "DELNET"
+        ]
+      },
+      {
+        "host": "nptel.ac.in",
+        "count": 1,
+        "texts": [
+          "NPTEL"
+        ]
+      },
+      {
+        "host": "swayam.gov.in",
+        "count": 1,
+        "texts": [
+          "Swayam"
+        ]
+      },
+      {
+        "host": "teams.ac.in",
+        "count": 1,
+        "texts": [
+          "TEAMS"
+        ]
+      },
+      {
+        "host": "aicte.gov.in",
+        "count": 1,
+        "texts": [
+          "AICTE"
+        ]
+      },
+      {
+        "host": "nbaind.org",
+        "count": 1,
+        "texts": [
+          "NBA"
+        ]
+      },
+      {
+        "host": "kerala.gov.in",
+        "count": 1,
+        "texts": [
+          "EO Office"
+        ]
+      },
+      {
+        "host": "spark.gov.in",
+        "count": 1,
+        "texts": [
+          "SPARK"
+        ]
+      },
+      {
+        "host": "polyadmission.org",
+        "count": 1,
+        "texts": [
+          "Polytechnic Admission"
+        ]
+      },
+      {
+        "host": "login2itsolutions.com",
+        "count": 1,
+        "texts": [
+          "Login2 IT Solutions"
+        ]
+      },
+      {
+        "host": "facebook.com",
+        "count": 1,
+        "texts": []
+      },
+      {
+        "host": "instagram.com",
+        "count": 1,
+        "texts": []
+      },
+      {
+        "host": "twitter.com",
+        "count": 1,
+        "texts": []
+      }
+    ]
   },
-  "score": null,
-  "status": "broken",
+  "score": {
+    "overall": 44,
+    "security": 28,
+    "accessibility": 42,
+    "content": 42,
+    "gigw": 22,
+    "performance": 86,
+    "identity": 87
+  },
+  "status": "poor",
   "issues": [
     {
-      "id": "avail.blank",
-      "sev": "C",
-      "ev": "51 visible characters"
+      "id": "sec.mixed_content",
+      "sev": "H",
+      "ev": "href=\"http://gmpg.org/xfn/11\""
     },
     {
-      "id": "sec.https",
-      "sev": "C",
-      "ev": "http://gpckasaragod.ac.in"
+      "id": "sec.vuln_js",
+      "sev": "H",
+      "ev": "jquery 1.12.4, gsap 1.17.0, bootstrap 3.3.6"
     },
     {
-      "id": "sec.cert_valid",
-      "sev": "C",
-      "ev": "certificate chain invalid, expired, or hostname mismatch"
+      "id": "a11y.axe_critical",
+      "sev": "H",
+      "ev": "5 critical violation(s)"
     },
     {
       "id": "content.last_updated",
@@ -444,16 +581,37 @@
       "ev": "no \"last updated\" date found"
     },
     {
-      "id": "gigw.contact",
-      "sev": "H"
-    },
-    {
-      "id": "gigw.rti",
-      "sev": "H"
+      "id": "content.legacy_font",
+      "sev": "H",
+      "ev": "ml-widget"
     },
     {
       "id": "sec.hsts",
       "sev": "M"
+    },
+    {
+      "id": "sec.xfo",
+      "sev": "M"
+    },
+    {
+      "id": "a11y.axe_serious",
+      "sev": "M",
+      "ev": "8 serious violation(s)"
+    },
+    {
+      "id": "a11y.alt",
+      "sev": "M",
+      "ev": "3 image(s) missing alt text"
+    },
+    {
+      "id": "a11y.contrast",
+      "sev": "M",
+      "ev": "3 low-contrast element(s)"
+    },
+    {
+      "id": "content.copyright_year",
+      "sev": "M",
+      "ev": "copyright year 2019"
     },
     {
       "id": "gigw.sitemap",
@@ -476,13 +634,32 @@
       "sev": "M"
     },
     {
-      "id": "perf.tap_targets",
-      "sev": "M"
+      "id": "perf.lcp",
+      "sev": "M",
+      "ev": "6650.054999999999ms"
+    },
+    {
+      "id": "id.tech",
+      "sev": "M",
+      "ev": "WordPress 4.9.26 (unsupported major version)"
+    },
+    {
+      "id": "sec.xcto",
+      "sev": "L"
+    },
+    {
+      "id": "sec.referrer",
+      "sev": "L"
+    },
+    {
+      "id": "sec.server_banner",
+      "sev": "L",
+      "ev": "PHP/7.4.33"
     },
     {
       "id": "a11y.axe_moderate_minor",
       "sev": "L",
-      "ev": "3 moderate/minor violation(s)"
+      "ev": "19 moderate/minor violation(s)"
     },
     {
       "id": "a11y.headings",
@@ -494,7 +671,7 @@
       "sev": "L"
     },
     {
-      "id": "gigw.feedback",
+      "id": "content.favicon",
       "sev": "L"
     },
     {
@@ -530,20 +707,25 @@
       "sev": "L"
     },
     {
-      "id": "id.soft_404",
+      "id": "id.www_consistency",
+      "sev": "L"
+    },
+    {
+      "id": "id.sitemap_xml",
       "sev": "L",
-      "ev": "a nonexistent path returned 200"
+      "ev": "sitemap.xml returned 404"
     },
     {
       "id": "gigw.emblem",
       "sev": "I"
-    },
-    {
-      "id": "id.canonical",
-      "sev": "I"
     }
   ],
   "history": [
+    {
+      "d": "2026-12-19",
+      "up": true,
+      "score": 44
+    },
     {
       "d": "2026-12-18",
       "up": false,
@@ -965,5 +1147,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }
