@@ -35,11 +35,11 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-19T01:04:34.563Z",
-    "run": "1797642191931",
+    "at": "2026-12-20T00:17:56.536Z",
+    "run": "1797725793573",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 55,
+      "performance": 54,
       "accessibility": 81,
       "best_practices": 65,
       "seo": 54
@@ -95,7 +95,8 @@
       },
       {
         "id": "avail.ttfb",
-        "r": "pass"
+        "r": "warn",
+        "ev": "3261ms"
       },
       {
         "id": "avail.geo_blocked",
@@ -222,12 +223,12 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "55/100"
+        "ev": "54/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "23065.249999999993ms"
+        "ev": "24494.078999999983ms"
       },
       {
         "id": "perf.cls",
@@ -312,7 +313,7 @@
       {
         "id": "content.console_errors",
         "r": "fail",
-        "ev": "15 console error(s): Failed to load resource: net::ERR_NAME_NOT_RESOLVED"
+        "ev": "15 console error(s): Creating a worker from 'blob:https://kswmp.org/89a8adbd-abad-40df-bf57-892562b7b888' violates the following Content Security Policy directive: \"child-src 'self' https://www.google.com https://maps.google.com https://www.youtube.com https://www.youtube-nocookie.com\". Note that 'worker-src' was not explicitly set, so 'child-src' is used as a fallback. The action has been blocked."
       },
       {
         "id": "gigw.contact",
@@ -534,6 +535,11 @@
       "ev": "kswmp.org"
     },
     {
+      "id": "avail.ttfb",
+      "sev": "M",
+      "ev": "3261ms"
+    },
+    {
       "id": "a11y.axe_serious",
       "sev": "M",
       "ev": "20 serious violation(s)"
@@ -568,7 +574,7 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "23065.249999999993ms"
+      "ev": "24494.078999999983ms"
     },
     {
       "id": "perf.weight",
@@ -609,7 +615,7 @@
     {
       "id": "content.console_errors",
       "sev": "L",
-      "ev": "15 console error(s): Failed to load resource: net::ERR_NAME_NOT_RESOLVED"
+      "ev": "15 console error(s): Creating a worker from 'blob:https://kswmp.org/89a8adbd-abad-40df-bf57-892562b7b888' violates the following Content Security Policy directive: \"child-src 'self' https://www.google.com https://maps.google.com https://www.youtube.com https://www.youtube-nocookie.com\". Note that 'worker-src' was not explicitly set, so 'child-src' is used as a fallback. The action has been blocked."
     },
     {
       "id": "gigw.feedback",
@@ -655,6 +661,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-20",
+      "up": true,
+      "score": 48
+    },
     {
       "d": "2026-12-19",
       "up": true,
@@ -1099,12 +1110,7 @@
       "d": "2026-09-22",
       "up": true,
       "score": null
-    },
-    {
-      "d": "2026-09-21",
-      "up": true,
-      "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

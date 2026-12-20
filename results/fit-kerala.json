@@ -35,29 +35,29 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-19T00:53:59.550Z",
-    "run": "1797641617516",
+    "at": "2026-12-20T00:03:05.731Z",
+    "run": "1797724944922",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 80,
-      "accessibility": 81,
+      "performance": 57,
+      "accessibility": 82,
       "best_practices": 96,
-      "seo": 75
+      "seo": 82
     },
     "axe": {
-      "critical": 0,
-      "serious": 0,
-      "moderate": 3,
+      "critical": 1,
+      "serious": 5,
+      "moderate": 4,
       "minor": 0
     },
     "crawl": {
-      "pages": 0,
+      "pages": 28,
       "pdfs": 0,
-      "broken": 0
+      "broken": 5
     },
     "tech": {
       "cms": null,
-      "server": "nginx/1.31.9",
+      "server": "LiteSpeed",
       "jquery": null
     },
     "checks": [
@@ -87,8 +87,7 @@
       },
       {
         "id": "avail.blank",
-        "r": "fail",
-        "ev": "51 visible characters"
+        "r": "pass"
       },
       {
         "id": "avail.under_construction",
@@ -112,7 +111,7 @@
       },
       {
         "id": "sec.http_redirect",
-        "r": "fail"
+        "r": "pass"
       },
       {
         "id": "sec.cert_valid",
@@ -136,28 +135,28 @@
       },
       {
         "id": "sec.csp",
-        "r": "pass"
+        "r": "fail"
       },
       {
         "id": "sec.xfo",
-        "r": "pass"
+        "r": "fail"
       },
       {
         "id": "sec.xcto",
-        "r": "pass"
+        "r": "fail"
       },
       {
         "id": "sec.referrer",
-        "r": "pass"
+        "r": "fail"
       },
       {
         "id": "sec.server_banner",
-        "r": "fail",
-        "ev": "nginx/1.31.9"
+        "r": "pass"
       },
       {
         "id": "sec.vuln_js",
-        "r": "pass"
+        "r": "fail",
+        "ev": "jquery 3.2.1, bootstrap 4.0.0"
       },
       {
         "id": "sec.safe_browsing",
@@ -169,16 +168,18 @@
       },
       {
         "id": "a11y.axe_critical",
-        "r": "pass"
+        "r": "fail",
+        "ev": "1 critical violation(s)"
       },
       {
         "id": "a11y.axe_serious",
-        "r": "pass"
+        "r": "fail",
+        "ev": "5 serious violation(s)"
       },
       {
         "id": "a11y.axe_moderate_minor",
         "r": "fail",
-        "ev": "3 moderate/minor violation(s)"
+        "ev": "4 moderate/minor violation(s)"
       },
       {
         "id": "a11y.lang",
@@ -195,7 +196,7 @@
       {
         "id": "a11y.headings",
         "r": "fail",
-        "ev": "no <h1>"
+        "ev": "heading levels skipped"
       },
       {
         "id": "a11y.labels",
@@ -207,21 +208,23 @@
       },
       {
         "id": "a11y.keyboard",
-        "r": "pass"
+        "r": "warn",
+        "ev": "tabindex=\"-1\" alongside outline:none"
       },
       {
         "id": "a11y.lighthouse",
         "r": "pass",
-        "ev": "81/100"
+        "ev": "82/100"
       },
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "80/100"
+        "ev": "57/100"
       },
       {
         "id": "perf.lcp",
-        "r": "pass"
+        "r": "fail",
+        "ev": "12321.739000000003ms"
       },
       {
         "id": "perf.cls",
@@ -229,7 +232,8 @@
       },
       {
         "id": "perf.weight",
-        "r": "pass"
+        "r": "warn",
+        "ev": "4.3MB"
       },
       {
         "id": "perf.viewport",
@@ -241,7 +245,7 @@
       },
       {
         "id": "perf.images",
-        "r": "pass"
+        "r": "fail"
       },
       {
         "id": "content.copyright_year",
@@ -262,7 +266,8 @@
       },
       {
         "id": "content.legacy_font",
-        "r": "pass"
+        "r": "fail",
+        "ev": "ml-"
       },
       {
         "id": "content.obsolete_tech",
@@ -274,7 +279,8 @@
       },
       {
         "id": "content.broken_links",
-        "r": "pass"
+        "r": "fail",
+        "ev": "5/28 crawled link(s) broken (https://fitkerala.co.in/img/product/hamper2.jpg, https://fitkerala.co.in/img/product/teapoy.jpg, https://fitkerala.co.in/img/product/dressing.jpg, ...)"
       },
       {
         "id": "content.broken_pdfs",
@@ -282,7 +288,8 @@
       },
       {
         "id": "content.broken_images",
-        "r": "pass"
+        "r": "fail",
+        "ev": "7 broken image(s)"
       },
       {
         "id": "content.malayalam",
@@ -298,15 +305,16 @@
       },
       {
         "id": "content.favicon",
-        "r": "pass"
+        "r": "fail"
       },
       {
         "id": "content.console_errors",
-        "r": "pass"
+        "r": "fail",
+        "ev": "7 console error(s): Failed to load resource: the server responded with a status of 404 ()"
       },
       {
         "id": "gigw.contact",
-        "r": "fail"
+        "r": "pass"
       },
       {
         "id": "gigw.feedback",
@@ -350,7 +358,7 @@
       },
       {
         "id": "gigw.rti",
-        "r": "fail"
+        "r": "pass"
       },
       {
         "id": "gigw.search",
@@ -375,7 +383,7 @@
       },
       {
         "id": "id.domain_expiry",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "id.www_consistency",
@@ -383,16 +391,17 @@
       },
       {
         "id": "id.robots",
-        "r": "pass"
+        "r": "fail",
+        "ev": "robots.txt returned 404"
       },
       {
         "id": "id.sitemap_xml",
-        "r": "pass"
+        "r": "fail",
+        "ev": "sitemap.xml returned 404"
       },
       {
         "id": "id.soft_404",
-        "r": "fail",
-        "ev": "a nonexistent path returned 200"
+        "r": "pass"
       },
       {
         "id": "id.canonical",
@@ -400,8 +409,7 @@
       },
       {
         "id": "id.charset_doctype",
-        "r": "fail",
-        "ev": "missing UTF-8 charset"
+        "r": "pass"
       },
       {
         "id": "id.tech",
@@ -415,21 +423,53 @@
     "screenshot": {
       "desktop": "fit-kerala.webp",
       "mobile": "fit-kerala-m.webp",
-      "phash": "ffffe70000ffffff"
+      "phash": "ff20707c3c3c383e"
     },
-    "outlinks": []
+    "outlinks": [
+      {
+        "host": "kerala.gov.in",
+        "count": 1,
+        "texts": [
+          "E-Tenders"
+        ]
+      },
+      {
+        "host": "facebook.com",
+        "count": 1,
+        "texts": []
+      },
+      {
+        "host": "instagram.com",
+        "count": 1,
+        "texts": []
+      },
+      {
+        "host": "wa.me",
+        "count": 1,
+        "texts": []
+      }
+    ]
   },
-  "score": null,
-  "status": "broken",
+  "score": {
+    "overall": 49,
+    "security": 48,
+    "accessibility": 60,
+    "content": 24,
+    "gigw": 18,
+    "performance": 81,
+    "identity": 72
+  },
+  "status": "poor",
   "issues": [
     {
-      "id": "avail.blank",
-      "sev": "C",
-      "ev": "51 visible characters"
+      "id": "sec.vuln_js",
+      "sev": "H",
+      "ev": "jquery 3.2.1, bootstrap 4.0.0"
     },
     {
-      "id": "sec.http_redirect",
-      "sev": "H"
+      "id": "a11y.axe_critical",
+      "sev": "H",
+      "ev": "1 critical violation(s)"
     },
     {
       "id": "content.last_updated",
@@ -437,12 +477,14 @@
       "ev": "no \"last updated\" date found"
     },
     {
-      "id": "gigw.contact",
-      "sev": "H"
+      "id": "content.legacy_font",
+      "sev": "H",
+      "ev": "ml-"
     },
     {
-      "id": "gigw.rti",
-      "sev": "H"
+      "id": "content.broken_links",
+      "sev": "H",
+      "ev": "5/28 crawled link(s) broken (https://fitkerala.co.in/img/product/hamper2.jpg, https://fitkerala.co.in/img/product/teapoy.jpg, https://fitkerala.co.in/img/product/dressing.jpg, ...)"
     },
     {
       "id": "id.gov_domain",
@@ -452,6 +494,15 @@
     {
       "id": "sec.hsts",
       "sev": "M"
+    },
+    {
+      "id": "sec.xfo",
+      "sev": "M"
+    },
+    {
+      "id": "a11y.axe_serious",
+      "sev": "M",
+      "ev": "5 serious violation(s)"
     },
     {
       "id": "gigw.sitemap",
@@ -474,23 +525,59 @@
       "sev": "M"
     },
     {
-      "id": "sec.server_banner",
-      "sev": "L",
-      "ev": "nginx/1.31.9"
+      "id": "perf.lcp",
+      "sev": "M",
+      "ev": "12321.739000000003ms"
+    },
+    {
+      "id": "perf.weight",
+      "sev": "M",
+      "ev": "4.3MB"
+    },
+    {
+      "id": "sec.csp",
+      "sev": "L"
+    },
+    {
+      "id": "sec.xcto",
+      "sev": "L"
+    },
+    {
+      "id": "sec.referrer",
+      "sev": "L"
     },
     {
       "id": "a11y.axe_moderate_minor",
       "sev": "L",
-      "ev": "3 moderate/minor violation(s)"
+      "ev": "4 moderate/minor violation(s)"
     },
     {
       "id": "a11y.headings",
       "sev": "L",
-      "ev": "no <h1>"
+      "ev": "heading levels skipped"
+    },
+    {
+      "id": "a11y.keyboard",
+      "sev": "L",
+      "ev": "tabindex=\"-1\" alongside outline:none"
+    },
+    {
+      "id": "content.broken_images",
+      "sev": "L",
+      "ev": "7 broken image(s)"
     },
     {
       "id": "content.meta_desc",
       "sev": "L"
+    },
+    {
+      "id": "content.favicon",
+      "sev": "L"
+    },
+    {
+      "id": "content.console_errors",
+      "sev": "L",
+      "ev": "7 console error(s): Failed to load resource: the server responded with a status of 404 ()"
     },
     {
       "id": "gigw.feedback",
@@ -525,14 +612,18 @@
       "sev": "L"
     },
     {
-      "id": "id.soft_404",
-      "sev": "L",
-      "ev": "a nonexistent path returned 200"
+      "id": "perf.images",
+      "sev": "L"
     },
     {
-      "id": "id.charset_doctype",
+      "id": "id.robots",
       "sev": "L",
-      "ev": "missing UTF-8 charset"
+      "ev": "robots.txt returned 404"
+    },
+    {
+      "id": "id.sitemap_xml",
+      "sev": "L",
+      "ev": "sitemap.xml returned 404"
     },
     {
       "id": "gigw.emblem",
@@ -544,6 +635,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-20",
+      "up": true,
+      "score": 49
+    },
     {
       "d": "2026-12-19",
       "up": false,
@@ -945,5 +1041,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

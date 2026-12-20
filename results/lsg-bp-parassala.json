@@ -35,8 +35,8 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-03T21:44:35.378Z",
-    "run": "1796334234931",
+    "at": "2026-12-20T00:32:27.241Z",
+    "run": "1797726693030",
     "vantage": "gh-us",
     "lighthouse": {
       "performance": 59,
@@ -52,8 +52,8 @@
     },
     "crawl": {
       "pages": 30,
-      "pdfs": 0,
-      "broken": 0
+      "pdfs": 1,
+      "broken": 1
     },
     "tech": {
       "cms": "Drupal 11",
@@ -227,7 +227,7 @@
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "12774.392499999998ms"
+        "ev": "10778.099499999998ms"
       },
       {
         "id": "perf.cls",
@@ -236,7 +236,7 @@
       {
         "id": "perf.weight",
         "r": "fail",
-        "ev": "13.7MB"
+        "ev": "13.8MB"
       },
       {
         "id": "perf.viewport",
@@ -286,7 +286,8 @@
       },
       {
         "id": "content.broken_pdfs",
-        "r": "pass"
+        "r": "fail",
+        "ev": "1 linked PDF(s) 404: https://cdn.web.lsgkerala.gov.in/B011100/public-files/2026-12/SARAN%20APP%20LSGD.pdf?response-content-disposition=attachment%3B%20filename%3D%22SARAN%20APP%20LSGD.pdf%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIATAVABAZ2LSOBMROL/20261219/ap-south-1/s3/aws4_request&X-Amz-Date=20261219T093833Z&X-Amz-SignedHeaders=host&X-Amz-Expires=21600&X-Amz-Signature=c373585caca06eb4e4d222b5188819c018fe20c1e649dcf0a8d05dc33dd1ce68"
       },
       {
         "id": "content.broken_images",
@@ -461,6 +462,13 @@
         ]
       },
       {
+        "host": "lsgdpr.in",
+        "count": 1,
+        "texts": [
+          "ശരൺ ആപ്പിന്"
+        ]
+      },
+      {
         "host": "india.gov.in",
         "count": 2,
         "texts": [
@@ -565,6 +573,11 @@
       "ev": "9 low-contrast element(s)"
     },
     {
+      "id": "content.broken_pdfs",
+      "sev": "M",
+      "ev": "1 linked PDF(s) 404: https://cdn.web.lsgkerala.gov.in/B011100/public-files/2026-12/SARAN%20APP%20LSGD.pdf?response-content-disposition=attachment%3B%20filename%3D%22SARAN%20APP%20LSGD.pdf%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIATAVABAZ2LSOBMROL/20261219/ap-south-1/s3/aws4_request&X-Amz-Date=20261219T093833Z&X-Amz-SignedHeaders=host&X-Amz-Expires=21600&X-Amz-Signature=c373585caca06eb4e4d222b5188819c018fe20c1e649dcf0a8d05dc33dd1ce68"
+    },
+    {
       "id": "gigw.sitemap",
       "sev": "M"
     },
@@ -579,12 +592,12 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "12774.392499999998ms"
+      "ev": "10778.099499999998ms"
     },
     {
       "id": "perf.weight",
       "sev": "M",
-      "ev": "13.7MB"
+      "ev": "13.8MB"
     },
     {
       "id": "perf.tap_targets",
@@ -656,6 +669,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-20",
+      "up": false,
+      "score": null
+    },
     {
       "d": "2026-12-19",
       "up": false,
@@ -1102,5 +1120,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

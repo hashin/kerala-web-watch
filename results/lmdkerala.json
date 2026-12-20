@@ -35,8 +35,8 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-19T01:26:20.724Z",
-    "run": "1797643503862",
+    "at": "2026-12-20T00:31:33.029Z",
+    "run": "1797726628359",
     "vantage": "gh-us",
     "lighthouse": {
       "performance": 38,
@@ -95,7 +95,8 @@
       },
       {
         "id": "avail.ttfb",
-        "r": "pass"
+        "r": "warn",
+        "ev": "3893ms"
       },
       {
         "id": "avail.geo_blocked",
@@ -227,7 +228,7 @@
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "35391.27700000002ms"
+        "ev": "26645.590999999997ms"
       },
       {
         "id": "perf.cls",
@@ -271,7 +272,7 @@
       {
         "id": "content.legacy_font",
         "r": "fail",
-        "ev": "ml-user"
+        "ev": "ml-transform"
       },
       {
         "id": "content.obsolete_tech",
@@ -472,7 +473,12 @@
     {
       "id": "content.legacy_font",
       "sev": "H",
-      "ev": "ml-user"
+      "ev": "ml-transform"
+    },
+    {
+      "id": "avail.ttfb",
+      "sev": "M",
+      "ev": "3893ms"
     },
     {
       "id": "a11y.axe_serious",
@@ -518,7 +524,7 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "35391.27700000002ms"
+      "ev": "26645.590999999997ms"
     },
     {
       "id": "perf.weight",
@@ -596,6 +602,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-20",
+      "up": true,
+      "score": 54
+    },
     {
       "d": "2026-12-19",
       "up": true,
@@ -1042,5 +1053,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

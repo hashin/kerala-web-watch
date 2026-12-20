@@ -37,11 +37,11 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-16T09:54:07.319Z",
-    "run": "1797414776745",
+    "at": "2026-12-20T00:19:24.432Z",
+    "run": "1797725876538",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 60,
+      "performance": 64,
       "accessibility": 83,
       "best_practices": 96,
       "seo": 92
@@ -55,7 +55,7 @@
     "crawl": {
       "pages": 30,
       "pdfs": 0,
-      "broken": 4
+      "broken": 6
     },
     "tech": {
       "cms": "Drupal 8",
@@ -223,12 +223,12 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "60/100"
+        "ev": "64/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "9489.9335ms"
+        "ev": "9357.3275ms"
       },
       {
         "id": "perf.cls",
@@ -282,8 +282,8 @@
       },
       {
         "id": "content.broken_links",
-        "r": "warn",
-        "ev": "4/30 crawled link(s) broken (http://lsgkerala.gov.in/ml/lbelection/electdmemberdet/2020/158, http://lsgkerala.gov.in/ml/lbelection/standcommitee/2020/158, https://idukkidp.lsgkerala.gov.in/ml/Plan_details, ...)"
+        "r": "fail",
+        "ev": "6/30 crawled link(s) broken (http://lsgkerala.gov.in/ml/lbelection/electdmemberdet/2020/158, http://lsgkerala.gov.in/ml/lbelection/standcommitee/2020/158, https://idukkidp.lsgkerala.gov.in/ml/node/136, ...)"
       },
       {
         "id": "content.broken_pdfs",
@@ -455,10 +455,10 @@
     ]
   },
   "score": {
-    "overall": 49,
+    "overall": 48,
     "security": 38,
     "accessibility": 54,
-    "content": 42,
+    "content": 32,
     "gigw": 18,
     "performance": 86,
     "identity": 87
@@ -493,7 +493,7 @@
     {
       "id": "content.broken_links",
       "sev": "H",
-      "ev": "4/30 crawled link(s) broken (http://lsgkerala.gov.in/ml/lbelection/electdmemberdet/2020/158, http://lsgkerala.gov.in/ml/lbelection/standcommitee/2020/158, https://idukkidp.lsgkerala.gov.in/ml/Plan_details, ...)"
+      "ev": "6/30 crawled link(s) broken (http://lsgkerala.gov.in/ml/lbelection/electdmemberdet/2020/158, http://lsgkerala.gov.in/ml/lbelection/standcommitee/2020/158, https://idukkidp.lsgkerala.gov.in/ml/node/136, ...)"
     },
     {
       "id": "sec.hsts",
@@ -532,7 +532,7 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "9489.9335ms"
+      "ev": "9357.3275ms"
     },
     {
       "id": "id.tech",
@@ -619,6 +619,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-20",
+      "up": true,
+      "score": 48
+    },
     {
       "d": "2026-12-19",
       "up": true,
@@ -1060,5 +1065,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

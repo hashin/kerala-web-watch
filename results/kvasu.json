@@ -37,11 +37,11 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-18T01:12:02.628Z",
-    "run": "1797556266564",
+    "at": "2026-12-20T00:15:12.857Z",
+    "run": "1797725668621",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 21,
+      "performance": 31,
       "accessibility": 77,
       "best_practices": 96,
       "seo": 75
@@ -54,31 +54,30 @@
     },
     "crawl": {
       "pages": 30,
-      "pdfs": 4,
+      "pdfs": 3,
       "broken": 0
     },
     "tech": {
       "cms": null,
-      "server": null,
+      "server": "Apache",
       "jquery": null
     },
     "checks": [
       {
         "id": "avail.dns",
-        "r": "fail",
-        "ev": "kvasu.ac.in did not resolve"
+        "r": "pass"
       },
       {
         "id": "avail.connect",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "avail.status",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "avail.redirect_offsite",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "avail.parked",
@@ -98,7 +97,7 @@
       },
       {
         "id": "avail.ttfb",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "avail.geo_blocked",
@@ -110,23 +109,23 @@
       },
       {
         "id": "sec.https",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "sec.http_redirect",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "sec.cert_valid",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "sec.cert_expiry",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "sec.tls_version",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "sec.hsts",
@@ -134,7 +133,8 @@
       },
       {
         "id": "sec.mixed_content",
-        "r": "na"
+        "r": "fail",
+        "ev": "href=\"http://103.10.168.76/KSSSPLVE\""
       },
       {
         "id": "sec.csp",
@@ -223,12 +223,12 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "21/100"
+        "ev": "31/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "46829.772000000004ms"
+        "ev": "45634.596ms"
       },
       {
         "id": "perf.cls",
@@ -462,13 +462,21 @@
       }
     ]
   },
-  "score": null,
-  "status": "down",
+  "score": {
+    "overall": 51,
+    "security": 52,
+    "accessibility": 42,
+    "content": 42,
+    "gigw": 26,
+    "performance": 76,
+    "identity": 96
+  },
+  "status": "needs-work",
   "issues": [
     {
-      "id": "avail.dns",
-      "sev": "C",
-      "ev": "kvasu.ac.in did not resolve"
+      "id": "sec.mixed_content",
+      "sev": "H",
+      "ev": "href=\"http://103.10.168.76/KSSSPLVE\""
     },
     {
       "id": "sec.vuln_js",
@@ -533,7 +541,7 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "46829.772000000004ms"
+      "ev": "45634.596ms"
     },
     {
       "id": "perf.weight",
@@ -609,6 +617,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-20",
+      "up": true,
+      "score": 51
+    },
     {
       "d": "2026-12-19",
       "up": false,
@@ -1050,5 +1063,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

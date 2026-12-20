@@ -37,8 +37,8 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-19T00:57:27.995Z",
-    "run": "1797641795147",
+    "at": "2026-12-20T00:09:50.010Z",
+    "run": "1797725339559",
     "vantage": "gh-us",
     "lighthouse": {
       "performance": 55,
@@ -48,7 +48,7 @@
     },
     "axe": {
       "critical": 2,
-      "serious": 40,
+      "serious": 41,
       "moderate": 2,
       "minor": 0
     },
@@ -176,7 +176,7 @@
       {
         "id": "a11y.axe_serious",
         "r": "fail",
-        "ev": "40 serious violation(s)"
+        "ev": "41 serious violation(s)"
       },
       {
         "id": "a11y.axe_moderate_minor",
@@ -185,7 +185,8 @@
       },
       {
         "id": "a11y.lang",
-        "r": "pass"
+        "r": "fail",
+        "ev": "<html lang=\"en-GB\"> vs. 33% Malayalam content"
       },
       {
         "id": "a11y.alt",
@@ -226,7 +227,7 @@
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "12150.873999999998ms"
+        "ev": "12238.26ms"
       },
       {
         "id": "perf.cls",
@@ -416,7 +417,7 @@
       {
         "id": "id.third_party",
         "r": "warn",
-        "ev": "https://connect.facebook.net/en_US/all.js?hash=526128c297704952060625b95387e890, https://connect.facebook.net/en_US/all.js#xfbml=1&amp;appId=395202813876688, https://www.googletagmanager.com/gtag/js?id=G-D87XBPNB6Z"
+        "ev": "https://connect.facebook.net/en_US/all.js?hash=68b7f8fdd99fa9b174f8774781b3d2ae, https://connect.facebook.net/en_US/all.js#xfbml=1&amp;appId=395202813876688, https://www.googletagmanager.com/gtag/js?id=G-D87XBPNB6Z"
       }
     ],
     "screenshot": {
@@ -464,9 +465,9 @@
     ]
   },
   "score": {
-    "overall": 64,
+    "overall": 59,
     "security": 80,
-    "accessibility": 54,
+    "accessibility": 34,
     "content": 46,
     "gigw": 32,
     "performance": 86,
@@ -485,6 +486,11 @@
       "ev": "2 critical violation(s)"
     },
     {
+      "id": "a11y.lang",
+      "sev": "H",
+      "ev": "<html lang=\"en-GB\"> vs. 33% Malayalam content"
+    },
+    {
       "id": "content.last_updated",
       "sev": "H",
       "ev": "no \"last updated\" date found"
@@ -497,7 +503,7 @@
     {
       "id": "a11y.axe_serious",
       "sev": "M",
-      "ev": "40 serious violation(s)"
+      "ev": "41 serious violation(s)"
     },
     {
       "id": "a11y.contrast",
@@ -528,7 +534,7 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "12150.873999999998ms"
+      "ev": "12238.26ms"
     },
     {
       "id": "a11y.axe_moderate_minor",
@@ -584,10 +590,15 @@
     {
       "id": "id.third_party",
       "sev": "I",
-      "ev": "https://connect.facebook.net/en_US/all.js?hash=526128c297704952060625b95387e890, https://connect.facebook.net/en_US/all.js#xfbml=1&amp;appId=395202813876688, https://www.googletagmanager.com/gtag/js?id=G-D87XBPNB6Z"
+      "ev": "https://connect.facebook.net/en_US/all.js?hash=68b7f8fdd99fa9b174f8774781b3d2ae, https://connect.facebook.net/en_US/all.js#xfbml=1&amp;appId=395202813876688, https://www.googletagmanager.com/gtag/js?id=G-D87XBPNB6Z"
     }
   ],
   "history": [
+    {
+      "d": "2026-12-20",
+      "up": true,
+      "score": 59
+    },
     {
       "d": "2026-12-19",
       "up": true,
@@ -1034,5 +1045,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

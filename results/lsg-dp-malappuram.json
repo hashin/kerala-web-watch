@@ -37,8 +37,8 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-16T09:55:03.237Z",
-    "run": "1797414840484",
+    "at": "2026-12-20T00:16:57.367Z",
+    "run": "1797725712859",
     "vantage": "gh-us",
     "lighthouse": {
       "performance": 65,
@@ -55,7 +55,7 @@
     "crawl": {
       "pages": 30,
       "pdfs": 0,
-      "broken": 4
+      "broken": 6
     },
     "tech": {
       "cms": "Drupal 8",
@@ -227,7 +227,7 @@
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "12867.899000000001ms"
+        "ev": "13597.183000000003ms"
       },
       {
         "id": "perf.cls",
@@ -281,8 +281,8 @@
       },
       {
         "id": "content.broken_links",
-        "r": "warn",
-        "ev": "4/30 crawled link(s) broken (http://lsgkerala.gov.in/ml/lbelection/electdmemberdet/2020/162, http://lsgkerala.gov.in/ml/lbelection/standcommitee/2020/162, https://lsgkerala.gov.in/ml/lbelection/electdmemberpersondet/2020/161/2020016102001, ...)"
+        "r": "fail",
+        "ev": "6/30 crawled link(s) broken (http://lsgkerala.gov.in/ml/lbelection/electdmemberdet/2020/162, http://lsgkerala.gov.in/ml/lbelection/standcommitee/2020/162, https://malappuramdp.lsgkerala.gov.in/ml/node/136, ...)"
       },
       {
         "id": "content.broken_pdfs",
@@ -311,7 +311,7 @@
       {
         "id": "content.console_errors",
         "r": "fail",
-        "ev": "6 console error(s): e.indexOf is not a function"
+        "ev": "4 console error(s): e.indexOf is not a function"
       },
       {
         "id": "gigw.contact",
@@ -461,10 +461,10 @@
     ]
   },
   "score": {
-    "overall": 51,
+    "overall": 50,
     "security": 38,
     "accessibility": 56,
-    "content": 42,
+    "content": 32,
     "gigw": 28,
     "performance": 86,
     "identity": 87
@@ -499,7 +499,7 @@
     {
       "id": "content.broken_links",
       "sev": "H",
-      "ev": "4/30 crawled link(s) broken (http://lsgkerala.gov.in/ml/lbelection/electdmemberdet/2020/162, http://lsgkerala.gov.in/ml/lbelection/standcommitee/2020/162, https://lsgkerala.gov.in/ml/lbelection/electdmemberpersondet/2020/161/2020016102001, ...)"
+      "ev": "6/30 crawled link(s) broken (http://lsgkerala.gov.in/ml/lbelection/electdmemberdet/2020/162, http://lsgkerala.gov.in/ml/lbelection/standcommitee/2020/162, https://malappuramdp.lsgkerala.gov.in/ml/node/136, ...)"
     },
     {
       "id": "sec.hsts",
@@ -534,7 +534,7 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "12867.899000000001ms"
+      "ev": "13597.183000000003ms"
     },
     {
       "id": "id.tech",
@@ -566,7 +566,7 @@
     {
       "id": "content.console_errors",
       "sev": "L",
-      "ev": "6 console error(s): e.indexOf is not a function"
+      "ev": "4 console error(s): e.indexOf is not a function"
     },
     {
       "id": "gigw.feedback",
@@ -616,6 +616,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-20",
+      "up": true,
+      "score": 50
+    },
     {
       "d": "2026-12-19",
       "up": true,
@@ -1057,5 +1062,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

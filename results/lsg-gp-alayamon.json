@@ -35,10 +35,15 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-05T03:22:40.878Z",
-    "run": "1796440917887",
+    "at": "2026-12-20T00:30:47.397Z",
+    "run": "1797726608834",
     "vantage": "gh-us",
-    "lighthouse": null,
+    "lighthouse": {
+      "performance": 60,
+      "accessibility": 89,
+      "best_practices": 78,
+      "seo": 92
+    },
     "axe": {
       "critical": 1,
       "serious": 16,
@@ -211,19 +216,22 @@
       },
       {
         "id": "a11y.lighthouse",
-        "r": "na"
+        "r": "pass",
+        "ev": "89/100"
       },
       {
         "id": "perf.lighthouse",
-        "r": "na"
+        "r": "pass",
+        "ev": "60/100"
       },
       {
         "id": "perf.lcp",
-        "r": "na"
+        "r": "fail",
+        "ev": "9079.845000000001ms"
       },
       {
         "id": "perf.cls",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "perf.weight",
@@ -236,11 +244,11 @@
       },
       {
         "id": "perf.tap_targets",
-        "r": "na"
+        "r": "fail"
       },
       {
         "id": "perf.images",
-        "r": "na"
+        "r": "fail"
       },
       {
         "id": "content.copyright_year",
@@ -476,6 +484,13 @@
         ]
       },
       {
+        "host": "lsgdpr.in",
+        "count": 1,
+        "texts": [
+          "ശരണ്‍ ആപ്പ്"
+        ]
+      },
+      {
         "host": "niyamasabha.org",
         "count": 1,
         "texts": [
@@ -572,9 +587,18 @@
       "sev": "M"
     },
     {
+      "id": "perf.lcp",
+      "sev": "M",
+      "ev": "9079.845000000001ms"
+    },
+    {
       "id": "perf.weight",
       "sev": "M",
       "ev": "5.1MB"
+    },
+    {
+      "id": "perf.tap_targets",
+      "sev": "M"
     },
     {
       "id": "sec.csp",
@@ -628,6 +652,10 @@
       "sev": "L"
     },
     {
+      "id": "perf.images",
+      "sev": "L"
+    },
+    {
       "id": "id.sitemap_xml",
       "sev": "L",
       "ev": "sitemap.xml returned 404"
@@ -638,6 +666,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-20",
+      "up": false,
+      "score": null
+    },
     {
       "d": "2026-12-19",
       "up": false,
@@ -1079,5 +1112,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }
