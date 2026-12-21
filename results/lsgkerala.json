@@ -35,11 +35,11 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-20T00:06:30.329Z",
-    "run": "1797725143680",
+    "at": "2026-12-21T00:44:10.077Z",
+    "run": "1797813798890",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 61,
+      "performance": 53,
       "accessibility": 77,
       "best_practices": 92,
       "seo": 92
@@ -95,7 +95,8 @@
       },
       {
         "id": "avail.ttfb",
-        "r": "pass"
+        "r": "warn",
+        "ev": "4549ms"
       },
       {
         "id": "avail.geo_blocked",
@@ -221,12 +222,12 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "61/100"
+        "ev": "53/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "12476.286ms"
+        "ev": "12192.2545ms"
       },
       {
         "id": "perf.cls",
@@ -310,7 +311,7 @@
       {
         "id": "content.console_errors",
         "r": "fail",
-        "ev": "5 console error(s): e.indexOf is not a function"
+        "ev": "3 console error(s): e.indexOf is not a function"
       },
       {
         "id": "gigw.contact",
@@ -517,6 +518,11 @@
       "ev": "ml-lsgd"
     },
     {
+      "id": "avail.ttfb",
+      "sev": "M",
+      "ev": "4549ms"
+    },
+    {
       "id": "a11y.axe_serious",
       "sev": "M",
       "ev": "51 serious violation(s)"
@@ -554,7 +560,7 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "12476.286ms"
+      "ev": "12192.2545ms"
     },
     {
       "id": "id.tech",
@@ -587,7 +593,7 @@
     {
       "id": "content.console_errors",
       "sev": "L",
-      "ev": "5 console error(s): e.indexOf is not a function"
+      "ev": "3 console error(s): e.indexOf is not a function"
     },
     {
       "id": "gigw.feedback",
@@ -637,6 +643,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-21",
+      "up": true,
+      "score": 54
+    },
     {
       "d": "2026-12-20",
       "up": true,
@@ -1081,12 +1092,7 @@
       "d": "2026-09-23",
       "up": true,
       "score": 51
-    },
-    {
-      "d": "2026-09-22",
-      "up": true,
-      "score": 51
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

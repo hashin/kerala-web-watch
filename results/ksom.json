@@ -35,11 +35,11 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-20T00:28:51.584Z",
-    "run": "1797726489623",
+    "at": "2026-12-21T01:09:46.216Z",
+    "run": "1797815352065",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 74,
+      "performance": 87,
       "accessibility": 100,
       "best_practices": 96,
       "seo": 100
@@ -47,12 +47,12 @@
     "axe": {
       "critical": 0,
       "serious": 0,
-      "moderate": 2,
+      "moderate": 1,
       "minor": 0
     },
     "crawl": {
       "pages": 30,
-      "pdfs": 9,
+      "pdfs": 2,
       "broken": 0
     },
     "tech": {
@@ -127,20 +127,19 @@
       },
       {
         "id": "sec.hsts",
-        "r": "fail"
+        "r": "pass"
       },
       {
         "id": "sec.mixed_content",
-        "r": "fail",
-        "ev": "href=\"http://opac.ksom.res.in/\""
+        "r": "pass"
       },
       {
         "id": "sec.csp",
-        "r": "fail"
+        "r": "pass"
       },
       {
         "id": "sec.xfo",
-        "r": "fail"
+        "r": "pass"
       },
       {
         "id": "sec.xcto",
@@ -177,7 +176,7 @@
       {
         "id": "a11y.axe_moderate_minor",
         "r": "fail",
-        "ev": "2 moderate/minor violation(s)"
+        "ev": "1 moderate/minor violation(s)"
       },
       {
         "id": "a11y.lang",
@@ -215,12 +214,11 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "74/100"
+        "ev": "87/100"
       },
       {
         "id": "perf.lcp",
-        "r": "fail",
-        "ev": "5308.7995ms"
+        "r": "pass"
       },
       {
         "id": "perf.cls",
@@ -228,8 +226,7 @@
       },
       {
         "id": "perf.weight",
-        "r": "fail",
-        "ev": "9.8MB"
+        "r": "pass"
       },
       {
         "id": "perf.viewport",
@@ -262,8 +259,7 @@
       },
       {
         "id": "content.legacy_font",
-        "r": "fail",
-        "ev": "ml-chtml"
+        "r": "pass"
       },
       {
         "id": "content.obsolete_tech",
@@ -419,17 +415,9 @@
     "outlinks": [
       {
         "host": "google.com",
-        "count": 2,
-        "texts": [
-          "Webmail",
-          "https://meet.google.com/rex-kijc-crh"
-        ]
-      },
-      {
-        "host": "puchd.ac.in",
         "count": 1,
         "texts": [
-          "NBHM’s application portal"
+          "Webmail"
         ]
       },
       {
@@ -440,38 +428,20 @@
     ]
   },
   "score": {
-    "overall": 71,
-    "security": 56,
+    "overall": 87,
+    "security": 100,
     "accessibility": 96,
-    "content": 60,
+    "content": 80,
     "gigw": 42,
-    "performance": 76,
+    "performance": 96,
     "identity": 96
   },
-  "status": "needs-work",
+  "status": "healthy",
   "issues": [
-    {
-      "id": "sec.mixed_content",
-      "sev": "H",
-      "ev": "href=\"http://opac.ksom.res.in/\""
-    },
     {
       "id": "content.last_updated",
       "sev": "H",
       "ev": "no \"last updated\" date found"
-    },
-    {
-      "id": "content.legacy_font",
-      "sev": "H",
-      "ev": "ml-chtml"
-    },
-    {
-      "id": "sec.hsts",
-      "sev": "M"
-    },
-    {
-      "id": "sec.xfo",
-      "sev": "M"
     },
     {
       "id": "gigw.accessibility_statement",
@@ -486,23 +456,9 @@
       "sev": "M"
     },
     {
-      "id": "perf.lcp",
-      "sev": "M",
-      "ev": "5308.7995ms"
-    },
-    {
-      "id": "perf.weight",
-      "sev": "M",
-      "ev": "9.8MB"
-    },
-    {
-      "id": "sec.csp",
-      "sev": "L"
-    },
-    {
       "id": "a11y.axe_moderate_minor",
       "sev": "L",
-      "ev": "2 moderate/minor violation(s)"
+      "ev": "1 moderate/minor violation(s)"
     },
     {
       "id": "gigw.feedback",
@@ -551,6 +507,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-21",
+      "up": true,
+      "score": 87
+    },
     {
       "d": "2026-12-20",
       "up": true,
@@ -995,12 +956,7 @@
       "d": "2026-09-22",
       "up": true,
       "score": null
-    },
-    {
-      "d": "2026-09-21",
-      "up": true,
-      "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

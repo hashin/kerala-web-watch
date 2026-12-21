@@ -35,10 +35,15 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-20T00:32:30.674Z",
-    "run": "1797726612754",
+    "at": "2026-12-21T01:04:28.565Z",
+    "run": "1797814952271",
     "vantage": "gh-us",
-    "lighthouse": null,
+    "lighthouse": {
+      "performance": 27,
+      "accessibility": 74,
+      "best_practices": 88,
+      "seo": 82
+    },
     "axe": {
       "critical": 18,
       "serious": 14,
@@ -91,7 +96,7 @@
       {
         "id": "avail.ttfb",
         "r": "warn",
-        "ev": "4777ms"
+        "ev": "4395ms"
       },
       {
         "id": "avail.geo_blocked",
@@ -212,19 +217,22 @@
       },
       {
         "id": "a11y.lighthouse",
-        "r": "na"
+        "r": "pass",
+        "ev": "74/100"
       },
       {
         "id": "perf.lighthouse",
-        "r": "na"
+        "r": "pass",
+        "ev": "27/100"
       },
       {
         "id": "perf.lcp",
-        "r": "na"
+        "r": "fail",
+        "ev": "14817.10229753046ms"
       },
       {
         "id": "perf.cls",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "perf.weight",
@@ -237,11 +245,11 @@
       },
       {
         "id": "perf.tap_targets",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "perf.images",
-        "r": "na"
+        "r": "fail"
       },
       {
         "id": "content.copyright_year",
@@ -481,12 +489,12 @@
     ]
   },
   "score": {
-    "overall": 62,
+    "overall": 61,
     "security": 60,
     "accessibility": 40,
     "content": 46,
     "gigw": 78,
-    "performance": 95,
+    "performance": 81,
     "identity": 92
   },
   "status": "needs-work",
@@ -524,7 +532,7 @@
     {
       "id": "avail.ttfb",
       "sev": "M",
-      "ev": "4777ms"
+      "ev": "4395ms"
     },
     {
       "id": "a11y.axe_serious",
@@ -544,6 +552,11 @@
     {
       "id": "gigw.last_updated",
       "sev": "M"
+    },
+    {
+      "id": "perf.lcp",
+      "sev": "M",
+      "ev": "14817.10229753046ms"
     },
     {
       "id": "perf.weight",
@@ -583,6 +596,10 @@
       "sev": "L"
     },
     {
+      "id": "perf.images",
+      "sev": "L"
+    },
+    {
       "id": "id.robots",
       "sev": "L",
       "ev": "robots.txt returned 404"
@@ -598,6 +615,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-21",
+      "up": true,
+      "score": 61
+    },
     {
       "d": "2026-12-20",
       "up": true,
@@ -1042,12 +1064,7 @@
       "d": "2026-09-22",
       "up": true,
       "score": 62
-    },
-    {
-      "d": "2026-09-21",
-      "up": true,
-      "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }
