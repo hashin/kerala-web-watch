@@ -37,11 +37,11 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-12T11:47:50.662Z",
-    "run": "1797076032247",
+    "at": "2026-12-22T03:10:52.469Z",
+    "run": "1797909013193",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 60,
+      "performance": 58,
       "accessibility": 82,
       "best_practices": 100,
       "seo": 85
@@ -55,7 +55,7 @@
     "crawl": {
       "pages": 30,
       "pdfs": 0,
-      "broken": 0
+      "broken": 1
     },
     "tech": {
       "cms": "Drupal 11",
@@ -221,12 +221,12 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "60/100"
+        "ev": "58/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "24571.8615ms"
+        "ev": "24830.846500000007ms"
       },
       {
         "id": "perf.cls",
@@ -281,7 +281,8 @@
       },
       {
         "id": "content.broken_links",
-        "r": "pass"
+        "r": "warn",
+        "ev": "1/30 crawled link(s) broken (https://kottakkalmunicipality.lsgkerala.gov.in/ml/en/user/user/password)"
       },
       {
         "id": "content.broken_pdfs",
@@ -537,10 +538,10 @@
     ]
   },
   "score": {
-    "overall": 69,
+    "overall": 67,
     "security": 76,
     "accessibility": 70,
-    "content": 56,
+    "content": 46,
     "gigw": 40,
     "performance": 81,
     "identity": 96
@@ -561,6 +562,11 @@
       "id": "content.legacy_font",
       "sev": "H",
       "ev": "ml-user"
+    },
+    {
+      "id": "content.broken_links",
+      "sev": "H",
+      "ev": "1/30 crawled link(s) broken (https://kottakkalmunicipality.lsgkerala.gov.in/ml/en/user/user/password)"
     },
     {
       "id": "a11y.axe_serious",
@@ -591,7 +597,7 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "24571.8615ms"
+      "ev": "24830.846500000007ms"
     },
     {
       "id": "perf.weight",
@@ -652,6 +658,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-22",
+      "up": true,
+      "score": 67
+    },
     {
       "d": "2026-12-21",
       "up": true,
@@ -1096,12 +1107,7 @@
       "d": "2026-09-22",
       "up": true,
       "score": null
-    },
-    {
-      "d": "2026-09-21",
-      "up": true,
-      "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

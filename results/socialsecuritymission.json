@@ -35,13 +35,13 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-20T00:22:30.139Z",
-    "run": "1797726091759",
+    "at": "2026-12-22T03:20:34.333Z",
+    "run": "1797909574632",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 31,
+      "performance": 32,
       "accessibility": 83,
-      "best_practices": 73,
+      "best_practices": 69,
       "seo": 54
     },
     "axe": {
@@ -95,7 +95,8 @@
       },
       {
         "id": "avail.ttfb",
-        "r": "pass"
+        "r": "warn",
+        "ev": "4778ms"
       },
       {
         "id": "avail.geo_blocked",
@@ -221,17 +222,17 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "31/100"
+        "ev": "32/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "11740.572000000002ms"
+        "ev": "12936.430499999993ms"
       },
       {
         "id": "perf.cls",
         "r": "fail",
-        "ev": "0.90"
+        "ev": "0.75"
       },
       {
         "id": "perf.weight",
@@ -310,7 +311,8 @@
       },
       {
         "id": "content.console_errors",
-        "r": "pass"
+        "r": "fail",
+        "ev": "1 console error(s): Creating a worker from 'blob:https://socialsecuritymission.gov.in/d377c9d1-b50f-462d-b590-e58a6ca0ee98' violates the following Content Security Policy directive: \"child-src 'self' https://www.google.com https://maps.google.com https://www.youtube.com https://www.youtube-nocookie.com\". Note that 'worker-src' was not explicitly set, so 'child-src' is used as a fallback. The action has been blocked."
       },
       {
         "id": "gigw.contact",
@@ -468,10 +470,10 @@
     ]
   },
   "score": {
-    "overall": 57,
+    "overall": 56,
     "security": 72,
     "accessibility": 40,
-    "content": 56,
+    "content": 52,
     "gigw": 26,
     "performance": 67,
     "identity": 100
@@ -497,6 +499,11 @@
       "id": "content.legacy_font",
       "sev": "H",
       "ev": "ml-IN"
+    },
+    {
+      "id": "avail.ttfb",
+      "sev": "M",
+      "ev": "4778ms"
     },
     {
       "id": "a11y.axe_serious",
@@ -536,7 +543,7 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "11740.572000000002ms"
+      "ev": "12936.430499999993ms"
     },
     {
       "id": "perf.weight",
@@ -575,6 +582,11 @@
       "sev": "L"
     },
     {
+      "id": "content.console_errors",
+      "sev": "L",
+      "ev": "1 console error(s): Creating a worker from 'blob:https://socialsecuritymission.gov.in/d377c9d1-b50f-462d-b590-e58a6ca0ee98' violates the following Content Security Policy directive: \"child-src 'self' https://www.google.com https://maps.google.com https://www.youtube.com https://www.youtube-nocookie.com\". Note that 'worker-src' was not explicitly set, so 'child-src' is used as a fallback. The action has been blocked."
+    },
+    {
       "id": "gigw.feedback",
       "sev": "L"
     },
@@ -601,7 +613,7 @@
     {
       "id": "perf.cls",
       "sev": "L",
-      "ev": "0.90"
+      "ev": "0.75"
     },
     {
       "id": "perf.images",
@@ -613,6 +625,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-22",
+      "up": true,
+      "score": 56
+    },
     {
       "d": "2026-12-21",
       "up": true,
@@ -1057,12 +1074,7 @@
       "d": "2026-09-24",
       "up": false,
       "score": null
-    },
-    {
-      "d": "2026-09-23",
-      "up": false,
-      "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

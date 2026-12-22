@@ -37,11 +37,11 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-12T11:54:10.573Z",
-    "run": "1797076405169",
+    "at": "2026-12-22T03:16:44.298Z",
+    "run": "1797909358369",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 60,
+      "performance": 55,
       "accessibility": 88,
       "best_practices": 100,
       "seo": 85
@@ -55,7 +55,7 @@
     "crawl": {
       "pages": 30,
       "pdfs": 0,
-      "broken": 1
+      "broken": 0
     },
     "tech": {
       "cms": "Drupal 11",
@@ -221,12 +221,12 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "60/100"
+        "ev": "55/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "37464.85449999999ms"
+        "ev": "58149.43600000002ms"
       },
       {
         "id": "perf.cls",
@@ -281,8 +281,7 @@
       },
       {
         "id": "content.broken_links",
-        "r": "warn",
-        "ev": "1/30 crawled link(s) broken (https://paravurmunicipality.lsgkerala.gov.in/ml/en/members-list)"
+        "r": "pass"
       },
       {
         "id": "content.broken_pdfs",
@@ -552,10 +551,10 @@
     ]
   },
   "score": {
-    "overall": 64,
+    "overall": 65,
     "security": 76,
     "accessibility": 70,
-    "content": 46,
+    "content": 56,
     "gigw": 20,
     "performance": 76,
     "identity": 96
@@ -576,11 +575,6 @@
       "id": "content.legacy_font",
       "sev": "H",
       "ev": "ml-user"
-    },
-    {
-      "id": "content.broken_links",
-      "sev": "H",
-      "ev": "1/30 crawled link(s) broken (https://paravurmunicipality.lsgkerala.gov.in/ml/en/members-list)"
     },
     {
       "id": "gigw.rti",
@@ -615,7 +609,7 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "37464.85449999999ms"
+      "ev": "58149.43600000002ms"
     },
     {
       "id": "perf.weight",
@@ -676,6 +670,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-22",
+      "up": true,
+      "score": 65
+    },
     {
       "d": "2026-12-21",
       "up": true,
@@ -1120,12 +1119,7 @@
       "d": "2026-09-22",
       "up": true,
       "score": null
-    },
-    {
-      "d": "2026-09-21",
-      "up": true,
-      "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

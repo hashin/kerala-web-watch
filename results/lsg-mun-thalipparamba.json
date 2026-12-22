@@ -37,8 +37,8 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-12T11:52:25.109Z",
-    "run": "1797076306557",
+    "at": "2026-12-22T03:15:35.576Z",
+    "run": "1797909295784",
     "vantage": "gh-us",
     "lighthouse": {
       "performance": 59,
@@ -55,7 +55,7 @@
     "crawl": {
       "pages": 30,
       "pdfs": 0,
-      "broken": 0
+      "broken": 1
     },
     "tech": {
       "cms": "Drupal 11",
@@ -226,7 +226,7 @@
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "9977.258000000003ms"
+        "ev": "31546.128999999994ms"
       },
       {
         "id": "perf.cls",
@@ -281,7 +281,8 @@
       },
       {
         "id": "content.broken_links",
-        "r": "pass"
+        "r": "warn",
+        "ev": "1/30 crawled link(s) broken (https://taliparambamunicipality.lsgkerala.gov.in/ml/en/node/96)"
       },
       {
         "id": "content.broken_pdfs",
@@ -551,10 +552,10 @@
     ]
   },
   "score": {
-    "overall": 69,
+    "overall": 67,
     "security": 76,
     "accessibility": 70,
-    "content": 56,
+    "content": 46,
     "gigw": 40,
     "performance": 81,
     "identity": 96
@@ -575,6 +576,11 @@
       "id": "content.legacy_font",
       "sev": "H",
       "ev": "ml-user"
+    },
+    {
+      "id": "content.broken_links",
+      "sev": "H",
+      "ev": "1/30 crawled link(s) broken (https://taliparambamunicipality.lsgkerala.gov.in/ml/en/node/96)"
     },
     {
       "id": "a11y.axe_serious",
@@ -605,7 +611,7 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "9977.258000000003ms"
+      "ev": "31546.128999999994ms"
     },
     {
       "id": "perf.weight",
@@ -666,6 +672,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-22",
+      "up": true,
+      "score": 67
+    },
     {
       "d": "2026-12-21",
       "up": true,
@@ -1110,12 +1121,7 @@
       "d": "2026-09-22",
       "up": true,
       "score": null
-    },
-    {
-      "d": "2026-09-21",
-      "up": true,
-      "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

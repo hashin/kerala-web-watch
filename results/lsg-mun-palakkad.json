@@ -37,11 +37,11 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-12T11:50:09.010Z",
-    "run": "1797076161728",
+    "at": "2026-12-22T03:13:46.077Z",
+    "run": "1797909177042",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 63,
+      "performance": 60,
       "accessibility": 82,
       "best_practices": 100,
       "seo": 85
@@ -55,7 +55,7 @@
     "crawl": {
       "pages": 30,
       "pdfs": 3,
-      "broken": 1
+      "broken": 0
     },
     "tech": {
       "cms": "Drupal 11",
@@ -221,12 +221,12 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "63/100"
+        "ev": "60/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "12414.278999999999ms"
+        "ev": "22293.088000000003ms"
       },
       {
         "id": "perf.cls",
@@ -235,7 +235,7 @@
       {
         "id": "perf.weight",
         "r": "warn",
-        "ev": "4.4MB"
+        "ev": "5.9MB"
       },
       {
         "id": "perf.viewport",
@@ -281,8 +281,7 @@
       },
       {
         "id": "content.broken_links",
-        "r": "warn",
-        "ev": "1/30 crawled link(s) broken (https://palakkadmunicipality.lsgkerala.gov.in/ml/en/user/user/password)"
+        "r": "pass"
       },
       {
         "id": "content.broken_pdfs",
@@ -482,6 +481,13 @@
         ]
       },
       {
+        "host": "lsgdpr.in",
+        "count": 1,
+        "texts": [
+          "Saran App"
+        ]
+      },
+      {
         "host": "wa.me",
         "count": 3,
         "texts": []
@@ -571,10 +577,10 @@
     ]
   },
   "score": {
-    "overall": 67,
+    "overall": 68,
     "security": 76,
     "accessibility": 70,
-    "content": 46,
+    "content": 56,
     "gigw": 36,
     "performance": 81,
     "identity": 96
@@ -595,11 +601,6 @@
       "id": "content.legacy_font",
       "sev": "H",
       "ev": "ml-user"
-    },
-    {
-      "id": "content.broken_links",
-      "sev": "H",
-      "ev": "1/30 crawled link(s) broken (https://palakkadmunicipality.lsgkerala.gov.in/ml/en/user/user/password)"
     },
     {
       "id": "a11y.axe_serious",
@@ -630,12 +631,12 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "12414.278999999999ms"
+      "ev": "22293.088000000003ms"
     },
     {
       "id": "perf.weight",
       "sev": "M",
-      "ev": "4.4MB"
+      "ev": "5.9MB"
     },
     {
       "id": "sec.csp",
@@ -695,6 +696,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-22",
+      "up": true,
+      "score": 68
+    },
     {
       "d": "2026-12-21",
       "up": true,
@@ -1139,12 +1145,7 @@
       "d": "2026-09-22",
       "up": true,
       "score": null
-    },
-    {
-      "d": "2026-09-21",
-      "up": true,
-      "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

@@ -35,10 +35,15 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-12T11:30:48.227Z",
-    "run": "1797074976777",
+    "at": "2026-12-22T02:56:54.075Z",
+    "run": "1797908155066",
     "vantage": "gh-us",
-    "lighthouse": null,
+    "lighthouse": {
+      "performance": 32,
+      "accessibility": 98,
+      "best_practices": 69,
+      "seo": 83
+    },
     "axe": {
       "critical": 0,
       "serious": 2,
@@ -91,8 +96,7 @@
       },
       {
         "id": "avail.ttfb",
-        "r": "warn",
-        "ev": "3380ms"
+        "r": "pass"
       },
       {
         "id": "avail.geo_blocked",
@@ -209,19 +213,23 @@
       },
       {
         "id": "a11y.lighthouse",
-        "r": "na"
+        "r": "pass",
+        "ev": "98/100"
       },
       {
         "id": "perf.lighthouse",
-        "r": "na"
+        "r": "pass",
+        "ev": "32/100"
       },
       {
         "id": "perf.lcp",
-        "r": "na"
+        "r": "fail",
+        "ev": "12396.733000000002ms"
       },
       {
         "id": "perf.cls",
-        "r": "na"
+        "r": "fail",
+        "ev": "0.64"
       },
       {
         "id": "perf.weight",
@@ -234,11 +242,11 @@
       },
       {
         "id": "perf.tap_targets",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "perf.images",
-        "r": "na"
+        "r": "fail"
       },
       {
         "id": "content.copyright_year",
@@ -278,7 +286,7 @@
       {
         "id": "content.broken_pdfs",
         "r": "fail",
-        "ev": "6 linked PDF(s) 404: https://www.keralapsc.gov.in/index.php/sites/default/files/inline-files/authorised-signatory-1.pdf, https://www.keralapsc.gov.in/sites/default/files/inline-files/inter-812-895-25.pdf, https://www.keralapsc.gov.in/sites/default/files/inline-files/scrolling-date%20change.pdf, https://www.keralapsc.gov.in/sites/default/files/inline-files/FORM%20OF%20MEDICAL%20CERTIFICATE%20-WOMAN%20%20CIVIL%20EXCISE%20OFFICER%20%28TRAINEE%29.pdf, https://www.keralapsc.gov.in/sites/default/files/inline-files/FORM%20OF%20MEDICAL%20CERTIFICATE%20-%20CIVIL%20EXCISE%20OFFICER%20%28TRAINEE%29_0.pdf, https://www.keralapsc.gov.in/sites/default/files/inline-files/ariyippu-97-26.pdf"
+        "ev": "6 linked PDF(s) 404: https://www.keralapsc.gov.in/sites/default/files/inline-files/authorised-signatory-1.pdf, https://www.keralapsc.gov.in/sites/default/files/inline-files/inter-812-895-25.pdf, https://www.keralapsc.gov.in/sites/default/files/inline-files/scrolling-date%20change.pdf, https://www.keralapsc.gov.in/sites/default/files/inline-files/FORM%20OF%20MEDICAL%20CERTIFICATE%20-WOMAN%20%20CIVIL%20EXCISE%20OFFICER%20%28TRAINEE%29.pdf, https://www.keralapsc.gov.in/sites/default/files/inline-files/FORM%20OF%20MEDICAL%20CERTIFICATE%20-%20CIVIL%20EXCISE%20OFFICER%20%28TRAINEE%29_0.pdf, https://www.keralapsc.gov.in/sites/default/files/inline-files/ariyippu-97-26.pdf"
       },
       {
         "id": "content.broken_images",
@@ -304,7 +312,7 @@
       {
         "id": "content.console_errors",
         "r": "fail",
-        "ev": "9 console error(s): Mixed Content: The page at 'https://www.keralapsc.gov.in/' was loaded over HTTPS, but requested an insecure stylesheet 'http://www.keralapsc.gov.in/themes/gavias_tico/css/custom.css'. This request has been blocked; the content must be served over HTTPS."
+        "ev": "11 console error(s): Mixed Content: The page at 'https://www.keralapsc.gov.in/' was loaded over HTTPS, but requested an insecure stylesheet 'http://www.keralapsc.gov.in/themes/gavias_tico/css/custom.css'. This request has been blocked; the content must be served over HTTPS."
       },
       {
         "id": "gigw.contact",
@@ -380,7 +388,7 @@
       },
       {
         "id": "id.www_consistency",
-        "r": "na"
+        "r": "fail"
       },
       {
         "id": "id.robots",
@@ -489,11 +497,6 @@
       "sev": "H"
     },
     {
-      "id": "avail.ttfb",
-      "sev": "M",
-      "ev": "3380ms"
-    },
-    {
       "id": "sec.hsts",
       "sev": "M"
     },
@@ -505,7 +508,7 @@
     {
       "id": "content.broken_pdfs",
       "sev": "M",
-      "ev": "6 linked PDF(s) 404: https://www.keralapsc.gov.in/index.php/sites/default/files/inline-files/authorised-signatory-1.pdf, https://www.keralapsc.gov.in/sites/default/files/inline-files/inter-812-895-25.pdf, https://www.keralapsc.gov.in/sites/default/files/inline-files/scrolling-date%20change.pdf, https://www.keralapsc.gov.in/sites/default/files/inline-files/FORM%20OF%20MEDICAL%20CERTIFICATE%20-WOMAN%20%20CIVIL%20EXCISE%20OFFICER%20%28TRAINEE%29.pdf, https://www.keralapsc.gov.in/sites/default/files/inline-files/FORM%20OF%20MEDICAL%20CERTIFICATE%20-%20CIVIL%20EXCISE%20OFFICER%20%28TRAINEE%29_0.pdf, https://www.keralapsc.gov.in/sites/default/files/inline-files/ariyippu-97-26.pdf"
+      "ev": "6 linked PDF(s) 404: https://www.keralapsc.gov.in/sites/default/files/inline-files/authorised-signatory-1.pdf, https://www.keralapsc.gov.in/sites/default/files/inline-files/inter-812-895-25.pdf, https://www.keralapsc.gov.in/sites/default/files/inline-files/scrolling-date%20change.pdf, https://www.keralapsc.gov.in/sites/default/files/inline-files/FORM%20OF%20MEDICAL%20CERTIFICATE%20-WOMAN%20%20CIVIL%20EXCISE%20OFFICER%20%28TRAINEE%29.pdf, https://www.keralapsc.gov.in/sites/default/files/inline-files/FORM%20OF%20MEDICAL%20CERTIFICATE%20-%20CIVIL%20EXCISE%20OFFICER%20%28TRAINEE%29_0.pdf, https://www.keralapsc.gov.in/sites/default/files/inline-files/ariyippu-97-26.pdf"
     },
     {
       "id": "gigw.ownership",
@@ -514,6 +517,11 @@
     {
       "id": "gigw.last_updated",
       "sev": "M"
+    },
+    {
+      "id": "perf.lcp",
+      "sev": "M",
+      "ev": "12396.733000000002ms"
     },
     {
       "id": "perf.weight",
@@ -555,7 +563,7 @@
     {
       "id": "content.console_errors",
       "sev": "L",
-      "ev": "9 console error(s): Mixed Content: The page at 'https://www.keralapsc.gov.in/' was loaded over HTTPS, but requested an insecure stylesheet 'http://www.keralapsc.gov.in/themes/gavias_tico/css/custom.css'. This request has been blocked; the content must be served over HTTPS."
+      "ev": "11 console error(s): Mixed Content: The page at 'https://www.keralapsc.gov.in/' was loaded over HTTPS, but requested an insecure stylesheet 'http://www.keralapsc.gov.in/themes/gavias_tico/css/custom.css'. This request has been blocked; the content must be served over HTTPS."
     },
     {
       "id": "gigw.feedback",
@@ -567,6 +575,19 @@
     },
     {
       "id": "gigw.search",
+      "sev": "L"
+    },
+    {
+      "id": "perf.cls",
+      "sev": "L",
+      "ev": "0.64"
+    },
+    {
+      "id": "perf.images",
+      "sev": "L"
+    },
+    {
+      "id": "id.www_consistency",
       "sev": "L"
     },
     {
@@ -590,6 +611,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-22",
+      "up": false,
+      "score": null
+    },
     {
       "d": "2026-12-21",
       "up": false,
@@ -1034,12 +1060,7 @@
       "d": "2026-09-22",
       "up": false,
       "score": null
-    },
-    {
-      "d": "2026-09-21",
-      "up": false,
-      "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

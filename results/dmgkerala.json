@@ -35,13 +35,13 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-11T11:28:09.627Z",
-    "run": "1796988432622",
+    "at": "2026-12-22T03:23:20.459Z",
+    "run": "1797909754007",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 47,
+      "performance": 63,
       "accessibility": 86,
-      "best_practices": 92,
+      "best_practices": 88,
       "seo": 67
     },
     "axe": {
@@ -136,7 +136,7 @@
       },
       {
         "id": "sec.csp",
-        "r": "fail"
+        "r": "pass"
       },
       {
         "id": "sec.xfo",
@@ -219,12 +219,12 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "47/100"
+        "ev": "63/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "6455.5125ms"
+        "ev": "5857.305ms"
       },
       {
         "id": "perf.cls",
@@ -309,7 +309,7 @@
       {
         "id": "content.console_errors",
         "r": "fail",
-        "ev": "1 console error(s): Cannot read properties of undefined (reading 'split')"
+        "ev": "2 console error(s): Creating a worker from 'blob:https://dmg.kerala.gov.in/88156e13-043a-4e98-be94-8012b34aedc0' violates the following Content Security Policy directive: \"child-src 'self' https://www.google.com https://maps.google.com https://www.youtube.com https://www.youtube-nocookie.com\". Note that 'worker-src' was not explicitly set, so 'child-src' is used as a fallback. The action has been blocked."
       },
       {
         "id": "gigw.contact",
@@ -434,8 +434,8 @@
     ]
   },
   "score": {
-    "overall": 46,
-    "security": 28,
+    "overall": 47,
+    "security": 32,
     "accessibility": 60,
     "content": 42,
     "gigw": 6,
@@ -513,7 +513,7 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "6455.5125ms"
+      "ev": "5857.305ms"
     },
     {
       "id": "perf.weight",
@@ -523,10 +523,6 @@
     {
       "id": "perf.tap_targets",
       "sev": "M"
-    },
-    {
-      "id": "sec.csp",
-      "sev": "L"
     },
     {
       "id": "sec.xcto",
@@ -558,7 +554,7 @@
     {
       "id": "content.console_errors",
       "sev": "L",
-      "ev": "1 console error(s): Cannot read properties of undefined (reading 'split')"
+      "ev": "2 console error(s): Creating a worker from 'blob:https://dmg.kerala.gov.in/88156e13-043a-4e98-be94-8012b34aedc0' violates the following Content Security Policy directive: \"child-src 'self' https://www.google.com https://maps.google.com https://www.youtube.com https://www.youtube-nocookie.com\". Note that 'worker-src' was not explicitly set, so 'child-src' is used as a fallback. The action has been blocked."
     },
     {
       "id": "gigw.terms",
@@ -599,6 +595,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-22",
+      "up": true,
+      "score": 47
+    },
     {
       "d": "2026-12-21",
       "up": true,
@@ -1043,12 +1044,7 @@
       "d": "2026-09-24",
       "up": false,
       "score": null
-    },
-    {
-      "d": "2026-09-23",
-      "up": true,
-      "score": 50
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

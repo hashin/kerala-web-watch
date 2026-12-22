@@ -37,8 +37,8 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-12T11:57:22.262Z",
-    "run": "1797076569874",
+    "at": "2026-12-22T03:19:34.180Z",
+    "run": "1797909523412",
     "vantage": "gh-us",
     "lighthouse": {
       "performance": 62,
@@ -54,8 +54,8 @@
     },
     "crawl": {
       "pages": 30,
-      "pdfs": 0,
-      "broken": 4
+      "pdfs": 1,
+      "broken": 3
     },
     "tech": {
       "cms": "Drupal 11",
@@ -226,7 +226,7 @@
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "7279.445ms"
+        "ev": "7318.87ms"
       },
       {
         "id": "perf.cls",
@@ -282,11 +282,12 @@
       {
         "id": "content.broken_links",
         "r": "warn",
-        "ev": "4/30 crawled link(s) broken (https://valancherymunicipality.lsgkerala.gov.in/ml/sitemap.xml, https://lsgkerala.gov.in/en/lbelection/electdistrict/2020/3, https://nedumangad.lsgkerala.gov.in/node/87, ...)"
+        "ev": "2/30 crawled link(s) broken (https://lsgkerala.gov.in/en/lbelection/electdistrict/2020/3, https://nedumangad.lsgkerala.gov.in/node/87)"
       },
       {
         "id": "content.broken_pdfs",
-        "r": "pass"
+        "r": "fail",
+        "ev": "1 linked PDF(s) 404: https://valancherymunicipality.lsgkerala.gov.in/ml/sites/valancherymunicipality.lsgkerala.gov.in/files/SCHEDULES%20OF%20INCOME%20AND%20EXPENDITURE%20STATEMENT_2.pdf"
       },
       {
         "id": "content.broken_images",
@@ -536,10 +537,10 @@
     ]
   },
   "score": {
-    "overall": 63,
+    "overall": 62,
     "security": 76,
     "accessibility": 70,
-    "content": 46,
+    "content": 36,
     "gigw": 16,
     "performance": 76,
     "identity": 96
@@ -564,7 +565,7 @@
     {
       "id": "content.broken_links",
       "sev": "H",
-      "ev": "4/30 crawled link(s) broken (https://valancherymunicipality.lsgkerala.gov.in/ml/sitemap.xml, https://lsgkerala.gov.in/en/lbelection/electdistrict/2020/3, https://nedumangad.lsgkerala.gov.in/node/87, ...)"
+      "ev": "2/30 crawled link(s) broken (https://lsgkerala.gov.in/en/lbelection/electdistrict/2020/3, https://nedumangad.lsgkerala.gov.in/node/87)"
     },
     {
       "id": "gigw.rti",
@@ -579,6 +580,11 @@
       "id": "a11y.contrast",
       "sev": "M",
       "ev": "3 low-contrast element(s)"
+    },
+    {
+      "id": "content.broken_pdfs",
+      "sev": "M",
+      "ev": "1 linked PDF(s) 404: https://valancherymunicipality.lsgkerala.gov.in/ml/sites/valancherymunicipality.lsgkerala.gov.in/files/SCHEDULES%20OF%20INCOME%20AND%20EXPENDITURE%20STATEMENT_2.pdf"
     },
     {
       "id": "gigw.sitemap",
@@ -599,7 +605,7 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "7279.445ms"
+      "ev": "7318.87ms"
     },
     {
       "id": "perf.weight",
@@ -664,6 +670,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-22",
+      "up": true,
+      "score": 62
+    },
     {
       "d": "2026-12-21",
       "up": true,
@@ -1108,12 +1119,7 @@
       "d": "2026-09-22",
       "up": true,
       "score": null
-    },
-    {
-      "d": "2026-09-21",
-      "up": true,
-      "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

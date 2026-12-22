@@ -35,11 +35,11 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-20T00:09:18.297Z",
-    "run": "1797725309987",
+    "at": "2026-12-22T03:03:09.778Z",
+    "run": "1797908546516",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 39,
+      "performance": 66,
       "accessibility": 87,
       "best_practices": 69,
       "seo": 69
@@ -120,7 +120,7 @@
       {
         "id": "sec.cert_expiry",
         "r": "warn",
-        "ev": "25 days left"
+        "ev": "23 days left"
       },
       {
         "id": "sec.tls_version",
@@ -221,17 +221,15 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "39/100"
+        "ev": "66/100"
       },
       {
         "id": "perf.lcp",
-        "r": "fail",
-        "ev": "9724.7925ms"
+        "r": "pass"
       },
       {
         "id": "perf.cls",
-        "r": "fail",
-        "ev": "0.51"
+        "r": "pass"
       },
       {
         "id": "perf.weight",
@@ -498,12 +496,12 @@
     ]
   },
   "score": {
-    "overall": 60,
+    "overall": 61,
     "security": 50,
     "accessibility": 70,
     "content": 52,
     "gigw": 32,
-    "performance": 72,
+    "performance": 86,
     "identity": 100
   },
   "status": "needs-work",
@@ -511,7 +509,7 @@
     {
       "id": "sec.cert_expiry",
       "sev": "H",
-      "ev": "25 days left"
+      "ev": "23 days left"
     },
     {
       "id": "sec.mixed_content",
@@ -558,11 +556,6 @@
     {
       "id": "gigw.last_updated",
       "sev": "M"
-    },
-    {
-      "id": "perf.lcp",
-      "sev": "M",
-      "ev": "9724.7925ms"
     },
     {
       "id": "perf.tap_targets",
@@ -621,11 +614,6 @@
       "sev": "L"
     },
     {
-      "id": "perf.cls",
-      "sev": "L",
-      "ev": "0.51"
-    },
-    {
       "id": "perf.images",
       "sev": "L"
     },
@@ -635,6 +623,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-22",
+      "up": true,
+      "score": 61
+    },
     {
       "d": "2026-12-21",
       "up": true,
@@ -1079,12 +1072,7 @@
       "d": "2026-09-23",
       "up": true,
       "score": null
-    },
-    {
-      "d": "2026-09-22",
-      "up": true,
-      "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

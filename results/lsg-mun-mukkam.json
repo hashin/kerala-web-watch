@@ -37,11 +37,11 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-19T01:12:37.337Z",
-    "run": "1797642717376",
+    "at": "2026-12-22T03:15:58.876Z",
+    "run": "1797909320035",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 57,
+      "performance": 41,
       "accessibility": 82,
       "best_practices": 100,
       "seo": 85
@@ -54,8 +54,8 @@
     },
     "crawl": {
       "pages": 30,
-      "pdfs": 1,
-      "broken": 1
+      "pdfs": 0,
+      "broken": 0
     },
     "tech": {
       "cms": "Drupal 11",
@@ -221,12 +221,12 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "57/100"
+        "ev": "41/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "44057.895ms"
+        "ev": "64224.76450000002ms"
       },
       {
         "id": "perf.cls",
@@ -285,8 +285,7 @@
       },
       {
         "id": "content.broken_pdfs",
-        "r": "fail",
-        "ev": "1 linked PDF(s) 404: https://mukkammunicipality.lsgkerala.gov.in/ml/sites/mukkammunicipality.lsgkerala.gov.in/files/2020-09/div%2029.pdf"
+        "r": "pass"
       },
       {
         "id": "content.broken_images",
@@ -555,10 +554,10 @@
     ]
   },
   "score": {
-    "overall": 66,
+    "overall": 68,
     "security": 76,
     "accessibility": 70,
-    "content": 46,
+    "content": 56,
     "gigw": 36,
     "performance": 76,
     "identity": 96
@@ -591,11 +590,6 @@
       "ev": "3 low-contrast element(s)"
     },
     {
-      "id": "content.broken_pdfs",
-      "sev": "M",
-      "ev": "1 linked PDF(s) 404: https://mukkammunicipality.lsgkerala.gov.in/ml/sites/mukkammunicipality.lsgkerala.gov.in/files/2020-09/div%2029.pdf"
-    },
-    {
       "id": "gigw.sitemap",
       "sev": "M"
     },
@@ -614,7 +608,7 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "44057.895ms"
+      "ev": "64224.76450000002ms"
     },
     {
       "id": "perf.weight",
@@ -679,6 +673,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-22",
+      "up": true,
+      "score": 68
+    },
     {
       "d": "2026-12-21",
       "up": true,
@@ -1123,12 +1122,7 @@
       "d": "2026-09-22",
       "up": true,
       "score": null
-    },
-    {
-      "d": "2026-09-21",
-      "up": true,
-      "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

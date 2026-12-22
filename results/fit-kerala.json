@@ -35,25 +35,25 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-21T00:40:00.353Z",
-    "run": "1797813561185",
+    "at": "2026-12-22T02:54:51.797Z",
+    "run": "1797908020265",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 62,
-      "accessibility": 82,
+      "performance": 59,
+      "accessibility": 83,
       "best_practices": 96,
       "seo": 82
     },
     "axe": {
       "critical": 1,
-      "serious": 5,
-      "moderate": 4,
+      "serious": 13,
+      "moderate": 3,
       "minor": 0
     },
     "crawl": {
       "pages": 28,
       "pdfs": 0,
-      "broken": 5
+      "broken": 0
     },
     "tech": {
       "cms": null,
@@ -174,12 +174,12 @@
       {
         "id": "a11y.axe_serious",
         "r": "fail",
-        "ev": "5 serious violation(s)"
+        "ev": "13 serious violation(s)"
       },
       {
         "id": "a11y.axe_moderate_minor",
         "r": "fail",
-        "ev": "4 moderate/minor violation(s)"
+        "ev": "3 moderate/minor violation(s)"
       },
       {
         "id": "a11y.lang",
@@ -191,12 +191,12 @@
       },
       {
         "id": "a11y.contrast",
-        "r": "pass"
+        "r": "fail",
+        "ev": "8 low-contrast element(s)"
       },
       {
         "id": "a11y.headings",
-        "r": "fail",
-        "ev": "heading levels skipped"
+        "r": "pass"
       },
       {
         "id": "a11y.labels",
@@ -214,17 +214,17 @@
       {
         "id": "a11y.lighthouse",
         "r": "pass",
-        "ev": "82/100"
+        "ev": "83/100"
       },
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "62/100"
+        "ev": "59/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "11995.228499999997ms"
+        "ev": "8760.908000000003ms"
       },
       {
         "id": "perf.cls",
@@ -232,8 +232,8 @@
       },
       {
         "id": "perf.weight",
-        "r": "warn",
-        "ev": "4.3MB"
+        "r": "fail",
+        "ev": "10.9MB"
       },
       {
         "id": "perf.viewport",
@@ -279,8 +279,7 @@
       },
       {
         "id": "content.broken_links",
-        "r": "fail",
-        "ev": "5/28 crawled link(s) broken (https://fitkerala.co.in/img/product/hamper2.jpg, https://fitkerala.co.in/img/product/teapoy.jpg, https://fitkerala.co.in/img/product/dressing.jpg, ...)"
+        "r": "pass"
       },
       {
         "id": "content.broken_pdfs",
@@ -289,7 +288,7 @@
       {
         "id": "content.broken_images",
         "r": "fail",
-        "ev": "7 broken image(s)"
+        "ev": "2 broken image(s)"
       },
       {
         "id": "content.malayalam",
@@ -310,7 +309,7 @@
       {
         "id": "content.console_errors",
         "r": "fail",
-        "ev": "7 console error(s): Failed to load resource: the server responded with a status of 404 ()"
+        "ev": "2 console error(s): Failed to load resource: the server responded with a status of 404 ()"
       },
       {
         "id": "gigw.contact",
@@ -383,7 +382,7 @@
       },
       {
         "id": "id.domain_expiry",
-        "r": "pass"
+        "r": "na"
       },
       {
         "id": "id.www_consistency",
@@ -451,15 +450,15 @@
     ]
   },
   "score": {
-    "overall": 49,
+    "overall": 50,
     "security": 48,
-    "accessibility": 60,
-    "content": 24,
+    "accessibility": 54,
+    "content": 44,
     "gigw": 18,
-    "performance": 81,
+    "performance": 76,
     "identity": 72
   },
-  "status": "poor",
+  "status": "needs-work",
   "issues": [
     {
       "id": "sec.vuln_js",
@@ -482,11 +481,6 @@
       "ev": "ml-"
     },
     {
-      "id": "content.broken_links",
-      "sev": "H",
-      "ev": "5/28 crawled link(s) broken (https://fitkerala.co.in/img/product/hamper2.jpg, https://fitkerala.co.in/img/product/teapoy.jpg, https://fitkerala.co.in/img/product/dressing.jpg, ...)"
-    },
-    {
       "id": "id.gov_domain",
       "sev": "H",
       "ev": "fitkerala.co.in"
@@ -502,7 +496,12 @@
     {
       "id": "a11y.axe_serious",
       "sev": "M",
-      "ev": "5 serious violation(s)"
+      "ev": "13 serious violation(s)"
+    },
+    {
+      "id": "a11y.contrast",
+      "sev": "M",
+      "ev": "8 low-contrast element(s)"
     },
     {
       "id": "gigw.sitemap",
@@ -527,12 +526,12 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "11995.228499999997ms"
+      "ev": "8760.908000000003ms"
     },
     {
       "id": "perf.weight",
       "sev": "M",
-      "ev": "4.3MB"
+      "ev": "10.9MB"
     },
     {
       "id": "sec.csp",
@@ -549,12 +548,7 @@
     {
       "id": "a11y.axe_moderate_minor",
       "sev": "L",
-      "ev": "4 moderate/minor violation(s)"
-    },
-    {
-      "id": "a11y.headings",
-      "sev": "L",
-      "ev": "heading levels skipped"
+      "ev": "3 moderate/minor violation(s)"
     },
     {
       "id": "a11y.keyboard",
@@ -564,7 +558,7 @@
     {
       "id": "content.broken_images",
       "sev": "L",
-      "ev": "7 broken image(s)"
+      "ev": "2 broken image(s)"
     },
     {
       "id": "content.meta_desc",
@@ -577,7 +571,7 @@
     {
       "id": "content.console_errors",
       "sev": "L",
-      "ev": "7 console error(s): Failed to load resource: the server responded with a status of 404 ()"
+      "ev": "2 console error(s): Failed to load resource: the server responded with a status of 404 ()"
     },
     {
       "id": "gigw.feedback",
@@ -635,6 +629,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-22",
+      "up": true,
+      "score": 50
+    },
     {
       "d": "2026-12-21",
       "up": true,
@@ -1046,5 +1045,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

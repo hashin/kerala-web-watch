@@ -38,8 +38,8 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-21T00:56:26.163Z",
-    "run": "1797814468126",
+    "at": "2026-12-22T03:21:44.160Z",
+    "run": "1797909659707",
     "vantage": "gh-us",
     "lighthouse": {
       "performance": 26,
@@ -50,13 +50,13 @@
     "axe": {
       "critical": 18,
       "serious": 23,
-      "moderate": 17,
+      "moderate": 18,
       "minor": 0
     },
     "crawl": {
       "pages": 9,
       "pdfs": 0,
-      "broken": 3
+      "broken": 1
     },
     "tech": {
       "cms": null,
@@ -123,7 +123,7 @@
       {
         "id": "sec.cert_expiry",
         "r": "warn",
-        "ev": "24 days left"
+        "ev": "23 days left"
       },
       {
         "id": "sec.tls_version",
@@ -156,8 +156,7 @@
       },
       {
         "id": "sec.server_banner",
-        "r": "fail",
-        "ev": "Apache/2.4.27 (Unix) OpenSSL/1.0.2k-fips mod_jk/1.2.44"
+        "r": "pass"
       },
       {
         "id": "sec.vuln_js",
@@ -185,7 +184,7 @@
       {
         "id": "a11y.axe_moderate_minor",
         "r": "fail",
-        "ev": "17 moderate/minor violation(s)"
+        "ev": "18 moderate/minor violation(s)"
       },
       {
         "id": "a11y.lang",
@@ -231,7 +230,7 @@
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "9307.154999999999ms"
+        "ev": "10306.954ms"
       },
       {
         "id": "perf.cls",
@@ -239,8 +238,7 @@
       },
       {
         "id": "perf.weight",
-        "r": "warn",
-        "ev": "3.7MB"
+        "r": "pass"
       },
       {
         "id": "perf.viewport",
@@ -287,8 +285,8 @@
       },
       {
         "id": "content.broken_links",
-        "r": "fail",
-        "ev": "3/9 crawled link(s) broken (https://compose.kerala.gov.in/egazettelink1, https://gazette.kerala.gov.in/, https://compose.kerala.gov.in/)"
+        "r": "warn",
+        "ev": "1/9 crawled link(s) broken (https://gazette.kerala.gov.in/)"
       },
       {
         "id": "content.broken_pdfs",
@@ -317,7 +315,7 @@
       {
         "id": "content.console_errors",
         "r": "fail",
-        "ev": "13 console error(s): The Content-Security-Policy directive name ''unsafe-inline'' contains one or more invalid characters. Only ASCII alphanumeric characters or dashes '-' are allowed in directive names."
+        "ev": "10 console error(s): The Content-Security-Policy directive name ''unsafe-inline'' contains one or more invalid characters. Only ASCII alphanumeric characters or dashes '-' are allowed in directive names."
       },
       {
         "id": "gigw.contact",
@@ -325,7 +323,7 @@
       },
       {
         "id": "gigw.feedback",
-        "r": "pass"
+        "r": "fail"
       },
       {
         "id": "gigw.sitemap",
@@ -434,13 +432,6 @@
     },
     "outlinks": [
       {
-        "host": "forms.gle",
-        "count": 1,
-        "texts": [
-          "Participate in NeSDA 2025 – Take the Survey"
-        ]
-      },
-      {
         "host": "informer.com",
         "count": 1,
         "texts": [
@@ -500,12 +491,12 @@
     ]
   },
   "score": {
-    "overall": 43,
-    "security": 42,
+    "overall": 46,
+    "security": 46,
     "accessibility": 42,
-    "content": 22,
-    "gigw": 20,
-    "performance": 71,
+    "content": 32,
+    "gigw": 16,
+    "performance": 76,
     "identity": 88
   },
   "status": "poor",
@@ -513,7 +504,7 @@
     {
       "id": "sec.cert_expiry",
       "sev": "H",
-      "ev": "24 days left"
+      "ev": "23 days left"
     },
     {
       "id": "sec.mixed_content",
@@ -543,7 +534,7 @@
     {
       "id": "content.broken_links",
       "sev": "H",
-      "ev": "3/9 crawled link(s) broken (https://compose.kerala.gov.in/egazettelink1, https://gazette.kerala.gov.in/, https://compose.kerala.gov.in/)"
+      "ev": "1/9 crawled link(s) broken (https://gazette.kerala.gov.in/)"
     },
     {
       "id": "gigw.rti",
@@ -588,12 +579,7 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "9307.154999999999ms"
-    },
-    {
-      "id": "perf.weight",
-      "sev": "M",
-      "ev": "3.7MB"
+      "ev": "10306.954ms"
     },
     {
       "id": "perf.tap_targets",
@@ -604,14 +590,9 @@
       "sev": "L"
     },
     {
-      "id": "sec.server_banner",
-      "sev": "L",
-      "ev": "Apache/2.4.27 (Unix) OpenSSL/1.0.2k-fips mod_jk/1.2.44"
-    },
-    {
       "id": "a11y.axe_moderate_minor",
       "sev": "L",
-      "ev": "17 moderate/minor violation(s)"
+      "ev": "18 moderate/minor violation(s)"
     },
     {
       "id": "a11y.headings",
@@ -625,7 +606,11 @@
     {
       "id": "content.console_errors",
       "sev": "L",
-      "ev": "13 console error(s): The Content-Security-Policy directive name ''unsafe-inline'' contains one or more invalid characters. Only ASCII alphanumeric characters or dashes '-' are allowed in directive names."
+      "ev": "10 console error(s): The Content-Security-Policy directive name ''unsafe-inline'' contains one or more invalid characters. Only ASCII alphanumeric characters or dashes '-' are allowed in directive names."
+    },
+    {
+      "id": "gigw.feedback",
+      "sev": "L"
     },
     {
       "id": "gigw.terms",
@@ -676,6 +661,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-22",
+      "up": true,
+      "score": 46
+    },
     {
       "d": "2026-12-21",
       "up": true,
@@ -1120,12 +1110,7 @@
       "d": "2026-09-22",
       "up": true,
       "score": null
-    },
-    {
-      "d": "2026-09-21",
-      "up": true,
-      "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

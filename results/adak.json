@@ -37,11 +37,11 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-21T00:55:33.130Z",
-    "run": "1797814433719",
+    "at": "2026-12-22T03:20:59.704Z",
+    "run": "1797909563805",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 55,
+      "performance": 31,
       "accessibility": 77,
       "best_practices": 92,
       "seo": 83
@@ -55,7 +55,7 @@
     "crawl": {
       "pages": 30,
       "pdfs": 0,
-      "broken": 1
+      "broken": 0
     },
     "tech": {
       "cms": null,
@@ -219,21 +219,22 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "55/100"
+        "ev": "31/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "23820.0365ms"
+        "ev": "25725.921ms"
       },
       {
         "id": "perf.cls",
-        "r": "pass"
+        "r": "fail",
+        "ev": "0.69"
       },
       {
         "id": "perf.weight",
         "r": "fail",
-        "ev": "2290.7MB"
+        "ev": "2567.7MB"
       },
       {
         "id": "perf.viewport",
@@ -280,8 +281,7 @@
       },
       {
         "id": "content.broken_links",
-        "r": "warn",
-        "ev": "1/30 crawled link(s) broken (https://etenders.kerala.gov.in/nicgep/app)"
+        "r": "pass"
       },
       {
         "id": "content.broken_pdfs",
@@ -455,12 +455,12 @@
     ]
   },
   "score": {
-    "overall": 77,
+    "overall": 78,
     "security": 96,
     "accessibility": 72,
-    "content": 42,
+    "content": 52,
     "gigw": 76,
-    "performance": 76,
+    "performance": 72,
     "identity": 92
   },
   "status": "needs-work",
@@ -469,11 +469,6 @@
       "id": "content.last_updated",
       "sev": "H",
       "ev": "no \"last updated\" date found"
-    },
-    {
-      "id": "content.broken_links",
-      "sev": "H",
-      "ev": "1/30 crawled link(s) broken (https://etenders.kerala.gov.in/nicgep/app)"
     },
     {
       "id": "a11y.axe_serious",
@@ -506,12 +501,12 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "23820.0365ms"
+      "ev": "25725.921ms"
     },
     {
       "id": "perf.weight",
       "sev": "M",
-      "ev": "2290.7MB"
+      "ev": "2567.7MB"
     },
     {
       "id": "sec.csp",
@@ -541,6 +536,11 @@
       "sev": "L"
     },
     {
+      "id": "perf.cls",
+      "sev": "L",
+      "ev": "0.69"
+    },
+    {
       "id": "perf.images",
       "sev": "L"
     },
@@ -564,6 +564,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-22",
+      "up": true,
+      "score": 78
+    },
     {
       "d": "2026-12-21",
       "up": true,
@@ -1008,12 +1013,7 @@
       "d": "2026-09-23",
       "up": true,
       "score": 77
-    },
-    {
-      "d": "2026-09-22",
-      "up": true,
-      "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }
