@@ -35,11 +35,11 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-22T03:20:49.467Z",
-    "run": "1797909598882",
+    "at": "2026-12-23T01:51:07.195Z",
+    "run": "1797990619565",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 35,
+      "performance": 60,
       "accessibility": 86,
       "best_practices": 96,
       "seo": 62
@@ -220,22 +220,21 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "35/100"
+        "ev": "60/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "10667.956000000002ms"
+        "ev": "17934.888000000006ms"
       },
       {
         "id": "perf.cls",
-        "r": "fail",
-        "ev": "0.77"
+        "r": "pass"
       },
       {
         "id": "perf.weight",
         "r": "warn",
-        "ev": "3.2MB"
+        "ev": "3.1MB"
       },
       {
         "id": "perf.viewport",
@@ -268,8 +267,7 @@
       },
       {
         "id": "content.legacy_font",
-        "r": "fail",
-        "ev": "ml-box"
+        "r": "pass"
       },
       {
         "id": "content.obsolete_tech",
@@ -480,12 +478,12 @@
     ]
   },
   "score": {
-    "overall": 56,
+    "overall": 60,
     "security": 62,
     "accessibility": 50,
-    "content": 48,
+    "content": 68,
     "gigw": 22,
-    "performance": 77,
+    "performance": 81,
     "identity": 100
   },
   "status": "needs-work",
@@ -504,11 +502,6 @@
       "id": "content.last_updated",
       "sev": "H",
       "ev": "no \"last updated\" date found"
-    },
-    {
-      "id": "content.legacy_font",
-      "sev": "H",
-      "ev": "ml-box"
     },
     {
       "id": "sec.hsts",
@@ -547,12 +540,12 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "10667.956000000002ms"
+      "ev": "17934.888000000006ms"
     },
     {
       "id": "perf.weight",
       "sev": "M",
-      "ev": "3.2MB"
+      "ev": "3.1MB"
     },
     {
       "id": "sec.xcto",
@@ -620,11 +613,6 @@
       "sev": "L"
     },
     {
-      "id": "perf.cls",
-      "sev": "L",
-      "ev": "0.77"
-    },
-    {
       "id": "perf.images",
       "sev": "L"
     },
@@ -634,6 +622,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-23",
+      "up": true,
+      "score": 60
+    },
     {
       "d": "2026-12-22",
       "up": true,
@@ -1078,12 +1071,7 @@
       "d": "2026-09-25",
       "up": true,
       "score": 54
-    },
-    {
-      "d": "2026-09-24",
-      "up": true,
-      "score": 54
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

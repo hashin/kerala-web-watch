@@ -35,20 +35,20 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-22T02:55:44.423Z",
-    "run": "1797908051244",
+    "at": "2026-12-23T01:41:30.962Z",
+    "run": "1797990021847",
     "vantage": "gh-us",
     "lighthouse": {
       "performance": 50,
-      "accessibility": 70,
-      "best_practices": 88,
+      "accessibility": 75,
+      "best_practices": 92,
       "seo": 73
     },
     "axe": {
       "critical": 4,
       "serious": 12,
       "moderate": 76,
-      "minor": 0
+      "minor": 1
     },
     "crawl": {
       "pages": 30,
@@ -179,7 +179,7 @@
       {
         "id": "a11y.axe_moderate_minor",
         "r": "fail",
-        "ev": "76 moderate/minor violation(s)"
+        "ev": "77 moderate/minor violation(s)"
       },
       {
         "id": "a11y.lang",
@@ -214,7 +214,7 @@
       {
         "id": "a11y.lighthouse",
         "r": "pass",
-        "ev": "70/100"
+        "ev": "75/100"
       },
       {
         "id": "perf.lighthouse",
@@ -224,7 +224,7 @@
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "13754.274ms"
+        "ev": "18564.2725ms"
       },
       {
         "id": "perf.cls",
@@ -233,7 +233,7 @@
       {
         "id": "perf.weight",
         "r": "fail",
-        "ev": "25.7MB"
+        "ev": "13.0MB"
       },
       {
         "id": "perf.viewport",
@@ -310,7 +310,7 @@
       {
         "id": "content.console_errors",
         "r": "fail",
-        "ev": "9 console error(s): Failed to load resource: the server responded with a status of 403 ()"
+        "ev": "6 console error(s): Connecting to 'https://www.youtube.com/s/player/e03ac44d/www-player.css' violates the following Content Security Policy directive: \"connect-src 'self' blob: data: https://cdn.userway.org https://*.userway.org https://kchat1.kerala.gov.in https://*.google-analytics.com\". The action has been blocked."
       },
       {
         "id": "gigw.contact",
@@ -346,7 +346,7 @@
       },
       {
         "id": "gigw.accessibility_statement",
-        "r": "fail"
+        "r": "pass"
       },
       {
         "id": "gigw.screen_reader",
@@ -510,11 +510,11 @@
     ]
   },
   "score": {
-    "overall": 61,
+    "overall": 62,
     "security": 80,
     "accessibility": 60,
     "content": 32,
-    "gigw": 34,
+    "gigw": 44,
     "performance": 66,
     "identity": 92
   },
@@ -560,10 +560,6 @@
       "ev": "missing <title>"
     },
     {
-      "id": "gigw.accessibility_statement",
-      "sev": "M"
-    },
-    {
       "id": "gigw.ownership",
       "sev": "M"
     },
@@ -574,12 +570,12 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "13754.274ms"
+      "ev": "18564.2725ms"
     },
     {
       "id": "perf.weight",
       "sev": "M",
-      "ev": "25.7MB"
+      "ev": "13.0MB"
     },
     {
       "id": "perf.tap_targets",
@@ -588,7 +584,7 @@
     {
       "id": "a11y.axe_moderate_minor",
       "sev": "L",
-      "ev": "76 moderate/minor violation(s)"
+      "ev": "77 moderate/minor violation(s)"
     },
     {
       "id": "a11y.headings",
@@ -607,7 +603,7 @@
     {
       "id": "content.console_errors",
       "sev": "L",
-      "ev": "9 console error(s): Failed to load resource: the server responded with a status of 403 ()"
+      "ev": "6 console error(s): Connecting to 'https://www.youtube.com/s/player/e03ac44d/www-player.css' violates the following Content Security Policy directive: \"connect-src 'self' blob: data: https://cdn.userway.org https://*.userway.org https://kchat1.kerala.gov.in https://*.google-analytics.com\". The action has been blocked."
     },
     {
       "id": "gigw.terms",
@@ -649,6 +645,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-23",
+      "up": true,
+      "score": 62
+    },
     {
       "d": "2026-12-22",
       "up": true,
@@ -1093,12 +1094,7 @@
       "d": "2026-09-24",
       "up": true,
       "score": 61
-    },
-    {
-      "d": "2026-09-23",
-      "up": true,
-      "score": 61
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

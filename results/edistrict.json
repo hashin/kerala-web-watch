@@ -35,15 +35,10 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-22T02:52:45.869Z",
-    "run": "1797907912472",
+    "at": "2026-12-23T01:37:16.878Z",
+    "run": "1797989784384",
     "vantage": "gh-us",
-    "lighthouse": {
-      "performance": 81,
-      "accessibility": 78,
-      "best_practices": 73,
-      "seo": 73
-    },
+    "lighthouse": null,
     "axe": {
       "critical": 16,
       "serious": 11,
@@ -127,7 +122,7 @@
       },
       {
         "id": "sec.hsts",
-        "r": "fail"
+        "r": "pass"
       },
       {
         "id": "sec.mixed_content",
@@ -214,21 +209,19 @@
       },
       {
         "id": "a11y.lighthouse",
-        "r": "pass",
-        "ev": "78/100"
+        "r": "na"
       },
       {
         "id": "perf.lighthouse",
-        "r": "pass",
-        "ev": "81/100"
+        "r": "na"
       },
       {
         "id": "perf.lcp",
-        "r": "pass"
+        "r": "na"
       },
       {
         "id": "perf.cls",
-        "r": "pass"
+        "r": "na"
       },
       {
         "id": "perf.weight",
@@ -240,11 +233,11 @@
       },
       {
         "id": "perf.tap_targets",
-        "r": "fail"
+        "r": "na"
       },
       {
         "id": "perf.images",
-        "r": "fail"
+        "r": "na"
       },
       {
         "id": "content.copyright_year",
@@ -448,15 +441,15 @@
     ]
   },
   "score": {
-    "overall": 49,
-    "security": 56,
+    "overall": 53,
+    "security": 66,
     "accessibility": 42,
     "content": 26,
     "gigw": 22,
-    "performance": 86,
+    "performance": 100,
     "identity": 88
   },
-  "status": "poor",
+  "status": "needs-work",
   "issues": [
     {
       "id": "sec.vuln_js",
@@ -486,10 +479,6 @@
     {
       "id": "gigw.rti",
       "sev": "H"
-    },
-    {
-      "id": "sec.hsts",
-      "sev": "M"
     },
     {
       "id": "sec.xfo",
@@ -530,10 +519,6 @@
     },
     {
       "id": "gigw.last_updated",
-      "sev": "M"
-    },
-    {
-      "id": "perf.tap_targets",
       "sev": "M"
     },
     {
@@ -583,10 +568,6 @@
       "sev": "L"
     },
     {
-      "id": "perf.images",
-      "sev": "L"
-    },
-    {
       "id": "id.robots",
       "sev": "L",
       "ev": "robots.txt returned 404"
@@ -611,6 +592,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-23",
+      "up": true,
+      "score": 53
+    },
     {
       "d": "2026-12-22",
       "up": true,
@@ -1055,12 +1041,7 @@
       "d": "2026-09-24",
       "up": true,
       "score": 51
-    },
-    {
-      "d": "2026-09-23",
-      "up": true,
-      "score": 51
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

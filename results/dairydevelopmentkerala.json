@@ -35,13 +35,13 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-22T03:02:26.236Z",
-    "run": "1797908475208",
+    "at": "2026-12-23T01:47:23.509Z",
+    "run": "1797990372796",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 50,
-      "accessibility": 69,
-      "best_practices": 92,
+      "performance": 52,
+      "accessibility": 83,
+      "best_practices": 96,
       "seo": 75
     },
     "axe": {
@@ -120,7 +120,7 @@
       {
         "id": "sec.cert_expiry",
         "r": "fail",
-        "ev": "5 days left"
+        "ev": "4 days left"
       },
       {
         "id": "sec.tls_version",
@@ -218,17 +218,17 @@
       {
         "id": "a11y.lighthouse",
         "r": "pass",
-        "ev": "69/100"
+        "ev": "83/100"
       },
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "50/100"
+        "ev": "52/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "23617.284999999996ms"
+        "ev": "23734.308ms"
       },
       {
         "id": "perf.cls",
@@ -311,8 +311,7 @@
       },
       {
         "id": "content.console_errors",
-        "r": "fail",
-        "ev": "1 console error(s): Failed to load resource: the server responded with a status of 403 ()"
+        "r": "pass"
       },
       {
         "id": "gigw.contact",
@@ -348,7 +347,7 @@
       },
       {
         "id": "gigw.accessibility_statement",
-        "r": "fail"
+        "r": "pass"
       },
       {
         "id": "gigw.screen_reader",
@@ -477,11 +476,11 @@
     ]
   },
   "score": {
-    "overall": 40,
+    "overall": 42,
     "security": 14,
     "accessibility": 32,
-    "content": 62,
-    "gigw": 22,
+    "content": 66,
+    "gigw": 32,
     "performance": 66,
     "identity": 96
   },
@@ -490,7 +489,7 @@
     {
       "id": "sec.cert_expiry",
       "sev": "H",
-      "ev": "5 days left"
+      "ev": "4 days left"
     },
     {
       "id": "sec.mixed_content",
@@ -549,13 +548,9 @@
       "sev": "M"
     },
     {
-      "id": "gigw.accessibility_statement",
-      "sev": "M"
-    },
-    {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "23617.284999999996ms"
+      "ev": "23734.308ms"
     },
     {
       "id": "perf.weight",
@@ -596,11 +591,6 @@
     {
       "id": "content.meta_desc",
       "sev": "L"
-    },
-    {
-      "id": "content.console_errors",
-      "sev": "L",
-      "ev": "1 console error(s): Failed to load resource: the server responded with a status of 403 ()"
     },
     {
       "id": "gigw.feedback",
@@ -648,6 +638,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-23",
+      "up": true,
+      "score": 42
+    },
     {
       "d": "2026-12-22",
       "up": true,
@@ -1092,12 +1087,7 @@
       "d": "2026-09-24",
       "up": true,
       "score": 50
-    },
-    {
-      "d": "2026-09-23",
-      "up": true,
-      "score": 50
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

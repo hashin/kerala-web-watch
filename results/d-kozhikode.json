@@ -35,11 +35,11 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-22T02:51:47.061Z",
-    "run": "1797907844285",
+    "at": "2026-12-23T01:38:17.136Z",
+    "run": "1797989834881",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 47,
+      "performance": 53,
       "accessibility": 93,
       "best_practices": 46,
       "seo": 83
@@ -53,7 +53,7 @@
     "crawl": {
       "pages": 30,
       "pdfs": 0,
-      "broken": 0
+      "broken": 1
     },
     "tech": {
       "cms": null,
@@ -221,12 +221,12 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "47/100"
+        "ev": "53/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "45042.522ms"
+        "ev": "87258.50949999987ms"
       },
       {
         "id": "perf.cls",
@@ -281,7 +281,8 @@
       },
       {
         "id": "content.broken_links",
-        "r": "pass"
+        "r": "warn",
+        "ev": "1/30 crawled link(s) broken (https://kozhikode.nic.in/en/#SkipContent)"
       },
       {
         "id": "content.broken_pdfs",
@@ -417,7 +418,7 @@
       {
         "id": "id.third_party",
         "r": "warn",
-        "ev": "https://www.googletagmanager.com/gtag/js?id=G-9HR295F7RX&amp;cx=c&amp;gtm=4e6cg1h1, https://www.googletagmanager.com/gtag/js?id=UA-131902160-1"
+        "ev": "https://www.googletagmanager.com/gtag/js?id=G-9HR295F7RX&amp;cx=c&amp;gtm=4e6cg1, https://www.googletagmanager.com/gtag/js?id=UA-131902160-1"
       }
     ],
     "screenshot": {
@@ -505,10 +506,10 @@
     ]
   },
   "score": {
-    "overall": 58,
+    "overall": 56,
     "security": 48,
     "accessibility": 40,
-    "content": 52,
+    "content": 42,
     "gigw": 70,
     "performance": 76,
     "identity": 96
@@ -534,6 +535,11 @@
       "id": "content.legacy_font",
       "sev": "H",
       "ev": "ml-IN"
+    },
+    {
+      "id": "content.broken_links",
+      "sev": "H",
+      "ev": "1/30 crawled link(s) broken (https://kozhikode.nic.in/en/#SkipContent)"
     },
     {
       "id": "sec.hsts",
@@ -565,7 +571,7 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "45042.522ms"
+      "ev": "87258.50949999987ms"
     },
     {
       "id": "perf.weight",
@@ -645,10 +651,15 @@
     {
       "id": "id.third_party",
       "sev": "I",
-      "ev": "https://www.googletagmanager.com/gtag/js?id=G-9HR295F7RX&amp;cx=c&amp;gtm=4e6cg1h1, https://www.googletagmanager.com/gtag/js?id=UA-131902160-1"
+      "ev": "https://www.googletagmanager.com/gtag/js?id=G-9HR295F7RX&amp;cx=c&amp;gtm=4e6cg1, https://www.googletagmanager.com/gtag/js?id=UA-131902160-1"
     }
   ],
   "history": [
+    {
+      "d": "2026-12-23",
+      "up": true,
+      "score": 56
+    },
     {
       "d": "2026-12-22",
       "up": true,
@@ -1093,12 +1104,7 @@
       "d": "2026-09-23",
       "up": true,
       "score": 70
-    },
-    {
-      "d": "2026-09-22",
-      "up": false,
-      "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

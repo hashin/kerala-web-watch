@@ -37,23 +37,23 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-22T03:02:44.002Z",
-    "run": "1797908521181",
+    "at": "2026-12-23T01:45:23.689Z",
+    "run": "1797990284790",
     "vantage": "gh-us",
     "lighthouse": {
       "performance": 58,
-      "accessibility": 69,
+      "accessibility": 64,
       "best_practices": 96,
       "seo": 91
     },
     "axe": {
-      "critical": 1,
+      "critical": 2,
       "serious": 7,
       "moderate": 11,
       "minor": 0
     },
     "crawl": {
-      "pages": 25,
+      "pages": 24,
       "pdfs": 6,
       "broken": 0
     },
@@ -170,7 +170,7 @@
       {
         "id": "a11y.axe_critical",
         "r": "fail",
-        "ev": "1 critical violation(s)"
+        "ev": "2 critical violation(s)"
       },
       {
         "id": "a11y.axe_serious",
@@ -184,7 +184,8 @@
       },
       {
         "id": "a11y.lang",
-        "r": "pass"
+        "r": "fail",
+        "ev": "<html lang=\"en\"> vs. 107% Malayalam content"
       },
       {
         "id": "a11y.alt",
@@ -215,7 +216,7 @@
       {
         "id": "a11y.lighthouse",
         "r": "pass",
-        "ev": "69/100"
+        "ev": "64/100"
       },
       {
         "id": "perf.lighthouse",
@@ -225,7 +226,7 @@
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "8268.480000000001ms"
+        "ev": "9007.216ms"
       },
       {
         "id": "perf.cls",
@@ -433,9 +434,9 @@
     ]
   },
   "score": {
-    "overall": 61,
+    "overall": 56,
     "security": 76,
-    "accessibility": 52,
+    "accessibility": 32,
     "content": 48,
     "gigw": 28,
     "performance": 86,
@@ -450,7 +451,12 @@
     {
       "id": "a11y.axe_critical",
       "sev": "H",
-      "ev": "1 critical violation(s)"
+      "ev": "2 critical violation(s)"
+    },
+    {
+      "id": "a11y.lang",
+      "sev": "H",
+      "ev": "<html lang=\"en\"> vs. 107% Malayalam content"
     },
     {
       "id": "content.last_updated",
@@ -491,7 +497,7 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "8268.480000000001ms"
+      "ev": "9007.216ms"
     },
     {
       "id": "sec.referrer",
@@ -580,6 +586,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-23",
+      "up": true,
+      "score": 56
+    },
     {
       "d": "2026-12-22",
       "up": true,
@@ -1024,12 +1035,7 @@
       "d": "2026-09-24",
       "up": true,
       "score": 61
-    },
-    {
-      "d": "2026-09-23",
-      "up": true,
-      "score": 61
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

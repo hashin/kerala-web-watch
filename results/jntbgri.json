@@ -35,18 +35,18 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-21T01:01:26.381Z",
-    "run": "1797814838461",
+    "at": "2026-12-23T02:10:03.180Z",
+    "run": "1797991754620",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 36,
+      "performance": 30,
       "accessibility": 86,
       "best_practices": 88,
       "seo": 77
     },
     "axe": {
       "critical": 0,
-      "serious": 11,
+      "serious": 10,
       "moderate": 7,
       "minor": 0
     },
@@ -131,8 +131,7 @@
       },
       {
         "id": "sec.mixed_content",
-        "r": "fail",
-        "ev": "href=\"http://hbbc.jntbgri.res.in/\""
+        "r": "pass"
       },
       {
         "id": "sec.csp",
@@ -173,7 +172,7 @@
       {
         "id": "a11y.axe_serious",
         "r": "fail",
-        "ev": "11 serious violation(s)"
+        "ev": "10 serious violation(s)"
       },
       {
         "id": "a11y.axe_moderate_minor",
@@ -191,7 +190,7 @@
       {
         "id": "a11y.contrast",
         "r": "fail",
-        "ev": "3 low-contrast element(s)"
+        "ev": "2 low-contrast element(s)"
       },
       {
         "id": "a11y.headings",
@@ -219,12 +218,12 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "36/100"
+        "ev": "30/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "30052.515ms"
+        "ev": "27413.793499999985ms"
       },
       {
         "id": "perf.cls",
@@ -233,7 +232,7 @@
       {
         "id": "perf.weight",
         "r": "warn",
-        "ev": "5.1MB"
+        "ev": "5.2MB"
       },
       {
         "id": "perf.viewport",
@@ -435,7 +434,7 @@
         "host": "deliveringdemand.com",
         "count": 1,
         "texts": [
-          "ബന്ധപ്പെടുക"
+          "Contact"
         ]
       },
       {
@@ -502,8 +501,8 @@
     ]
   },
   "score": {
-    "overall": 56,
-    "security": 48,
+    "overall": 61,
+    "security": 68,
     "accessibility": 70,
     "content": 48,
     "gigw": 12,
@@ -512,11 +511,6 @@
   },
   "status": "needs-work",
   "issues": [
-    {
-      "id": "sec.mixed_content",
-      "sev": "H",
-      "ev": "href=\"http://hbbc.jntbgri.res.in/\""
-    },
     {
       "id": "content.last_updated",
       "sev": "H",
@@ -542,12 +536,12 @@
     {
       "id": "a11y.axe_serious",
       "sev": "M",
-      "ev": "11 serious violation(s)"
+      "ev": "10 serious violation(s)"
     },
     {
       "id": "a11y.contrast",
       "sev": "M",
-      "ev": "3 low-contrast element(s)"
+      "ev": "2 low-contrast element(s)"
     },
     {
       "id": "gigw.sitemap",
@@ -568,12 +562,12 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "30052.515ms"
+      "ev": "27413.793499999985ms"
     },
     {
       "id": "perf.weight",
       "sev": "M",
-      "ev": "5.1MB"
+      "ev": "5.2MB"
     },
     {
       "id": "perf.tap_targets",
@@ -663,6 +657,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-23",
+      "up": true,
+      "score": 61
+    },
     {
       "d": "2026-12-22",
       "up": true,
@@ -1107,12 +1106,7 @@
       "d": "2026-09-24",
       "up": false,
       "score": 59
-    },
-    {
-      "d": "2026-09-23",
-      "up": true,
-      "score": 60
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

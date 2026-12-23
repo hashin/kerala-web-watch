@@ -35,11 +35,11 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-19T01:17:55.827Z",
-    "run": "1797643029047",
+    "at": "2026-12-23T01:57:21.219Z",
+    "run": "1797990986853",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 36,
+      "performance": 37,
       "accessibility": 84,
       "best_practices": 96,
       "seo": 85
@@ -95,7 +95,8 @@
       },
       {
         "id": "avail.ttfb",
-        "r": "pass"
+        "r": "warn",
+        "ev": "3606ms"
       },
       {
         "id": "avail.geo_blocked",
@@ -221,17 +222,17 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "36/100"
+        "ev": "37/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "13838.527999999998ms"
+        "ev": "10595.051999999998ms"
       },
       {
         "id": "perf.cls",
         "r": "fail",
-        "ev": "0.58"
+        "ev": "0.61"
       },
       {
         "id": "perf.weight",
@@ -421,7 +422,7 @@
     "screenshot": {
       "desktop": "dckerala.webp",
       "mobile": "dckerala-m.webp",
-      "phash": "1fffff8f8efc1800"
+      "phash": "ffff16a77b000000"
     },
     "outlinks": [
       {
@@ -500,6 +501,11 @@
       "ev": "ml-IN"
     },
     {
+      "id": "avail.ttfb",
+      "sev": "M",
+      "ev": "3606ms"
+    },
+    {
       "id": "sec.hsts",
       "sev": "M"
     },
@@ -545,7 +551,7 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "13838.527999999998ms"
+      "ev": "10595.051999999998ms"
     },
     {
       "id": "perf.weight",
@@ -614,7 +620,7 @@
     {
       "id": "perf.cls",
       "sev": "L",
-      "ev": "0.58"
+      "ev": "0.61"
     },
     {
       "id": "perf.images",
@@ -626,6 +632,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-23",
+      "up": true,
+      "score": 51
+    },
     {
       "d": "2026-12-22",
       "up": true,
@@ -1070,12 +1081,7 @@
       "d": "2026-09-23",
       "up": true,
       "score": null
-    },
-    {
-      "d": "2026-09-22",
-      "up": true,
-      "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

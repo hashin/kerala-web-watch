@@ -35,11 +35,11 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-21T01:03:59.458Z",
-    "run": "1797815004949",
+    "at": "2026-12-23T02:15:01.283Z",
+    "run": "1797992059288",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 56,
+      "performance": 52,
       "accessibility": 65,
       "best_practices": 96,
       "seo": 77
@@ -47,7 +47,7 @@
     "axe": {
       "critical": 4,
       "serious": 18,
-      "moderate": 46,
+      "moderate": 45,
       "minor": 1
     },
     "crawl": {
@@ -119,8 +119,7 @@
       },
       {
         "id": "sec.cert_expiry",
-        "r": "fail",
-        "ev": "1 days left"
+        "r": "pass"
       },
       {
         "id": "sec.tls_version",
@@ -180,7 +179,7 @@
       {
         "id": "a11y.axe_moderate_minor",
         "r": "fail",
-        "ev": "47 moderate/minor violation(s)"
+        "ev": "46 moderate/minor violation(s)"
       },
       {
         "id": "a11y.lang",
@@ -222,12 +221,12 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "56/100"
+        "ev": "52/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "7499.139000000001ms"
+        "ev": "7586.775ms"
       },
       {
         "id": "perf.cls",
@@ -429,21 +428,16 @@
     "outlinks": []
   },
   "score": {
-    "overall": 41,
-    "security": 28,
+    "overall": 46,
+    "security": 48,
     "accessibility": 40,
     "content": 38,
     "gigw": 0,
     "performance": 81,
     "identity": 100
   },
-  "status": "broken",
+  "status": "poor",
   "issues": [
-    {
-      "id": "sec.cert_expiry",
-      "sev": "H",
-      "ev": "1 days left"
-    },
     {
       "id": "sec.vuln_js",
       "sev": "H",
@@ -519,7 +513,7 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "7499.139000000001ms"
+      "ev": "7586.775ms"
     },
     {
       "id": "perf.weight",
@@ -541,7 +535,7 @@
     {
       "id": "a11y.axe_moderate_minor",
       "sev": "L",
-      "ev": "47 moderate/minor violation(s)"
+      "ev": "46 moderate/minor violation(s)"
     },
     {
       "id": "a11y.headings",
@@ -605,6 +599,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-23",
+      "up": true,
+      "score": 46
+    },
     {
       "d": "2026-12-22",
       "up": false,
@@ -1049,12 +1048,7 @@
       "d": "2026-09-24",
       "up": true,
       "score": 51
-    },
-    {
-      "d": "2026-09-23",
-      "up": true,
-      "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

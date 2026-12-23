@@ -35,18 +35,18 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-22T02:54:00.118Z",
-    "run": "1797908014559",
+    "at": "2026-12-23T01:38:37.543Z",
+    "run": "1797989897138",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 10,
-      "accessibility": 88,
+      "performance": 23,
+      "accessibility": 85,
       "best_practices": 100,
       "seo": 100
     },
     "axe": {
       "critical": 1,
-      "serious": 14,
+      "serious": 21,
       "moderate": 6,
       "minor": 0
     },
@@ -119,8 +119,7 @@
       },
       {
         "id": "sec.cert_expiry",
-        "r": "fail",
-        "ev": "5 days left"
+        "r": "pass"
       },
       {
         "id": "sec.tls_version",
@@ -174,7 +173,7 @@
       {
         "id": "a11y.axe_serious",
         "r": "fail",
-        "ev": "14 serious violation(s)"
+        "ev": "21 serious violation(s)"
       },
       {
         "id": "a11y.axe_moderate_minor",
@@ -192,7 +191,7 @@
       {
         "id": "a11y.contrast",
         "r": "fail",
-        "ev": "13 low-contrast element(s)"
+        "ev": "20 low-contrast element(s)"
       },
       {
         "id": "a11y.headings",
@@ -215,22 +214,22 @@
       {
         "id": "a11y.lighthouse",
         "r": "pass",
-        "ev": "88/100"
+        "ev": "85/100"
       },
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "10/100"
+        "ev": "23/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "11969.100000000002ms"
+        "ev": "11809.5ms"
       },
       {
         "id": "perf.cls",
         "r": "fail",
-        "ev": "0.54"
+        "ev": "0.62"
       },
       {
         "id": "perf.weight",
@@ -423,13 +422,13 @@
     "screenshot": {
       "desktop": "etenders.webp",
       "mobile": "etenders-m.webp",
-      "phash": "060e0e0400c20000"
+      "phash": "00c0c0f0f0f0f000"
     },
     "outlinks": []
   },
   "score": {
-    "overall": 57,
-    "security": 80,
+    "overall": 62,
+    "security": 100,
     "accessibility": 50,
     "content": 36,
     "gigw": 16,
@@ -438,11 +437,6 @@
   },
   "status": "needs-work",
   "issues": [
-    {
-      "id": "sec.cert_expiry",
-      "sev": "H",
-      "ev": "5 days left"
-    },
     {
       "id": "a11y.axe_critical",
       "sev": "H",
@@ -469,12 +463,12 @@
     {
       "id": "a11y.axe_serious",
       "sev": "M",
-      "ev": "14 serious violation(s)"
+      "ev": "21 serious violation(s)"
     },
     {
       "id": "a11y.contrast",
       "sev": "M",
-      "ev": "13 low-contrast element(s)"
+      "ev": "20 low-contrast element(s)"
     },
     {
       "id": "content.copyright_year",
@@ -497,7 +491,7 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "11969.100000000002ms"
+      "ev": "11809.5ms"
     },
     {
       "id": "perf.weight",
@@ -550,7 +544,7 @@
     {
       "id": "perf.cls",
       "sev": "L",
-      "ev": "0.54"
+      "ev": "0.62"
     },
     {
       "id": "perf.images",
@@ -572,6 +566,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-23",
+      "up": true,
+      "score": 62
+    },
     {
       "d": "2026-12-22",
       "up": true,
@@ -1016,12 +1015,7 @@
       "d": "2026-09-23",
       "up": true,
       "score": 45
-    },
-    {
-      "d": "2026-09-22",
-      "up": true,
-      "score": 45
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

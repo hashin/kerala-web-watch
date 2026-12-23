@@ -35,8 +35,8 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-22T03:23:00.306Z",
-    "run": "1797909723777",
+    "at": "2026-12-23T01:58:31.861Z",
+    "run": "1797991039692",
     "vantage": "gh-us",
     "lighthouse": {
       "performance": 54,
@@ -224,7 +224,7 @@
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "16469.575500000003ms"
+        "ev": "14957.72ms"
       },
       {
         "id": "perf.cls",
@@ -232,7 +232,8 @@
       },
       {
         "id": "perf.weight",
-        "r": "pass"
+        "r": "warn",
+        "ev": "5.7MB"
       },
       {
         "id": "perf.viewport",
@@ -287,7 +288,7 @@
       {
         "id": "content.broken_images",
         "r": "fail",
-        "ev": "1 broken image(s)"
+        "ev": "2 broken image(s)"
       },
       {
         "id": "content.malayalam",
@@ -308,7 +309,7 @@
       {
         "id": "content.console_errors",
         "r": "fail",
-        "ev": "5 console error(s): Failed to load resource: the server responded with a status of 404 ()"
+        "ev": "6 console error(s): Failed to load resource: the server responded with a status of 404 ()"
       },
       {
         "id": "gigw.contact",
@@ -506,12 +507,12 @@
     ]
   },
   "score": {
-    "overall": 66,
+    "overall": 65,
     "security": 46,
     "accessibility": 74,
     "content": 62,
     "gigw": 56,
-    "performance": 86,
+    "performance": 81,
     "identity": 96
   },
   "status": "needs-work",
@@ -561,7 +562,12 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "16469.575500000003ms"
+      "ev": "14957.72ms"
+    },
+    {
+      "id": "perf.weight",
+      "sev": "M",
+      "ev": "5.7MB"
     },
     {
       "id": "sec.referrer",
@@ -580,12 +586,12 @@
     {
       "id": "content.broken_images",
       "sev": "L",
-      "ev": "1 broken image(s)"
+      "ev": "2 broken image(s)"
     },
     {
       "id": "content.console_errors",
       "sev": "L",
-      "ev": "5 console error(s): Failed to load resource: the server responded with a status of 404 ()"
+      "ev": "6 console error(s): Failed to load resource: the server responded with a status of 404 ()"
     },
     {
       "id": "gigw.feedback",
@@ -626,6 +632,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-23",
+      "up": true,
+      "score": 65
+    },
     {
       "d": "2026-12-22",
       "up": true,
@@ -1070,12 +1081,7 @@
       "d": "2026-09-25",
       "up": true,
       "score": 65
-    },
-    {
-      "d": "2026-09-24",
-      "up": false,
-      "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

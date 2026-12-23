@@ -35,11 +35,11 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-22T02:57:44.745Z",
-    "run": "1797908214076",
+    "at": "2026-12-23T01:43:10.885Z",
+    "run": "1797990144094",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 46,
+      "performance": 52,
       "accessibility": 69,
       "best_practices": 92,
       "seo": 83
@@ -220,22 +220,22 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "46/100"
+        "ev": "52/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "8248.792ms"
+        "ev": "5500.771999999999ms"
       },
       {
         "id": "perf.cls",
         "r": "fail",
-        "ev": "0.32"
+        "ev": "0.33"
       },
       {
         "id": "perf.weight",
         "r": "warn",
-        "ev": "5.2MB"
+        "ev": "5.1MB"
       },
       {
         "id": "perf.viewport",
@@ -384,7 +384,8 @@
       },
       {
         "id": "id.domain_expiry",
-        "r": "na"
+        "r": "fail",
+        "ev": "11 days left"
       },
       {
         "id": "id.www_consistency",
@@ -439,7 +440,7 @@
       },
       {
         "host": "youtube.com",
-        "count": 3,
+        "count": 4,
         "texts": [
           "Kudumbashree YouTube Channel"
         ]
@@ -497,13 +498,13 @@
     ]
   },
   "score": {
-    "overall": 47,
+    "overall": 45,
     "security": 28,
     "accessibility": 52,
     "content": 46,
     "gigw": 36,
     "performance": 67,
-    "identity": 76
+    "identity": 56
   },
   "status": "poor",
   "issues": [
@@ -543,6 +544,11 @@
       "ev": "www.kudumbashree.org"
     },
     {
+      "id": "id.domain_expiry",
+      "sev": "H",
+      "ev": "11 days left"
+    },
+    {
       "id": "sec.hsts",
       "sev": "M"
     },
@@ -579,12 +585,12 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "8248.792ms"
+      "ev": "5500.771999999999ms"
     },
     {
       "id": "perf.weight",
       "sev": "M",
-      "ev": "5.2MB"
+      "ev": "5.1MB"
     },
     {
       "id": "perf.tap_targets",
@@ -644,7 +650,7 @@
     {
       "id": "perf.cls",
       "sev": "L",
-      "ev": "0.32"
+      "ev": "0.33"
     },
     {
       "id": "perf.images",
@@ -670,6 +676,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-23",
+      "up": true,
+      "score": 45
+    },
     {
       "d": "2026-12-22",
       "up": true,
@@ -1114,12 +1125,7 @@
       "d": "2026-09-24",
       "up": false,
       "score": 47
-    },
-    {
-      "d": "2026-09-23",
-      "up": false,
-      "score": 47
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }
