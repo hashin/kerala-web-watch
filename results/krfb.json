@@ -38,28 +38,28 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-23T01:59:22.816Z",
-    "run": "1797991140428",
+    "at": "2026-12-24T02:10:43.306Z",
+    "run": "1798078217179",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 0,
-      "accessibility": 91,
-      "best_practices": 100,
-      "seo": 82
+      "performance": 31,
+      "accessibility": 85,
+      "best_practices": 77,
+      "seo": 69
     },
     "axe": {
       "critical": 0,
-      "serious": 0,
-      "moderate": 3,
+      "serious": 3,
+      "moderate": 11,
       "minor": 0
     },
     "crawl": {
-      "pages": 0,
-      "pdfs": 0,
+      "pages": 10,
+      "pdfs": 1,
       "broken": 0
     },
     "tech": {
-      "cms": null,
+      "cms": "WordPress 7.2",
       "server": "nginx",
       "jquery": null
     },
@@ -90,8 +90,7 @@
       },
       {
         "id": "avail.blank",
-        "r": "fail",
-        "ev": "51 visible characters"
+        "r": "pass"
       },
       {
         "id": "avail.under_construction",
@@ -139,23 +138,24 @@
       },
       {
         "id": "sec.csp",
-        "r": "pass"
+        "r": "fail"
       },
       {
         "id": "sec.xfo",
-        "r": "pass"
+        "r": "fail"
       },
       {
         "id": "sec.xcto",
-        "r": "pass"
+        "r": "fail"
       },
       {
         "id": "sec.referrer",
-        "r": "pass"
+        "r": "fail"
       },
       {
         "id": "sec.server_banner",
-        "r": "pass"
+        "r": "fail",
+        "ev": "PHP/8.4.29, PleskLin"
       },
       {
         "id": "sec.vuln_js",
@@ -175,12 +175,13 @@
       },
       {
         "id": "a11y.axe_serious",
-        "r": "pass"
+        "r": "fail",
+        "ev": "3 serious violation(s)"
       },
       {
         "id": "a11y.axe_moderate_minor",
         "r": "fail",
-        "ev": "3 moderate/minor violation(s)"
+        "ev": "11 moderate/minor violation(s)"
       },
       {
         "id": "a11y.lang",
@@ -192,7 +193,8 @@
       },
       {
         "id": "a11y.contrast",
-        "r": "pass"
+        "r": "fail",
+        "ev": "2 low-contrast element(s)"
       },
       {
         "id": "a11y.headings",
@@ -214,16 +216,17 @@
       {
         "id": "a11y.lighthouse",
         "r": "pass",
-        "ev": "91/100"
+        "ev": "85/100"
       },
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "0/100"
+        "ev": "31/100"
       },
       {
         "id": "perf.lcp",
-        "r": "na"
+        "r": "fail",
+        "ev": "6515.495000000002ms"
       },
       {
         "id": "perf.cls",
@@ -239,15 +242,16 @@
       },
       {
         "id": "perf.tap_targets",
-        "r": "fail"
-      },
-      {
-        "id": "perf.images",
         "r": "pass"
       },
       {
+        "id": "perf.images",
+        "r": "fail"
+      },
+      {
         "id": "content.copyright_year",
-        "r": "na"
+        "r": "fail",
+        "ev": "copyright year 2023"
       },
       {
         "id": "content.last_updated",
@@ -264,7 +268,8 @@
       },
       {
         "id": "content.legacy_font",
-        "r": "pass"
+        "r": "fail",
+        "ev": "ml-user"
       },
       {
         "id": "content.obsolete_tech",
@@ -308,7 +313,7 @@
       },
       {
         "id": "gigw.contact",
-        "r": "fail"
+        "r": "pass"
       },
       {
         "id": "gigw.feedback",
@@ -324,7 +329,7 @@
       },
       {
         "id": "gigw.terms",
-        "r": "fail"
+        "r": "pass"
       },
       {
         "id": "gigw.copyright_policy",
@@ -356,7 +361,7 @@
       },
       {
         "id": "gigw.search",
-        "r": "fail"
+        "r": "pass"
       },
       {
         "id": "gigw.ownership",
@@ -377,11 +382,11 @@
       },
       {
         "id": "id.domain_expiry",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "id.www_consistency",
-        "r": "fail"
+        "r": "pass"
       },
       {
         "id": "id.robots",
@@ -393,12 +398,11 @@
       },
       {
         "id": "id.soft_404",
-        "r": "fail",
-        "ev": "a nonexistent path returned 200"
+        "r": "pass"
       },
       {
         "id": "id.canonical",
-        "r": "fail"
+        "r": "pass"
       },
       {
         "id": "id.charset_doctype",
@@ -406,7 +410,8 @@
       },
       {
         "id": "id.tech",
-        "r": "pass"
+        "r": "pass",
+        "ev": "WordPress 7.2"
       },
       {
         "id": "id.third_party",
@@ -416,26 +421,30 @@
     "screenshot": {
       "desktop": "krfb.webp",
       "mobile": "krfb-m.webp",
-      "phash": "ffffe70000ffffff"
+      "phash": "00ffff010f0c0000"
     },
     "outlinks": []
   },
-  "score": null,
-  "status": "broken",
+  "score": {
+    "overall": 58,
+    "security": 64,
+    "accessibility": 72,
+    "content": 46,
+    "gigw": 6,
+    "performance": 86,
+    "identity": 80
+  },
+  "status": "needs-work",
   "issues": [
-    {
-      "id": "avail.blank",
-      "sev": "C",
-      "ev": "51 visible characters"
-    },
     {
       "id": "content.last_updated",
       "sev": "H",
       "ev": "no \"last updated\" date found"
     },
     {
-      "id": "gigw.contact",
-      "sev": "H"
+      "id": "content.legacy_font",
+      "sev": "H",
+      "ev": "ml-user"
     },
     {
       "id": "gigw.rti",
@@ -449,6 +458,25 @@
     {
       "id": "sec.hsts",
       "sev": "M"
+    },
+    {
+      "id": "sec.xfo",
+      "sev": "M"
+    },
+    {
+      "id": "a11y.axe_serious",
+      "sev": "M",
+      "ev": "3 serious violation(s)"
+    },
+    {
+      "id": "a11y.contrast",
+      "sev": "M",
+      "ev": "2 low-contrast element(s)"
+    },
+    {
+      "id": "content.copyright_year",
+      "sev": "M",
+      "ev": "copyright year 2023"
     },
     {
       "id": "gigw.sitemap",
@@ -471,13 +499,31 @@
       "sev": "M"
     },
     {
-      "id": "perf.tap_targets",
-      "sev": "M"
+      "id": "perf.lcp",
+      "sev": "M",
+      "ev": "6515.495000000002ms"
+    },
+    {
+      "id": "sec.csp",
+      "sev": "L"
+    },
+    {
+      "id": "sec.xcto",
+      "sev": "L"
+    },
+    {
+      "id": "sec.referrer",
+      "sev": "L"
+    },
+    {
+      "id": "sec.server_banner",
+      "sev": "L",
+      "ev": "PHP/8.4.29, PleskLin"
     },
     {
       "id": "a11y.axe_moderate_minor",
       "sev": "L",
-      "ev": "3 moderate/minor violation(s)"
+      "ev": "11 moderate/minor violation(s)"
     },
     {
       "id": "a11y.headings",
@@ -490,10 +536,6 @@
     },
     {
       "id": "gigw.feedback",
-      "sev": "L"
-    },
-    {
-      "id": "gigw.terms",
       "sev": "L"
     },
     {
@@ -517,28 +559,20 @@
       "sev": "L"
     },
     {
-      "id": "gigw.search",
+      "id": "perf.images",
       "sev": "L"
-    },
-    {
-      "id": "id.www_consistency",
-      "sev": "L"
-    },
-    {
-      "id": "id.soft_404",
-      "sev": "L",
-      "ev": "a nonexistent path returned 200"
     },
     {
       "id": "gigw.emblem",
       "sev": "I"
-    },
-    {
-      "id": "id.canonical",
-      "sev": "I"
     }
   ],
   "history": [
+    {
+      "d": "2026-12-24",
+      "up": true,
+      "score": 58
+    },
     {
       "d": "2026-12-23",
       "up": false,
@@ -983,12 +1017,7 @@
       "d": "2026-09-25",
       "up": true,
       "score": 58
-    },
-    {
-      "d": "2026-09-24",
-      "up": true,
-      "score": 58
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

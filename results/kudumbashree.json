@@ -35,11 +35,11 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-23T01:43:10.885Z",
-    "run": "1797990144094",
+    "at": "2026-12-24T01:49:35.189Z",
+    "run": "1798076917239",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 52,
+      "performance": 47,
       "accessibility": 69,
       "best_practices": 92,
       "seo": 83
@@ -95,7 +95,8 @@
       },
       {
         "id": "avail.ttfb",
-        "r": "pass"
+        "r": "warn",
+        "ev": "4027ms"
       },
       {
         "id": "avail.geo_blocked",
@@ -220,17 +221,17 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "52/100"
+        "ev": "47/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "5500.771999999999ms"
+        "ev": "5977.986ms"
       },
       {
         "id": "perf.cls",
         "r": "fail",
-        "ev": "0.33"
+        "ev": "0.32"
       },
       {
         "id": "perf.weight",
@@ -385,7 +386,7 @@
       {
         "id": "id.domain_expiry",
         "r": "fail",
-        "ev": "11 days left"
+        "ev": "10 days left"
       },
       {
         "id": "id.www_consistency",
@@ -440,7 +441,7 @@
       },
       {
         "host": "youtube.com",
-        "count": 4,
+        "count": 5,
         "texts": [
           "Kudumbashree YouTube Channel"
         ]
@@ -546,7 +547,12 @@
     {
       "id": "id.domain_expiry",
       "sev": "H",
-      "ev": "11 days left"
+      "ev": "10 days left"
+    },
+    {
+      "id": "avail.ttfb",
+      "sev": "M",
+      "ev": "4027ms"
     },
     {
       "id": "sec.hsts",
@@ -585,7 +591,7 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "5500.771999999999ms"
+      "ev": "5977.986ms"
     },
     {
       "id": "perf.weight",
@@ -650,7 +656,7 @@
     {
       "id": "perf.cls",
       "sev": "L",
-      "ev": "0.33"
+      "ev": "0.32"
     },
     {
       "id": "perf.images",
@@ -676,6 +682,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-24",
+      "up": true,
+      "score": 45
+    },
     {
       "d": "2026-12-23",
       "up": true,
@@ -1120,12 +1131,7 @@
       "d": "2026-09-25",
       "up": false,
       "score": 47
-    },
-    {
-      "d": "2026-09-24",
-      "up": false,
-      "score": 47
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

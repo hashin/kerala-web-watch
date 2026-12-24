@@ -35,8 +35,8 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-02T17:34:09.644Z",
-    "run": "1796232803605",
+    "at": "2026-12-24T02:23:56.049Z",
+    "run": "1798078984060",
     "vantage": "gh-us",
     "lighthouse": {
       "performance": 61,
@@ -53,7 +53,7 @@
     "crawl": {
       "pages": 30,
       "pdfs": 0,
-      "broken": 0
+      "broken": 1
     },
     "tech": {
       "cms": "Drupal 11",
@@ -227,7 +227,7 @@
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "9043.099000000002ms"
+        "ev": "10840.97ms"
       },
       {
         "id": "perf.cls",
@@ -282,7 +282,8 @@
       },
       {
         "id": "content.broken_links",
-        "r": "pass"
+        "r": "warn",
+        "ev": "1/30 crawled link(s) broken (https://meeting.lsgkerala.gov.in/Pages/StateWiseDashBoard.aspx)"
       },
       {
         "id": "content.broken_pdfs",
@@ -547,6 +548,11 @@
       "ev": "ml-user"
     },
     {
+      "id": "content.broken_links",
+      "sev": "H",
+      "ev": "1/30 crawled link(s) broken (https://meeting.lsgkerala.gov.in/Pages/StateWiseDashBoard.aspx)"
+    },
+    {
       "id": "gigw.rti",
       "sev": "H"
     },
@@ -584,7 +590,7 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "9043.099000000002ms"
+      "ev": "10840.97ms"
     },
     {
       "id": "perf.weight",
@@ -661,6 +667,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-24",
+      "up": false,
+      "score": null
+    },
     {
       "d": "2026-12-23",
       "up": false,
@@ -1105,12 +1116,7 @@
       "d": "2026-09-25",
       "up": true,
       "score": null
-    },
-    {
-      "d": "2026-09-24",
-      "up": true,
-      "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

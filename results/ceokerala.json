@@ -35,18 +35,18 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-23T01:47:22.728Z",
-    "run": "1797990396289",
+    "at": "2026-12-24T01:55:32.701Z",
+    "run": "1798077286126",
     "vantage": "gh-us",
     "lighthouse": {
       "performance": 43,
       "accessibility": 77,
-      "best_practices": 88,
+      "best_practices": 92,
       "seo": 92
     },
     "axe": {
       "critical": 6,
-      "serious": 2,
+      "serious": 5,
       "moderate": 22,
       "minor": 0
     },
@@ -174,7 +174,7 @@
       {
         "id": "a11y.axe_serious",
         "r": "fail",
-        "ev": "2 serious violation(s)"
+        "ev": "5 serious violation(s)"
       },
       {
         "id": "a11y.axe_moderate_minor",
@@ -191,7 +191,8 @@
       },
       {
         "id": "a11y.contrast",
-        "r": "pass"
+        "r": "fail",
+        "ev": "3 low-contrast element(s)"
       },
       {
         "id": "a11y.headings",
@@ -224,7 +225,7 @@
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "13139.423250000002ms"
+        "ev": "13413.580750000001ms"
       },
       {
         "id": "perf.cls",
@@ -467,9 +468,9 @@
     ]
   },
   "score": {
-    "overall": 66,
+    "overall": 63,
     "security": 80,
-    "accessibility": 60,
+    "accessibility": 50,
     "content": 56,
     "gigw": 32,
     "performance": 76,
@@ -500,7 +501,12 @@
     {
       "id": "a11y.axe_serious",
       "sev": "M",
-      "ev": "2 serious violation(s)"
+      "ev": "5 serious violation(s)"
+    },
+    {
+      "id": "a11y.contrast",
+      "sev": "M",
+      "ev": "3 low-contrast element(s)"
     },
     {
       "id": "gigw.sitemap",
@@ -521,7 +527,7 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "13139.423250000002ms"
+      "ev": "13413.580750000001ms"
     },
     {
       "id": "perf.tap_targets",
@@ -590,6 +596,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-24",
+      "up": true,
+      "score": 63
+    },
     {
       "d": "2026-12-23",
       "up": true,
@@ -1034,12 +1045,7 @@
       "d": "2026-09-25",
       "up": true,
       "score": 64
-    },
-    {
-      "d": "2026-09-24",
-      "up": true,
-      "score": 62
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

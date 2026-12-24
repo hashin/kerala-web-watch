@@ -35,29 +35,29 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-23T01:51:48.371Z",
-    "run": "1797990483553",
+    "at": "2026-12-24T01:51:57.029Z",
+    "run": "1798077005419",
     "vantage": "gh-us",
     "lighthouse": {
       "performance": 23,
-      "accessibility": 84,
-      "best_practices": 77,
+      "accessibility": 83,
+      "best_practices": 73,
       "seo": 69
     },
     "axe": {
       "critical": 0,
       "serious": 13,
-      "moderate": 1,
+      "moderate": 2,
       "minor": 9
     },
     "crawl": {
       "pages": 30,
       "pdfs": 0,
-      "broken": 5
+      "broken": 7
     },
     "tech": {
       "cms": "WordPress 6.9.12",
-      "server": "Apache/2.4.41 (Ubuntu)",
+      "server": "Apache",
       "jquery": null
     },
     "checks": [
@@ -115,19 +115,20 @@
       },
       {
         "id": "sec.cert_valid",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "sec.cert_expiry",
-        "r": "na"
+        "r": "warn",
+        "ev": "24 days left"
       },
       {
         "id": "sec.tls_version",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "sec.hsts",
-        "r": "fail"
+        "r": "pass"
       },
       {
         "id": "sec.mixed_content",
@@ -152,8 +153,7 @@
       },
       {
         "id": "sec.server_banner",
-        "r": "fail",
-        "ev": "Apache/2.4.41 (Ubuntu)"
+        "r": "pass"
       },
       {
         "id": "sec.vuln_js",
@@ -179,7 +179,7 @@
       {
         "id": "a11y.axe_moderate_minor",
         "r": "fail",
-        "ev": "10 moderate/minor violation(s)"
+        "ev": "11 moderate/minor violation(s)"
       },
       {
         "id": "a11y.lang",
@@ -208,13 +208,12 @@
       },
       {
         "id": "a11y.keyboard",
-        "r": "warn",
-        "ev": "tabindex=\"-1\" alongside outline:none"
+        "r": "pass"
       },
       {
         "id": "a11y.lighthouse",
         "r": "pass",
-        "ev": "84/100"
+        "ev": "83/100"
       },
       {
         "id": "perf.lighthouse",
@@ -224,7 +223,7 @@
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "27868.584999999992ms"
+        "ev": "12268.907000000001ms"
       },
       {
         "id": "perf.cls",
@@ -232,8 +231,8 @@
       },
       {
         "id": "perf.weight",
-        "r": "fail",
-        "ev": "12.1MB"
+        "r": "warn",
+        "ev": "7.3MB"
       },
       {
         "id": "perf.viewport",
@@ -280,7 +279,7 @@
       {
         "id": "content.broken_links",
         "r": "fail",
-        "ev": "5/30 crawled link(s) broken (https://asapkerala.gov.in/about-us#journey, https://asapkerala.gov.in/about-us#statistics, https://asapkerala.gov.in/about-us#bod, ...)"
+        "ev": "7/30 crawled link(s) broken (https://asapkerala.gov.in/about-us#leadership, https://asapkerala.gov.in/#, https://asapkerala.gov.in/initiatives/, ...)"
       },
       {
         "id": "content.broken_pdfs",
@@ -385,19 +384,19 @@
       },
       {
         "id": "id.www_consistency",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "id.robots",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "id.sitemap_xml",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "id.soft_404",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "id.canonical",
@@ -415,15 +414,20 @@
       {
         "id": "id.third_party",
         "r": "warn",
-        "ev": "https://www.googletagmanager.com/gtag/destination?id=AW-10874463688&amp;cx=c&amp;gtm=4e6cg1, https://www.googletagmanager.com/gtag/js?id=G-4C11NLKBKN&amp;cx=c&amp;gtm=4e6cg1, https://connect.facebook.net/en_US/fbevents.js, https://www.googletagmanager.com/gtag/js?id=G-4EHT62GRK7&amp;cx=c&amp;gtm=4e6cg1, https://connect.facebook.net/signals/config/778306650723406?v=2.9.451&amp;r=stable&amp;domain=asapkerala.gov.in&amp;hme=2bce2dea3ba0746c8e86d56d719d9d40e07a31e69680ad8741fdaa160fc9a329&amp;ex_mb=________________________________8AAAQAAAHIAADAEAADgAAAAAAAPAAUAABBI, https://connect.facebook.net/en_US/fbevents.js, https://www.googletagmanager.com/gtm.js?id=GTM-5MBT2H6R, https://www.googletagmanager.com/gtm.js?id=GTM-KVRDB4V7, https://www.googletagmanager.com/gtag/js?id=G-GVCZFZ6DCC, https://googleads.g.doubleclick.net/pagead/viewthroughconversion/10874463688/?random=1797990533089&amp;cv=11&amp;fst=1797990533089&amp;fmt=4&amp;bg=ffffff&amp;guid=ON&amp;async=1&amp;gtm=45be6cg1v9218194902z89173739260za20gzb9173739260zd9173739260xeaxf1&amp;gcd=13l3l3l3l1l1&amp;dma=0&amp;tag_exp=115938465~115938468~120213116~120385422~121049589~123322201~124411062~124896445~125040403~125040411&amp;u_w=1280&amp;u_h=800&amp;url=https%3A%2F%2Fasapkerala.gov.in%2F&amp;rcb=4&amp;frm=0&amp;tiba=Additional%20Skill%20Acquisition%20Programme%20Kerala&amp;hn=www.googleadservices.com&amp;npa=0&amp;pscdl=noapi&amp;auid=1189981429.1797990518&amp;uaa=x86&amp;uab=64&amp;uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&amp;uamb=0&amp;uam=&amp;uap=Windows&amp;uapv=&amp;uaw=0&amp;_tu=CA&amp;ept=9"
+        "ev": "https://www.googletagmanager.com/gtag/destination?id=AW-10874463688&amp;cx=c&amp;gtm=4e6cg1, https://www.googletagmanager.com/gtag/js?id=G-4C11NLKBKN&amp;cx=c&amp;gtm=4e6cg1, https://www.googletagmanager.com/gtag/js?id=G-GVCZFZ6DCC&amp;cx=c&amp;gtm=4e6cg1, https://connect.facebook.net/signals/config/778306650723406?v=2.9.451&amp;r=stable&amp;domain=asapkerala.gov.in&amp;hme=2bce2dea3ba0746c8e86d56d719d9d40e07a31e69680ad8741fdaa160fc9a329&amp;ex_mb=________________________________8AAAQAAAHIAADAEAADgAAAAAAAPAAUAABBI, https://connect.facebook.net/en_US/fbevents.js, https://www.googletagmanager.com/gtag/js?id=G-4EHT62GRK7&amp;cx=c&amp;gtm=4e6cg1, https://connect.facebook.net/en_US/fbevents.js, https://www.googletagmanager.com/gtm.js?id=GTM-5MBT2H6R, https://www.googletagmanager.com/gtm.js?id=GTM-KVRDB4V7, https://www.googletagmanager.com/gtag/js?id=G-GVCZFZ6DCC, https://googleads.g.doubleclick.net/pagead/viewthroughconversion/10874463688/?random=1798077013606&amp;cv=11&amp;fst=1798077013606&amp;fmt=4&amp;bg=ffffff&amp;guid=ON&amp;async=1&amp;gtm=45be6cg1v9218194902z89173739260za20gzb9173739260zd9173739260xeaxf1&amp;gcd=13l3l3l3l1l1&amp;dma=0&amp;tag_exp=115616986~115938466~115938469~120213116~120385422~121049589~123322201~124896444~125040403~125040411&amp;u_w=1280&amp;u_h=800&amp;url=https%3A%2F%2Fasapkerala.gov.in%2F&amp;rcb=9&amp;frm=0&amp;tiba=Additional%20Skill%20Acquisition%20Programme%20Kerala&amp;hn=www.googleadservices.com&amp;npa=0&amp;pscdl=noapi&amp;auid=2006128921.1798077012&amp;uaa=x86&amp;uab=64&amp;uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&amp;uamb=0&amp;uam=&amp;uap=Windows&amp;uapv=&amp;uaw=0&amp;_tu=CA&amp;ept=9"
       }
     ],
     "screenshot": {
       "desktop": "asapkerala.webp",
       "mobile": "asapkerala-m.webp",
-      "phash": "ffffbdbc8418841f"
+      "phash": "ff3f3f878383823f"
     },
     "outlinks": [
+      {
+        "host": "gspeech.io",
+        "count": 1,
+        "texts": []
+      },
       {
         "host": "bhashini.gov.in",
         "count": 1,
@@ -487,16 +491,21 @@
     ]
   },
   "score": {
-    "overall": 64,
-    "security": 62,
-    "accessibility": 80,
+    "overall": 66,
+    "security": 66,
+    "accessibility": 82,
     "content": 36,
     "gigw": 46,
-    "performance": 66,
+    "performance": 71,
     "identity": 100
   },
   "status": "needs-work",
   "issues": [
+    {
+      "id": "sec.cert_expiry",
+      "sev": "H",
+      "ev": "24 days left"
+    },
     {
       "id": "sec.mixed_content",
       "sev": "H",
@@ -515,11 +524,7 @@
     {
       "id": "content.broken_links",
       "sev": "H",
-      "ev": "5/30 crawled link(s) broken (https://asapkerala.gov.in/about-us#journey, https://asapkerala.gov.in/about-us#statistics, https://asapkerala.gov.in/about-us#bod, ...)"
-    },
-    {
-      "id": "sec.hsts",
-      "sev": "M"
+      "ev": "7/30 crawled link(s) broken (https://asapkerala.gov.in/about-us#leadership, https://asapkerala.gov.in/#, https://asapkerala.gov.in/initiatives/, ...)"
     },
     {
       "id": "a11y.axe_serious",
@@ -541,12 +546,12 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "27868.584999999992ms"
+      "ev": "12268.907000000001ms"
     },
     {
       "id": "perf.weight",
       "sev": "M",
-      "ev": "12.1MB"
+      "ev": "7.3MB"
     },
     {
       "id": "perf.tap_targets",
@@ -557,24 +562,14 @@
       "sev": "L"
     },
     {
-      "id": "sec.server_banner",
-      "sev": "L",
-      "ev": "Apache/2.4.41 (Ubuntu)"
-    },
-    {
       "id": "a11y.axe_moderate_minor",
       "sev": "L",
-      "ev": "10 moderate/minor violation(s)"
+      "ev": "11 moderate/minor violation(s)"
     },
     {
       "id": "a11y.headings",
       "sev": "L",
       "ev": "heading levels skipped"
-    },
-    {
-      "id": "a11y.keyboard",
-      "sev": "L",
-      "ev": "tabindex=\"-1\" alongside outline:none"
     },
     {
       "id": "content.console_errors",
@@ -612,10 +607,15 @@
     {
       "id": "id.third_party",
       "sev": "I",
-      "ev": "https://www.googletagmanager.com/gtag/destination?id=AW-10874463688&amp;cx=c&amp;gtm=4e6cg1, https://www.googletagmanager.com/gtag/js?id=G-4C11NLKBKN&amp;cx=c&amp;gtm=4e6cg1, https://connect.facebook.net/en_US/fbevents.js, https://www.googletagmanager.com/gtag/js?id=G-4EHT62GRK7&amp;cx=c&amp;gtm=4e6cg1, https://connect.facebook.net/signals/config/778306650723406?v=2.9.451&amp;r=stable&amp;domain=asapkerala.gov.in&amp;hme=2bce2dea3ba0746c8e86d56d719d9d40e07a31e69680ad8741fdaa160fc9a329&amp;ex_mb=________________________________8AAAQAAAHIAADAEAADgAAAAAAAPAAUAABBI, https://connect.facebook.net/en_US/fbevents.js, https://www.googletagmanager.com/gtm.js?id=GTM-5MBT2H6R, https://www.googletagmanager.com/gtm.js?id=GTM-KVRDB4V7, https://www.googletagmanager.com/gtag/js?id=G-GVCZFZ6DCC, https://googleads.g.doubleclick.net/pagead/viewthroughconversion/10874463688/?random=1797990533089&amp;cv=11&amp;fst=1797990533089&amp;fmt=4&amp;bg=ffffff&amp;guid=ON&amp;async=1&amp;gtm=45be6cg1v9218194902z89173739260za20gzb9173739260zd9173739260xeaxf1&amp;gcd=13l3l3l3l1l1&amp;dma=0&amp;tag_exp=115938465~115938468~120213116~120385422~121049589~123322201~124411062~124896445~125040403~125040411&amp;u_w=1280&amp;u_h=800&amp;url=https%3A%2F%2Fasapkerala.gov.in%2F&amp;rcb=4&amp;frm=0&amp;tiba=Additional%20Skill%20Acquisition%20Programme%20Kerala&amp;hn=www.googleadservices.com&amp;npa=0&amp;pscdl=noapi&amp;auid=1189981429.1797990518&amp;uaa=x86&amp;uab=64&amp;uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&amp;uamb=0&amp;uam=&amp;uap=Windows&amp;uapv=&amp;uaw=0&amp;_tu=CA&amp;ept=9"
+      "ev": "https://www.googletagmanager.com/gtag/destination?id=AW-10874463688&amp;cx=c&amp;gtm=4e6cg1, https://www.googletagmanager.com/gtag/js?id=G-4C11NLKBKN&amp;cx=c&amp;gtm=4e6cg1, https://www.googletagmanager.com/gtag/js?id=G-GVCZFZ6DCC&amp;cx=c&amp;gtm=4e6cg1, https://connect.facebook.net/signals/config/778306650723406?v=2.9.451&amp;r=stable&amp;domain=asapkerala.gov.in&amp;hme=2bce2dea3ba0746c8e86d56d719d9d40e07a31e69680ad8741fdaa160fc9a329&amp;ex_mb=________________________________8AAAQAAAHIAADAEAADgAAAAAAAPAAUAABBI, https://connect.facebook.net/en_US/fbevents.js, https://www.googletagmanager.com/gtag/js?id=G-4EHT62GRK7&amp;cx=c&amp;gtm=4e6cg1, https://connect.facebook.net/en_US/fbevents.js, https://www.googletagmanager.com/gtm.js?id=GTM-5MBT2H6R, https://www.googletagmanager.com/gtm.js?id=GTM-KVRDB4V7, https://www.googletagmanager.com/gtag/js?id=G-GVCZFZ6DCC, https://googleads.g.doubleclick.net/pagead/viewthroughconversion/10874463688/?random=1798077013606&amp;cv=11&amp;fst=1798077013606&amp;fmt=4&amp;bg=ffffff&amp;guid=ON&amp;async=1&amp;gtm=45be6cg1v9218194902z89173739260za20gzb9173739260zd9173739260xeaxf1&amp;gcd=13l3l3l3l1l1&amp;dma=0&amp;tag_exp=115616986~115938466~115938469~120213116~120385422~121049589~123322201~124896444~125040403~125040411&amp;u_w=1280&amp;u_h=800&amp;url=https%3A%2F%2Fasapkerala.gov.in%2F&amp;rcb=9&amp;frm=0&amp;tiba=Additional%20Skill%20Acquisition%20Programme%20Kerala&amp;hn=www.googleadservices.com&amp;npa=0&amp;pscdl=noapi&amp;auid=2006128921.1798077012&amp;uaa=x86&amp;uab=64&amp;uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&amp;uamb=0&amp;uam=&amp;uap=Windows&amp;uapv=&amp;uaw=0&amp;_tu=CA&amp;ept=9"
     }
   ],
   "history": [
+    {
+      "d": "2026-12-24",
+      "up": true,
+      "score": 66
+    },
     {
       "d": "2026-12-23",
       "up": true,
@@ -1060,12 +1060,7 @@
       "d": "2026-09-24",
       "up": true,
       "score": 64
-    },
-    {
-      "d": "2026-09-23",
-      "up": true,
-      "score": 60
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

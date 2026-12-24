@@ -35,10 +35,15 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-23T01:59:00.426Z",
-    "run": "1797991098944",
+    "at": "2026-12-24T02:10:17.177Z",
+    "run": "1798078176405",
     "vantage": "gh-us",
-    "lighthouse": null,
+    "lighthouse": {
+      "performance": 33,
+      "accessibility": 69,
+      "best_practices": 73,
+      "seo": 75
+    },
     "axe": {
       "critical": 0,
       "serious": 12,
@@ -46,7 +51,7 @@
       "minor": 1
     },
     "crawl": {
-      "pages": 14,
+      "pages": 15,
       "pdfs": 10,
       "broken": 4
     },
@@ -209,24 +214,28 @@
       },
       {
         "id": "a11y.lighthouse",
-        "r": "na"
+        "r": "pass",
+        "ev": "69/100"
       },
       {
         "id": "perf.lighthouse",
-        "r": "na"
+        "r": "pass",
+        "ev": "33/100"
       },
       {
         "id": "perf.lcp",
-        "r": "na"
+        "r": "fail",
+        "ev": "51359.385499999975ms"
       },
       {
         "id": "perf.cls",
-        "r": "na"
+        "r": "fail",
+        "ev": "0.60"
       },
       {
         "id": "perf.weight",
         "r": "fail",
-        "ev": "9.4MB"
+        "ev": "9.3MB"
       },
       {
         "id": "perf.viewport",
@@ -234,11 +243,11 @@
       },
       {
         "id": "perf.tap_targets",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "perf.images",
-        "r": "na"
+        "r": "fail"
       },
       {
         "id": "content.copyright_year",
@@ -273,7 +282,7 @@
       {
         "id": "content.broken_links",
         "r": "fail",
-        "ev": "4/14 crawled link(s) broken (https://kfdc.kerala.gov.in/2024/01/03/notification-for-coffee-arabica-pepper-auction/, https://kfdc.kerala.gov.in/our-products/, https://kfdc.kerala.gov.in/notification-tender/, ...)"
+        "ev": "4/15 crawled link(s) broken (https://kfdc.kerala.gov.in/2024/01/03/notification-for-coffee-arabica-pepper-auction/, https://kfdc.kerala.gov.in/our-products/, https://kfdc.kerala.gov.in/notification-tender/, ...)"
       },
       {
         "id": "content.broken_pdfs",
@@ -458,15 +467,15 @@
     ]
   },
   "score": {
-    "overall": 50,
+    "overall": 48,
     "security": 28,
     "accessibility": 70,
     "content": 32,
     "gigw": 18,
-    "performance": 90,
+    "performance": 72,
     "identity": 92
   },
-  "status": "down",
+  "status": "poor",
   "issues": [
     {
       "id": "sec.mixed_content",
@@ -491,7 +500,7 @@
     {
       "id": "content.broken_links",
       "sev": "H",
-      "ev": "4/14 crawled link(s) broken (https://kfdc.kerala.gov.in/2024/01/03/notification-for-coffee-arabica-pepper-auction/, https://kfdc.kerala.gov.in/our-products/, https://kfdc.kerala.gov.in/notification-tender/, ...)"
+      "ev": "4/15 crawled link(s) broken (https://kfdc.kerala.gov.in/2024/01/03/notification-for-coffee-arabica-pepper-auction/, https://kfdc.kerala.gov.in/our-products/, https://kfdc.kerala.gov.in/notification-tender/, ...)"
     },
     {
       "id": "sec.hsts",
@@ -532,9 +541,14 @@
       "sev": "M"
     },
     {
+      "id": "perf.lcp",
+      "sev": "M",
+      "ev": "51359.385499999975ms"
+    },
+    {
       "id": "perf.weight",
       "sev": "M",
-      "ev": "9.4MB"
+      "ev": "9.3MB"
     },
     {
       "id": "sec.csp",
@@ -605,6 +619,15 @@
       "sev": "L"
     },
     {
+      "id": "perf.cls",
+      "sev": "L",
+      "ev": "0.60"
+    },
+    {
+      "id": "perf.images",
+      "sev": "L"
+    },
+    {
       "id": "id.robots",
       "sev": "L",
       "ev": "robots.txt returned 404"
@@ -620,6 +643,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-24",
+      "up": true,
+      "score": 48
+    },
     {
       "d": "2026-12-23",
       "up": false,
@@ -1064,12 +1092,7 @@
       "d": "2026-09-24",
       "up": false,
       "score": null
-    },
-    {
-      "d": "2026-09-23",
-      "up": true,
-      "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

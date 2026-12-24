@@ -37,11 +37,11 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-23T01:59:51.473Z",
-    "run": "1797991126858",
+    "at": "2026-12-24T02:05:38.539Z",
+    "run": "1798077858618",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 59,
+      "performance": 54,
       "accessibility": 71,
       "best_practices": 92,
       "seo": 75
@@ -223,12 +223,12 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "59/100"
+        "ev": "54/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "38856.18749558722ms"
+        "ev": "26022.38532904954ms"
       },
       {
         "id": "perf.cls",
@@ -270,7 +270,8 @@
       },
       {
         "id": "content.legacy_font",
-        "r": "pass"
+        "r": "fail",
+        "ev": "ml-"
       },
       {
         "id": "content.obsolete_tech",
@@ -471,10 +472,10 @@
     ]
   },
   "score": {
-    "overall": 44,
+    "overall": 41,
     "security": 46,
     "accessibility": 32,
-    "content": 58,
+    "content": 38,
     "gigw": 2,
     "performance": 76,
     "identity": 80
@@ -505,6 +506,11 @@
       "id": "content.last_updated",
       "sev": "H",
       "ev": "no \"last updated\" date found"
+    },
+    {
+      "id": "content.legacy_font",
+      "sev": "H",
+      "ev": "ml-"
     },
     {
       "id": "content.broken_links",
@@ -557,7 +563,7 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "38856.18749558722ms"
+      "ev": "26022.38532904954ms"
     },
     {
       "id": "perf.weight",
@@ -634,6 +640,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-24",
+      "up": true,
+      "score": 41
+    },
     {
       "d": "2026-12-23",
       "up": true,
@@ -1078,12 +1089,7 @@
       "d": "2026-09-25",
       "up": true,
       "score": 41
-    },
-    {
-      "d": "2026-09-24",
-      "up": true,
-      "score": 41
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

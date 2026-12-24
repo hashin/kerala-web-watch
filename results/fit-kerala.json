@@ -35,11 +35,11 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-23T01:38:16.074Z",
-    "run": "1797989851922",
+    "at": "2026-12-24T01:47:38.930Z",
+    "run": "1798076810065",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 58,
+      "performance": 55,
       "accessibility": 83,
       "best_practices": 96,
       "seo": 82
@@ -119,8 +119,7 @@
       },
       {
         "id": "sec.cert_expiry",
-        "r": "warn",
-        "ev": "29 days left"
+        "r": "pass"
       },
       {
         "id": "sec.tls_version",
@@ -220,12 +219,12 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "58/100"
+        "ev": "55/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "10130.950999999997ms"
+        "ev": "10008.859ms"
       },
       {
         "id": "perf.cls",
@@ -268,7 +267,7 @@
       {
         "id": "content.legacy_font",
         "r": "fail",
-        "ev": "ml-user"
+        "ev": "ml-"
       },
       {
         "id": "content.obsolete_tech",
@@ -449,21 +448,16 @@
     ]
   },
   "score": {
-    "overall": 49,
-    "security": 38,
+    "overall": 51,
+    "security": 48,
     "accessibility": 54,
     "content": 52,
     "gigw": 18,
     "performance": 81,
     "identity": 72
   },
-  "status": "poor",
+  "status": "needs-work",
   "issues": [
-    {
-      "id": "sec.cert_expiry",
-      "sev": "H",
-      "ev": "29 days left"
-    },
     {
       "id": "sec.vuln_js",
       "sev": "H",
@@ -482,7 +476,7 @@
     {
       "id": "content.legacy_font",
       "sev": "H",
-      "ev": "ml-user"
+      "ev": "ml-"
     },
     {
       "id": "id.gov_domain",
@@ -530,7 +524,7 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "10130.950999999997ms"
+      "ev": "10008.859ms"
     },
     {
       "id": "perf.weight",
@@ -623,6 +617,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-24",
+      "up": true,
+      "score": 51
+    },
     {
       "d": "2026-12-23",
       "up": true,
@@ -1044,5 +1043,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

@@ -35,8 +35,8 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-23T01:58:46.857Z",
-    "run": "1797991085857",
+    "at": "2026-12-24T02:04:18.617Z",
+    "run": "1798077816954",
     "vantage": "gh-us",
     "lighthouse": {
       "performance": 32,
@@ -224,7 +224,7 @@
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "16304.408000000003ms"
+        "ev": "15241.364500000005ms"
       },
       {
         "id": "perf.cls",
@@ -381,7 +381,8 @@
       },
       {
         "id": "id.domain_expiry",
-        "r": "na"
+        "r": "fail",
+        "ev": "18 days left"
       },
       {
         "id": "id.www_consistency",
@@ -434,15 +435,15 @@
     ]
   },
   "score": {
-    "overall": 61,
+    "overall": 59,
     "security": 72,
     "accessibility": 70,
     "content": 46,
     "gigw": 22,
     "performance": 82,
-    "identity": 72
+    "identity": 52
   },
-  "status": "down",
+  "status": "needs-work",
   "issues": [
     {
       "id": "sec.mixed_content",
@@ -468,6 +469,11 @@
       "id": "id.gov_domain",
       "sev": "H",
       "ev": "keralacashewboard.com"
+    },
+    {
+      "id": "id.domain_expiry",
+      "sev": "H",
+      "ev": "18 days left"
     },
     {
       "id": "a11y.axe_serious",
@@ -502,7 +508,7 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "16304.408000000003ms"
+      "ev": "15241.364500000005ms"
     },
     {
       "id": "sec.xcto",
@@ -584,6 +590,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-24",
+      "up": true,
+      "score": 59
+    },
     {
       "d": "2026-12-23",
       "up": false,
@@ -1028,12 +1039,7 @@
       "d": "2026-09-24",
       "up": true,
       "score": 49
-    },
-    {
-      "d": "2026-09-23",
-      "up": true,
-      "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }
