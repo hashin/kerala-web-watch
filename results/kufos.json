@@ -2,16 +2,22 @@
   "id": "kufos",
   "url": "https://kufos.ac.in",
   "light": {
-    "at": "2026-12-24T04:34:04.031Z",
-    "status_class": "dns_fail",
-    "dns": false,
+    "at": "2026-12-24T13:13:56.264Z",
+    "status_class": "timeout",
+    "dns": true,
     "status": null,
     "final_url": null,
     "redirects": [],
     "ttfb_ms": null,
     "title": null,
     "byte_size": null,
-    "tls": null,
+    "tls": {
+      "valid": true,
+      "protocol": "TLSv1.3",
+      "expires": "Feb  7 23:59:59 2027 GMT",
+      "days_left": 45,
+      "issuer": "ZeroSSL GmbH"
+    },
     "headers": {
       "hsts": false,
       "csp": false,
@@ -21,12 +27,12 @@
       "server": null
     },
     "content_hash": null,
-    "http_redirects_to_https": null,
+    "http_redirects_to_https": false,
     "geo_block_suspect": false,
     "domain": "kufos.ac.in",
     "final_domain": null,
     "vantage": "gh-us",
-    "suspect": true
+    "suspect": false
   },
   "deep": {
     "at": "2026-12-24T02:07:50.458Z",
@@ -537,7 +543,7 @@
     "performance": 76,
     "identity": 100
   },
-  "status": "poor",
+  "status": "down",
   "issues": [
     {
       "id": "sec.mixed_content",
@@ -693,7 +699,7 @@
   "history": [
     {
       "d": "2026-12-24",
-      "up": true,
+      "up": false,
       "score": 49
     },
     {
