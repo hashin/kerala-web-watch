@@ -35,29 +35,29 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-24T01:50:53.126Z",
-    "run": "1798077036665",
+    "at": "2026-12-25T01:45:40.106Z",
+    "run": "1798163104916",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 0,
-      "accessibility": 0,
-      "best_practices": 0,
-      "seo": 0
+      "performance": 70,
+      "accessibility": 51,
+      "best_practices": 69,
+      "seo": 73
     },
     "axe": {
-      "critical": 0,
-      "serious": 1,
-      "moderate": 4,
+      "critical": 5,
+      "serious": 15,
+      "moderate": 9,
       "minor": 0
     },
     "crawl": {
-      "pages": 0,
-      "pdfs": 0,
-      "broken": 0
+      "pages": 22,
+      "pdfs": 3,
+      "broken": 1
     },
     "tech": {
       "cms": null,
-      "server": "Microsoft-HTTPAPI/2.0",
+      "server": "Microsoft-IIS/10.0",
       "jquery": null
     },
     "checks": [
@@ -71,8 +71,7 @@
       },
       {
         "id": "avail.status",
-        "r": "fail",
-        "ev": "final response was 503"
+        "r": "pass"
       },
       {
         "id": "avail.redirect_offsite",
@@ -88,8 +87,7 @@
       },
       {
         "id": "avail.blank",
-        "r": "fail",
-        "ev": "64 visible characters"
+        "r": "pass"
       },
       {
         "id": "avail.under_construction",
@@ -113,7 +111,7 @@
       },
       {
         "id": "sec.http_redirect",
-        "r": "fail"
+        "r": "pass"
       },
       {
         "id": "sec.cert_valid",
@@ -133,7 +131,8 @@
       },
       {
         "id": "sec.mixed_content",
-        "r": "pass"
+        "r": "fail",
+        "ev": "href=\"http://mail.telk.com/\""
       },
       {
         "id": "sec.csp",
@@ -154,11 +153,12 @@
       {
         "id": "sec.server_banner",
         "r": "fail",
-        "ev": "Microsoft-HTTPAPI/2.0"
+        "ev": "Microsoft-IIS/10.0"
       },
       {
         "id": "sec.vuln_js",
-        "r": "pass"
+        "r": "fail",
+        "ev": "jquery 1.3.2, jquery 1.5.1, jquery 1.8.3"
       },
       {
         "id": "sec.safe_browsing",
@@ -170,17 +170,18 @@
       },
       {
         "id": "a11y.axe_critical",
-        "r": "pass"
+        "r": "fail",
+        "ev": "5 critical violation(s)"
       },
       {
         "id": "a11y.axe_serious",
         "r": "fail",
-        "ev": "1 serious violation(s)"
+        "ev": "15 serious violation(s)"
       },
       {
         "id": "a11y.axe_moderate_minor",
         "r": "fail",
-        "ev": "4 moderate/minor violation(s)"
+        "ev": "9 moderate/minor violation(s)"
       },
       {
         "id": "a11y.lang",
@@ -188,7 +189,8 @@
       },
       {
         "id": "a11y.alt",
-        "r": "pass"
+        "r": "fail",
+        "ev": "1 image(s) missing alt text"
       },
       {
         "id": "a11y.contrast",
@@ -196,12 +198,12 @@
       },
       {
         "id": "a11y.headings",
-        "r": "fail",
-        "ev": "no <h1>"
+        "r": "pass"
       },
       {
         "id": "a11y.labels",
-        "r": "pass"
+        "r": "fail",
+        "ev": "1 form control(s) without a label"
       },
       {
         "id": "a11y.skip_link",
@@ -214,20 +216,21 @@
       {
         "id": "a11y.lighthouse",
         "r": "pass",
-        "ev": "0/100"
+        "ev": "51/100"
       },
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "0/100"
+        "ev": "70/100"
       },
       {
         "id": "perf.lcp",
-        "r": "na"
+        "r": "fail",
+        "ev": "4898.0599999999995ms"
       },
       {
         "id": "perf.cls",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "perf.weight",
@@ -256,7 +259,7 @@
       },
       {
         "id": "content.stale_news",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "content.placeholder",
@@ -264,11 +267,13 @@
       },
       {
         "id": "content.legacy_font",
-        "r": "pass"
+        "r": "fail",
+        "ev": "ml-caption"
       },
       {
         "id": "content.obsolete_tech",
-        "r": "pass"
+        "r": "fail",
+        "ev": "<marquee"
       },
       {
         "id": "content.best_viewed",
@@ -276,7 +281,8 @@
       },
       {
         "id": "content.broken_links",
-        "r": "pass"
+        "r": "warn",
+        "ev": "1/22 crawled link(s) broken (https://www.telk.com/Userfiles/Supplier/VendorCapabilityReport.doc)"
       },
       {
         "id": "content.broken_pdfs",
@@ -284,7 +290,8 @@
       },
       {
         "id": "content.broken_images",
-        "r": "pass"
+        "r": "fail",
+        "ev": "2 broken image(s)"
       },
       {
         "id": "content.malayalam",
@@ -296,16 +303,16 @@
       },
       {
         "id": "content.meta_desc",
-        "r": "fail"
+        "r": "pass"
       },
       {
         "id": "content.favicon",
-        "r": "fail"
+        "r": "pass"
       },
       {
         "id": "content.console_errors",
         "r": "fail",
-        "ev": "1 console error(s): Failed to load resource: the server responded with a status of 503 ()"
+        "ev": "3 console error(s): Failed to load resource: the server responded with a status of 404 ()"
       },
       {
         "id": "gigw.contact",
@@ -317,15 +324,15 @@
       },
       {
         "id": "gigw.sitemap",
-        "r": "fail"
+        "r": "pass"
       },
       {
         "id": "gigw.privacy",
-        "r": "fail"
+        "r": "pass"
       },
       {
         "id": "gigw.terms",
-        "r": "fail"
+        "r": "pass"
       },
       {
         "id": "gigw.copyright_policy",
@@ -337,7 +344,7 @@
       },
       {
         "id": "gigw.disclaimer",
-        "r": "fail"
+        "r": "pass"
       },
       {
         "id": "gigw.accessibility_statement",
@@ -353,7 +360,7 @@
       },
       {
         "id": "gigw.rti",
-        "r": "fail"
+        "r": "pass"
       },
       {
         "id": "gigw.search",
@@ -387,12 +394,12 @@
       {
         "id": "id.robots",
         "r": "fail",
-        "ev": "robots.txt returned 503"
+        "ev": "robots.txt returned 404"
       },
       {
         "id": "id.sitemap_xml",
         "r": "fail",
-        "ev": "sitemap.xml returned 503"
+        "ev": "sitemap.xml returned 404"
       },
       {
         "id": "id.soft_404",
@@ -405,7 +412,7 @@
       {
         "id": "id.charset_doctype",
         "r": "fail",
-        "ev": "missing UTF-8 charset, HTML5 doctype"
+        "ev": "missing HTML5 doctype"
       },
       {
         "id": "id.tech",
@@ -419,26 +426,51 @@
     "screenshot": {
       "desktop": "telk.webp",
       "mobile": "telk-m.webp",
-      "phash": "203fffffffffffff"
+      "phash": "7e0000001c7e7e7e"
     },
-    "outlinks": []
+    "outlinks": [
+      {
+        "host": "kerala.gov.in",
+        "count": 2,
+        "texts": [
+          "https://kerala.gov.in",
+          "E - Tender Link"
+        ]
+      },
+      {
+        "host": "netbiospro.com",
+        "count": 1,
+        "texts": [
+          "netBIOS"
+        ]
+      }
+    ]
   },
-  "score": null,
-  "status": "down",
+  "score": {
+    "overall": 38,
+    "security": 24,
+    "accessibility": 46,
+    "content": 32,
+    "gigw": 26,
+    "performance": 56,
+    "identity": 64
+  },
+  "status": "poor",
   "issues": [
     {
-      "id": "avail.status",
-      "sev": "C",
-      "ev": "final response was 503"
+      "id": "sec.mixed_content",
+      "sev": "H",
+      "ev": "href=\"http://mail.telk.com/\""
     },
     {
-      "id": "avail.blank",
-      "sev": "C",
-      "ev": "64 visible characters"
+      "id": "sec.vuln_js",
+      "sev": "H",
+      "ev": "jquery 1.3.2, jquery 1.5.1, jquery 1.8.3"
     },
     {
-      "id": "sec.http_redirect",
-      "sev": "H"
+      "id": "a11y.axe_critical",
+      "sev": "H",
+      "ev": "5 critical violation(s)"
     },
     {
       "id": "content.last_updated",
@@ -446,11 +478,17 @@
       "ev": "no \"last updated\" date found"
     },
     {
-      "id": "gigw.contact",
-      "sev": "H"
+      "id": "content.legacy_font",
+      "sev": "H",
+      "ev": "ml-caption"
     },
     {
-      "id": "gigw.rti",
+      "id": "content.broken_links",
+      "sev": "H",
+      "ev": "1/22 crawled link(s) broken (https://www.telk.com/Userfiles/Supplier/VendorCapabilityReport.doc)"
+    },
+    {
+      "id": "gigw.contact",
       "sev": "H"
     },
     {
@@ -473,15 +511,22 @@
     {
       "id": "a11y.axe_serious",
       "sev": "M",
-      "ev": "1 serious violation(s)"
+      "ev": "15 serious violation(s)"
     },
     {
-      "id": "gigw.sitemap",
-      "sev": "M"
+      "id": "a11y.alt",
+      "sev": "M",
+      "ev": "1 image(s) missing alt text"
     },
     {
-      "id": "gigw.privacy",
-      "sev": "M"
+      "id": "a11y.labels",
+      "sev": "M",
+      "ev": "1 form control(s) without a label"
+    },
+    {
+      "id": "content.obsolete_tech",
+      "sev": "M",
+      "ev": "<marquee"
     },
     {
       "id": "gigw.accessibility_statement",
@@ -494,6 +539,11 @@
     {
       "id": "gigw.last_updated",
       "sev": "M"
+    },
+    {
+      "id": "perf.lcp",
+      "sev": "M",
+      "ev": "4898.0599999999995ms"
     },
     {
       "id": "perf.tap_targets",
@@ -514,37 +564,25 @@
     {
       "id": "sec.server_banner",
       "sev": "L",
-      "ev": "Microsoft-HTTPAPI/2.0"
+      "ev": "Microsoft-IIS/10.0"
     },
     {
       "id": "a11y.axe_moderate_minor",
       "sev": "L",
-      "ev": "4 moderate/minor violation(s)"
+      "ev": "9 moderate/minor violation(s)"
     },
     {
-      "id": "a11y.headings",
+      "id": "content.broken_images",
       "sev": "L",
-      "ev": "no <h1>"
-    },
-    {
-      "id": "content.meta_desc",
-      "sev": "L"
-    },
-    {
-      "id": "content.favicon",
-      "sev": "L"
+      "ev": "2 broken image(s)"
     },
     {
       "id": "content.console_errors",
       "sev": "L",
-      "ev": "1 console error(s): Failed to load resource: the server responded with a status of 503 ()"
+      "ev": "3 console error(s): Failed to load resource: the server responded with a status of 404 ()"
     },
     {
       "id": "gigw.feedback",
-      "sev": "L"
-    },
-    {
-      "id": "gigw.terms",
       "sev": "L"
     },
     {
@@ -553,10 +591,6 @@
     },
     {
       "id": "gigw.hyperlink_policy",
-      "sev": "L"
-    },
-    {
-      "id": "gigw.disclaimer",
       "sev": "L"
     },
     {
@@ -582,17 +616,17 @@
     {
       "id": "id.robots",
       "sev": "L",
-      "ev": "robots.txt returned 503"
+      "ev": "robots.txt returned 404"
     },
     {
       "id": "id.sitemap_xml",
       "sev": "L",
-      "ev": "sitemap.xml returned 503"
+      "ev": "sitemap.xml returned 404"
     },
     {
       "id": "id.charset_doctype",
       "sev": "L",
-      "ev": "missing UTF-8 charset, HTML5 doctype"
+      "ev": "missing HTML5 doctype"
     },
     {
       "id": "gigw.emblem",
@@ -604,6 +638,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-25",
+      "up": true,
+      "score": 38
+    },
     {
       "d": "2026-12-24",
       "up": false,
@@ -1035,5 +1074,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

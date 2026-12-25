@@ -37,11 +37,11 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-24T02:11:01.449Z",
-    "run": "1798078151204",
+    "at": "2026-12-25T01:55:48.656Z",
+    "run": "1798163651346",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 78,
+      "performance": 71,
       "accessibility": 87,
       "best_practices": 96,
       "seo": 54
@@ -98,7 +98,7 @@
       {
         "id": "avail.ttfb",
         "r": "warn",
-        "ev": "3420ms"
+        "ev": "3167ms"
       },
       {
         "id": "avail.geo_blocked",
@@ -222,11 +222,12 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "78/100"
+        "ev": "71/100"
       },
       {
         "id": "perf.lcp",
-        "r": "pass"
+        "r": "fail",
+        "ev": "4207.707ms"
       },
       {
         "id": "perf.cls",
@@ -234,7 +235,8 @@
       },
       {
         "id": "perf.weight",
-        "r": "pass"
+        "r": "warn",
+        "ev": "7.3MB"
       },
       {
         "id": "perf.viewport",
@@ -496,12 +498,12 @@
     ]
   },
   "score": {
-    "overall": 66,
+    "overall": 64,
     "security": 80,
     "accessibility": 70,
     "content": 36,
     "gigw": 30,
-    "performance": 96,
+    "performance": 81,
     "identity": 88
   },
   "status": "needs-work",
@@ -533,7 +535,7 @@
     {
       "id": "avail.ttfb",
       "sev": "M",
-      "ev": "3420ms"
+      "ev": "3167ms"
     },
     {
       "id": "a11y.axe_serious",
@@ -561,6 +563,16 @@
     {
       "id": "gigw.last_updated",
       "sev": "M"
+    },
+    {
+      "id": "perf.lcp",
+      "sev": "M",
+      "ev": "4207.707ms"
+    },
+    {
+      "id": "perf.weight",
+      "sev": "M",
+      "ev": "7.3MB"
     },
     {
       "id": "a11y.axe_moderate_minor",
@@ -630,6 +642,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-25",
+      "up": true,
+      "score": 64
+    },
     {
       "d": "2026-12-24",
       "up": true,
@@ -1074,12 +1091,7 @@
       "d": "2026-09-26",
       "up": true,
       "score": 59
-    },
-    {
-      "d": "2026-09-25",
-      "up": true,
-      "score": 60
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

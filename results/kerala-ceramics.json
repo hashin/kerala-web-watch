@@ -35,11 +35,11 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-24T01:48:40.943Z",
-    "run": "1798076849286",
+    "at": "2026-12-25T01:41:39.932Z",
+    "run": "1798162811044",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 43,
+      "performance": 41,
       "accessibility": 78,
       "best_practices": 92,
       "seo": 58
@@ -95,7 +95,8 @@
       },
       {
         "id": "avail.ttfb",
-        "r": "pass"
+        "r": "warn",
+        "ev": "3180ms"
       },
       {
         "id": "avail.geo_blocked",
@@ -222,16 +223,17 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "43/100"
+        "ev": "41/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "40011.47249999999ms"
+        "ev": "27051.412500000013ms"
       },
       {
         "id": "perf.cls",
-        "r": "pass"
+        "r": "fail",
+        "ev": "0.29"
       },
       {
         "id": "perf.weight",
@@ -449,7 +451,7 @@
     "accessibility": 30,
     "content": 52,
     "gigw": 32,
-    "performance": 71,
+    "performance": 67,
     "identity": 72
   },
   "status": "poor",
@@ -482,6 +484,11 @@
       "id": "id.gov_domain",
       "sev": "H",
       "ev": "keralaceramics.com"
+    },
+    {
+      "id": "avail.ttfb",
+      "sev": "M",
+      "ev": "3180ms"
     },
     {
       "id": "sec.hsts",
@@ -530,7 +537,7 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "40011.47249999999ms"
+      "ev": "27051.412500000013ms"
     },
     {
       "id": "perf.weight",
@@ -602,6 +609,11 @@
       "sev": "L"
     },
     {
+      "id": "perf.cls",
+      "sev": "L",
+      "ev": "0.29"
+    },
+    {
       "id": "perf.images",
       "sev": "L"
     },
@@ -621,6 +633,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-25",
+      "up": true,
+      "score": 42
+    },
     {
       "d": "2026-12-24",
       "up": true,
@@ -1052,5 +1069,5 @@
       "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

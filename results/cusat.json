@@ -35,34 +35,568 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-24T01:45:41.249Z",
-    "run": "1798076619668",
+    "at": "2026-12-25T01:38:21.094Z",
+    "run": "1798162575670",
     "vantage": "gh-us",
-    "lighthouse": null,
+    "lighthouse": {
+      "performance": 22,
+      "accessibility": 72,
+      "best_practices": 85,
+      "seo": 67
+    },
     "axe": {
-      "critical": 0,
-      "serious": 0,
-      "moderate": 0,
-      "minor": 0
+      "critical": 15,
+      "serious": 48,
+      "moderate": 56,
+      "minor": 6
     },
     "crawl": {
-      "pages": 0,
-      "pdfs": 0,
-      "broken": 0
+      "pages": 30,
+      "pdfs": 9,
+      "broken": 39
     },
     "tech": {
       "cms": null,
       "server": null,
       "jquery": null
     },
-    "checks": [],
+    "checks": [
+      {
+        "id": "avail.dns",
+        "r": "pass"
+      },
+      {
+        "id": "avail.connect",
+        "r": "fail",
+        "ev": "connect_fail"
+      },
+      {
+        "id": "avail.status",
+        "r": "na"
+      },
+      {
+        "id": "avail.redirect_offsite",
+        "r": "na"
+      },
+      {
+        "id": "avail.parked",
+        "r": "pass"
+      },
+      {
+        "id": "avail.default_page",
+        "r": "pass"
+      },
+      {
+        "id": "avail.blank",
+        "r": "pass"
+      },
+      {
+        "id": "avail.under_construction",
+        "r": "pass"
+      },
+      {
+        "id": "avail.ttfb",
+        "r": "na"
+      },
+      {
+        "id": "avail.geo_blocked",
+        "r": "pass"
+      },
+      {
+        "id": "avail.flapping",
+        "r": "na"
+      },
+      {
+        "id": "sec.https",
+        "r": "na"
+      },
+      {
+        "id": "sec.http_redirect",
+        "r": "fail"
+      },
+      {
+        "id": "sec.cert_valid",
+        "r": "fail",
+        "ev": "certificate chain invalid, expired, or hostname mismatch"
+      },
+      {
+        "id": "sec.cert_expiry",
+        "r": "pass"
+      },
+      {
+        "id": "sec.tls_version",
+        "r": "pass"
+      },
+      {
+        "id": "sec.hsts",
+        "r": "fail"
+      },
+      {
+        "id": "sec.mixed_content",
+        "r": "na"
+      },
+      {
+        "id": "sec.csp",
+        "r": "fail"
+      },
+      {
+        "id": "sec.xfo",
+        "r": "fail"
+      },
+      {
+        "id": "sec.xcto",
+        "r": "fail"
+      },
+      {
+        "id": "sec.referrer",
+        "r": "fail"
+      },
+      {
+        "id": "sec.server_banner",
+        "r": "fail",
+        "ev": "nginx/1.18.0 (Ubuntu)"
+      },
+      {
+        "id": "sec.vuln_js",
+        "r": "fail",
+        "ev": "jquery 2.1.1, bootstrap 3.3.7"
+      },
+      {
+        "id": "sec.safe_browsing",
+        "r": "na"
+      },
+      {
+        "id": "sec.injected_links",
+        "r": "pass"
+      },
+      {
+        "id": "a11y.axe_critical",
+        "r": "fail",
+        "ev": "15 critical violation(s)"
+      },
+      {
+        "id": "a11y.axe_serious",
+        "r": "fail",
+        "ev": "48 serious violation(s)"
+      },
+      {
+        "id": "a11y.axe_moderate_minor",
+        "r": "fail",
+        "ev": "62 moderate/minor violation(s)"
+      },
+      {
+        "id": "a11y.lang",
+        "r": "pass"
+      },
+      {
+        "id": "a11y.alt",
+        "r": "fail",
+        "ev": "9 image(s) missing alt text"
+      },
+      {
+        "id": "a11y.contrast",
+        "r": "fail",
+        "ev": "2 low-contrast element(s)"
+      },
+      {
+        "id": "a11y.headings",
+        "r": "fail",
+        "ev": "heading levels skipped"
+      },
+      {
+        "id": "a11y.labels",
+        "r": "pass"
+      },
+      {
+        "id": "a11y.skip_link",
+        "r": "pass"
+      },
+      {
+        "id": "a11y.keyboard",
+        "r": "pass"
+      },
+      {
+        "id": "a11y.lighthouse",
+        "r": "pass",
+        "ev": "72/100"
+      },
+      {
+        "id": "perf.lighthouse",
+        "r": "pass",
+        "ev": "22/100"
+      },
+      {
+        "id": "perf.lcp",
+        "r": "fail",
+        "ev": "27334.581699999988ms"
+      },
+      {
+        "id": "perf.cls",
+        "r": "fail",
+        "ev": "0.55"
+      },
+      {
+        "id": "perf.weight",
+        "r": "fail",
+        "ev": "15.2MB"
+      },
+      {
+        "id": "perf.viewport",
+        "r": "pass"
+      },
+      {
+        "id": "perf.tap_targets",
+        "r": "pass"
+      },
+      {
+        "id": "perf.images",
+        "r": "fail"
+      },
+      {
+        "id": "content.copyright_year",
+        "r": "fail",
+        "ev": "copyright year 2021"
+      },
+      {
+        "id": "content.last_updated",
+        "r": "fail",
+        "ev": "no \"last updated\" date found"
+      },
+      {
+        "id": "content.stale_news",
+        "r": "na"
+      },
+      {
+        "id": "content.placeholder",
+        "r": "pass"
+      },
+      {
+        "id": "content.legacy_font",
+        "r": "fail",
+        "ev": "ml-user"
+      },
+      {
+        "id": "content.obsolete_tech",
+        "r": "pass"
+      },
+      {
+        "id": "content.best_viewed",
+        "r": "pass"
+      },
+      {
+        "id": "content.broken_links",
+        "r": "fail",
+        "ev": "30/30 crawled link(s) broken (https://www.cusat.ac.in/#!, https://www.cusat.ac.in/index#!, http://oir.cusat.ac.in/, ...)"
+      },
+      {
+        "id": "content.broken_pdfs",
+        "r": "fail",
+        "ev": "9 linked PDF(s) 404: https://www.cusat.ac.in/uploads/FINAL.pdf, https://www.cusat.ac.in/iqac/MASTER_PLAN_AGENDA_2030.pdf, https://www.cusat.ac.in/iqac/CUSAT-IIQA.pdf, https://www.cusat.ac.in/iqac/CUSAT%20Declaration.pdf, https://www.cusat.ac.in/iqac/CUSAT-Atal%20Ranking%202021-Updated%20Report.pdf, https://www.cusat.ac.in/uploads/Etender_procedures.pdf, https://www.cusat.ac.in/uploads/CUSAT-PL(B).SO-78993-2024-1.pdf, https://cusat.ac.in/iqac/MASTER_PLAN_AGENDA_2030.pdf, https://www.cusat.ac.in/uploads/CUSAT_%20IT_Policy.pdf"
+      },
+      {
+        "id": "content.broken_images",
+        "r": "pass"
+      },
+      {
+        "id": "content.malayalam",
+        "r": "na"
+      },
+      {
+        "id": "content.title",
+        "r": "pass"
+      },
+      {
+        "id": "content.meta_desc",
+        "r": "pass"
+      },
+      {
+        "id": "content.favicon",
+        "r": "pass"
+      },
+      {
+        "id": "content.console_errors",
+        "r": "fail",
+        "ev": "27 console error(s): Cannot set properties of null (setting 'selectedIndex')"
+      },
+      {
+        "id": "gigw.contact",
+        "r": "pass"
+      },
+      {
+        "id": "gigw.feedback",
+        "r": "fail"
+      },
+      {
+        "id": "gigw.sitemap",
+        "r": "fail"
+      },
+      {
+        "id": "gigw.privacy",
+        "r": "fail"
+      },
+      {
+        "id": "gigw.terms",
+        "r": "fail"
+      },
+      {
+        "id": "gigw.copyright_policy",
+        "r": "fail"
+      },
+      {
+        "id": "gigw.hyperlink_policy",
+        "r": "fail"
+      },
+      {
+        "id": "gigw.disclaimer",
+        "r": "pass"
+      },
+      {
+        "id": "gigw.accessibility_statement",
+        "r": "fail"
+      },
+      {
+        "id": "gigw.screen_reader",
+        "r": "fail"
+      },
+      {
+        "id": "gigw.help",
+        "r": "fail"
+      },
+      {
+        "id": "gigw.rti",
+        "r": "pass"
+      },
+      {
+        "id": "gigw.search",
+        "r": "pass"
+      },
+      {
+        "id": "gigw.ownership",
+        "r": "fail"
+      },
+      {
+        "id": "gigw.last_updated",
+        "r": "fail"
+      },
+      {
+        "id": "gigw.emblem",
+        "r": "pass"
+      },
+      {
+        "id": "id.gov_domain",
+        "r": "pass"
+      },
+      {
+        "id": "id.domain_expiry",
+        "r": "na"
+      },
+      {
+        "id": "id.www_consistency",
+        "r": "na"
+      },
+      {
+        "id": "id.robots",
+        "r": "na"
+      },
+      {
+        "id": "id.sitemap_xml",
+        "r": "na"
+      },
+      {
+        "id": "id.soft_404",
+        "r": "na"
+      },
+      {
+        "id": "id.canonical",
+        "r": "fail"
+      },
+      {
+        "id": "id.charset_doctype",
+        "r": "fail",
+        "ev": "missing HTML5 doctype"
+      },
+      {
+        "id": "id.tech",
+        "r": "pass"
+      },
+      {
+        "id": "id.third_party",
+        "r": "warn",
+        "ev": "https://www.googletagmanager.com/gtag/js?id=G-EMZ51MZYMX&amp;cx=c&amp;gtm=4e6cg1, https://www.googletagmanager.com/gtag/js?id=UA-107202370-1&amp;cx=c&amp;gtm=4e6cg1, https://www.googletagmanager.com/gtag/js?id=G-M9S46V4SPV, https://www.googletagmanager.com/gtag/js?id=G-5H355DLSZT, https://www.googletagmanager.com/gtag/js?id=UA-107202370-1"
+      }
+    ],
     "screenshot": {
       "desktop": "2026-09-21.webp",
       "mobile": "2026-09-21-m.webp",
       "phash": "ffff0000000000ff"
     },
-    "outlinks": [],
-    "error": "page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.cusat.ac.in/\", waiting until \"load\"\n"
+    "outlinks": [
+      {
+        "host": "kerala.gov.in",
+        "count": 5,
+        "texts": [
+          "E-Procurement",
+          "UniSPARK",
+          "E-Tender"
+        ]
+      },
+      {
+        "host": "youtube.com",
+        "count": 2,
+        "texts": [
+          "About Kochi"
+        ]
+      },
+      {
+        "host": "springer.com",
+        "count": 3,
+        "texts": [
+          "Effect of Nanostructured Nd2Hf1.6Zr0.4O7 Thermal Barrier",
+          "Synergistic effect of TEOS and iTES on SnO2/TiO2 antireflective thin films for solar cell",
+          "Volatile organic compound-induced"
+        ]
+      },
+      {
+        "host": "sciencedirect.com",
+        "count": 1,
+        "texts": [
+          "Monsoon-driven dynamics of viral community structure and auxiliary"
+        ]
+      },
+      {
+        "host": "telsoc.org",
+        "count": 1,
+        "texts": [
+          "Who Should Speak for ESG? AI Source Disclosure and Task Objectivity"
+        ]
+      },
+      {
+        "host": "yalejournal.org",
+        "count": 1,
+        "texts": [
+          "Nepal’s Climate Appeal: Can International Law Deliver Reparations"
+        ]
+      },
+      {
+        "host": "wiley.com",
+        "count": 1,
+        "texts": [
+          "Creatinine Quantification Using a Low-Cost Portable"
+        ]
+      },
+      {
+        "host": "apjihl.org",
+        "count": 1,
+        "texts": [
+          "After the Algorithmic Battlefield"
+        ]
+      },
+      {
+        "host": "rsc.org",
+        "count": 1,
+        "texts": [
+          "Brønsted acid-mediated double annulation"
+        ]
+      },
+      {
+        "host": "ovid.com",
+        "count": 1,
+        "texts": [
+          "Nutraceutical market in India: Thoughts on a right-based regulatory approach"
+        ]
+      },
+      {
+        "host": "spoken-tutorial.org",
+        "count": 1,
+        "texts": [
+          "Spoken Tutorial"
+        ]
+      },
+      {
+        "host": "nptel.ac.in",
+        "count": 2,
+        "texts": [
+          "NPTEL"
+        ]
+      },
+      {
+        "host": "directverify.in",
+        "count": 2,
+        "texts": [
+          "Online Certificate Verification",
+          "Certificate Verify System"
+        ]
+      },
+      {
+        "host": "studyinindia.gov.in",
+        "count": 1,
+        "texts": [
+          "Study In India"
+        ]
+      },
+      {
+        "host": "facebook.com",
+        "count": 1,
+        "texts": []
+      },
+      {
+        "host": "x.com",
+        "count": 1,
+        "texts": []
+      },
+      {
+        "host": "instagram.com",
+        "count": 1,
+        "texts": []
+      },
+      {
+        "host": "whatsapp.com",
+        "count": 1,
+        "texts": []
+      },
+      {
+        "host": "welfarecusat.in",
+        "count": 1,
+        "texts": [
+          "Youth Welfare"
+        ]
+      },
+      {
+        "host": "india.gov.in",
+        "count": 1,
+        "texts": [
+          "Govt. of India"
+        ]
+      },
+      {
+        "host": "ugc.ac.in",
+        "count": 1,
+        "texts": [
+          "e-Samadhan"
+        ]
+      },
+      {
+        "host": "inflibnet.ac.in",
+        "count": 1,
+        "texts": [
+          "e-Pathshala"
+        ]
+      },
+      {
+        "host": "aicte-india.org",
+        "count": 1,
+        "texts": [
+          "AICTE e-KUMBH"
+        ]
+      },
+      {
+        "host": "nios.ac.in",
+        "count": 1,
+        "texts": [
+          "NIOS"
+        ]
+      }
+    ]
   },
   "score": null,
   "status": "broken",
@@ -104,7 +638,7 @@
     {
       "id": "content.broken_links",
       "sev": "H",
-      "ev": "29/30 crawled link(s) broken (https://www.cusat.ac.in/#!, https://www.cusat.ac.in/index#!, http://oir.cusat.ac.in/, ...)"
+      "ev": "30/30 crawled link(s) broken (https://www.cusat.ac.in/#!, https://www.cusat.ac.in/index#!, http://oir.cusat.ac.in/, ...)"
     },
     {
       "id": "sec.hsts",
@@ -162,16 +696,12 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "38210.0275ms"
+      "ev": "27334.581699999988ms"
     },
     {
       "id": "perf.weight",
       "sev": "M",
-      "ev": "15.0MB"
-    },
-    {
-      "id": "perf.tap_targets",
-      "sev": "M"
+      "ev": "15.2MB"
     },
     {
       "id": "sec.csp",
@@ -232,7 +762,7 @@
     {
       "id": "perf.cls",
       "sev": "L",
-      "ev": "0.81"
+      "ev": "0.55"
     },
     {
       "id": "perf.images",
@@ -250,10 +780,15 @@
     {
       "id": "id.third_party",
       "sev": "I",
-      "ev": "https://www.googletagmanager.com/gtag/js?id=G-EMZ51MZYMX&amp;cx=c&amp;gtm=4e6c70h2, https://www.googletagmanager.com/gtag/js?id=UA-107202370-1&amp;cx=c&amp;gtm=4e6c70h2, https://www.googletagmanager.com/gtag/js?id=G-M9S46V4SPV, https://www.googletagmanager.com/gtag/js?id=G-5H355DLSZT, https://www.googletagmanager.com/gtag/js?id=UA-107202370-1"
+      "ev": "https://www.googletagmanager.com/gtag/js?id=G-EMZ51MZYMX&amp;cx=c&amp;gtm=4e6cg1, https://www.googletagmanager.com/gtag/js?id=UA-107202370-1&amp;cx=c&amp;gtm=4e6cg1, https://www.googletagmanager.com/gtag/js?id=G-M9S46V4SPV, https://www.googletagmanager.com/gtag/js?id=G-5H355DLSZT, https://www.googletagmanager.com/gtag/js?id=UA-107202370-1"
     }
   ],
   "history": [
+    {
+      "d": "2026-12-25",
+      "up": false,
+      "score": null
+    },
     {
       "d": "2026-12-24",
       "up": false,
@@ -698,12 +1233,7 @@
       "d": "2026-09-25",
       "up": true,
       "score": 34
-    },
-    {
-      "d": "2026-09-24",
-      "up": true,
-      "score": 34
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

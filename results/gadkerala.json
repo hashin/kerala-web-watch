@@ -35,12 +35,12 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-22T03:03:41.339Z",
-    "run": "1797908560525",
+    "at": "2026-12-25T01:48:43.701Z",
+    "run": "1798163265627",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 67,
-      "accessibility": 85,
+      "performance": 70,
+      "accessibility": 86,
       "best_practices": 69,
       "seo": 75
     },
@@ -217,17 +217,17 @@
       {
         "id": "a11y.lighthouse",
         "r": "pass",
-        "ev": "85/100"
+        "ev": "86/100"
       },
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "67/100"
+        "ev": "70/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "4956.6185000000005ms"
+        "ev": "4761.5285ms"
       },
       {
         "id": "perf.cls",
@@ -310,7 +310,7 @@
       {
         "id": "content.console_errors",
         "r": "fail",
-        "ev": "12 console error(s): Mixed Content: The page at 'https://gad.kerala.gov.in/' was loaded over HTTPS, but requested an insecure stylesheet 'http://fonts.googleapis.com/css?family=Armata'. This request has been blocked; the content must be served over HTTPS."
+        "ev": "10 console error(s): Mixed Content: The page at 'https://gad.kerala.gov.in/' was loaded over HTTPS, but requested an insecure stylesheet 'http://fonts.googleapis.com/css?family=Armata'. This request has been blocked; the content must be served over HTTPS."
       },
       {
         "id": "gigw.contact",
@@ -346,7 +346,7 @@
       },
       {
         "id": "gigw.accessibility_statement",
-        "r": "fail"
+        "r": "pass"
       },
       {
         "id": "gigw.screen_reader",
@@ -443,11 +443,11 @@
     ]
   },
   "score": {
-    "overall": 52,
+    "overall": 54,
     "security": 38,
     "accessibility": 42,
     "content": 62,
-    "gigw": 36,
+    "gigw": 46,
     "performance": 86,
     "identity": 91
   },
@@ -502,10 +502,6 @@
       "sev": "M"
     },
     {
-      "id": "gigw.accessibility_statement",
-      "sev": "M"
-    },
-    {
       "id": "gigw.ownership",
       "sev": "M"
     },
@@ -516,7 +512,7 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "4956.6185000000005ms"
+      "ev": "4761.5285ms"
     },
     {
       "id": "id.tech",
@@ -553,7 +549,7 @@
     {
       "id": "content.console_errors",
       "sev": "L",
-      "ev": "12 console error(s): Mixed Content: The page at 'https://gad.kerala.gov.in/' was loaded over HTTPS, but requested an insecure stylesheet 'http://fonts.googleapis.com/css?family=Armata'. This request has been blocked; the content must be served over HTTPS."
+      "ev": "10 console error(s): Mixed Content: The page at 'https://gad.kerala.gov.in/' was loaded over HTTPS, but requested an insecure stylesheet 'http://fonts.googleapis.com/css?family=Armata'. This request has been blocked; the content must be served over HTTPS."
     },
     {
       "id": "gigw.feedback",
@@ -603,6 +599,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-25",
+      "up": true,
+      "score": 54
+    },
     {
       "d": "2026-12-24",
       "up": true,
@@ -1047,12 +1048,7 @@
       "d": "2026-09-25",
       "up": true,
       "score": 50
-    },
-    {
-      "d": "2026-09-24",
-      "up": true,
-      "score": 50
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

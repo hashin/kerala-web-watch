@@ -35,11 +35,11 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-24T01:46:12.371Z",
-    "run": "1798076719872",
+    "at": "2026-12-25T01:39:10.276Z",
+    "run": "1798162700312",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 79,
+      "performance": 82,
       "accessibility": 78,
       "best_practices": 73,
       "seo": 73
@@ -127,7 +127,7 @@
       },
       {
         "id": "sec.hsts",
-        "r": "fail"
+        "r": "pass"
       },
       {
         "id": "sec.mixed_content",
@@ -220,7 +220,7 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "79/100"
+        "ev": "82/100"
       },
       {
         "id": "perf.lcp",
@@ -448,15 +448,15 @@
     ]
   },
   "score": {
-    "overall": 49,
-    "security": 56,
+    "overall": 52,
+    "security": 66,
     "accessibility": 42,
     "content": 26,
     "gigw": 22,
     "performance": 86,
     "identity": 88
   },
-  "status": "poor",
+  "status": "needs-work",
   "issues": [
     {
       "id": "sec.vuln_js",
@@ -486,10 +486,6 @@
     {
       "id": "gigw.rti",
       "sev": "H"
-    },
-    {
-      "id": "sec.hsts",
-      "sev": "M"
     },
     {
       "id": "sec.xfo",
@@ -611,6 +607,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-25",
+      "up": true,
+      "score": 52
+    },
     {
       "d": "2026-12-24",
       "up": true,
@@ -1055,12 +1056,7 @@
       "d": "2026-09-26",
       "up": true,
       "score": 48
-    },
-    {
-      "d": "2026-09-25",
-      "up": true,
-      "score": 51
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

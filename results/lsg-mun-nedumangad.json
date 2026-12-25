@@ -37,11 +37,11 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-22T03:13:02.080Z",
-    "run": "1797909142968",
+    "at": "2026-12-25T01:53:44.527Z",
+    "run": "1798163582656",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 60,
+      "performance": 56,
       "accessibility": 82,
       "best_practices": 100,
       "seo": 85
@@ -54,8 +54,8 @@
     },
     "crawl": {
       "pages": 30,
-      "pdfs": 0,
-      "broken": 1
+      "pdfs": 1,
+      "broken": 2
     },
     "tech": {
       "cms": "Drupal 11",
@@ -221,12 +221,12 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "60/100"
+        "ev": "56/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "19026.214500000002ms"
+        "ev": "21238.032000000007ms"
       },
       {
         "id": "perf.cls",
@@ -286,7 +286,8 @@
       },
       {
         "id": "content.broken_pdfs",
-        "r": "pass"
+        "r": "fail",
+        "ev": "1 linked PDF(s) 404: https://nedumangadmunicipality.lsgkerala.gov.in/ml/index.php/system/files/2026-09/Draft%20Beneficiary%20List.pdf"
       },
       {
         "id": "content.broken_images",
@@ -543,10 +544,10 @@
     ]
   },
   "score": {
-    "overall": 63,
+    "overall": 62,
     "security": 76,
     "accessibility": 70,
-    "content": 46,
+    "content": 36,
     "gigw": 16,
     "performance": 76,
     "identity": 96
@@ -588,6 +589,11 @@
       "ev": "3 low-contrast element(s)"
     },
     {
+      "id": "content.broken_pdfs",
+      "sev": "M",
+      "ev": "1 linked PDF(s) 404: https://nedumangadmunicipality.lsgkerala.gov.in/ml/index.php/system/files/2026-09/Draft%20Beneficiary%20List.pdf"
+    },
+    {
       "id": "gigw.sitemap",
       "sev": "M"
     },
@@ -606,7 +612,7 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "19026.214500000002ms"
+      "ev": "21238.032000000007ms"
     },
     {
       "id": "perf.weight",
@@ -671,6 +677,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-25",
+      "up": true,
+      "score": 62
+    },
     {
       "d": "2026-12-24",
       "up": true,
@@ -1115,12 +1126,7 @@
       "d": "2026-09-25",
       "up": true,
       "score": null
-    },
-    {
-      "d": "2026-09-24",
-      "up": true,
-      "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }
