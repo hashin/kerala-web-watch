@@ -35,11 +35,11 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-25T01:35:59.277Z",
-    "run": "1798162508718",
+    "at": "2026-12-26T01:31:15.063Z",
+    "run": "1798248597135",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 47,
+      "performance": 36,
       "accessibility": 86,
       "best_practices": 92,
       "seo": 69
@@ -221,21 +221,22 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "47/100"
+        "ev": "36/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "28926.079ms"
+        "ev": "29431.639499999997ms"
       },
       {
         "id": "perf.cls",
-        "r": "pass"
+        "r": "fail",
+        "ev": "0.41"
       },
       {
         "id": "perf.weight",
-        "r": "warn",
-        "ev": "4.8MB"
+        "r": "fail",
+        "ev": "10.3MB"
       },
       {
         "id": "perf.viewport",
@@ -507,12 +508,12 @@
     ]
   },
   "score": {
-    "overall": 51,
+    "overall": 50,
     "security": 42,
     "accessibility": 50,
     "content": 52,
     "gigw": 22,
-    "performance": 71,
+    "performance": 62,
     "identity": 100
   },
   "status": "needs-work",
@@ -579,12 +580,12 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "28926.079ms"
+      "ev": "29431.639499999997ms"
     },
     {
       "id": "perf.weight",
       "sev": "M",
-      "ev": "4.8MB"
+      "ev": "10.3MB"
     },
     {
       "id": "perf.tap_targets",
@@ -651,6 +652,11 @@
       "sev": "L"
     },
     {
+      "id": "perf.cls",
+      "sev": "L",
+      "ev": "0.41"
+    },
+    {
       "id": "perf.images",
       "sev": "L"
     },
@@ -660,6 +666,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-26",
+      "up": true,
+      "score": 50
+    },
     {
       "d": "2026-12-25",
       "up": true,
@@ -1104,12 +1115,7 @@
       "d": "2026-09-28",
       "up": true,
       "score": 51
-    },
-    {
-      "d": "2026-09-27",
-      "up": true,
-      "score": 51
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

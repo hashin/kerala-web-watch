@@ -35,18 +35,18 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-25T01:47:53.745Z",
-    "run": "1798163228158",
+    "at": "2026-12-26T01:40:27.256Z",
+    "run": "1798249179064",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 48,
-      "accessibility": 81,
+      "performance": 49,
+      "accessibility": 77,
       "best_practices": 92,
       "seo": 92
     },
     "axe": {
       "critical": 6,
-      "serious": 2,
+      "serious": 5,
       "moderate": 22,
       "minor": 0
     },
@@ -174,7 +174,7 @@
       {
         "id": "a11y.axe_serious",
         "r": "fail",
-        "ev": "2 serious violation(s)"
+        "ev": "5 serious violation(s)"
       },
       {
         "id": "a11y.axe_moderate_minor",
@@ -191,7 +191,8 @@
       },
       {
         "id": "a11y.contrast",
-        "r": "pass"
+        "r": "fail",
+        "ev": "3 low-contrast element(s)"
       },
       {
         "id": "a11y.headings",
@@ -214,17 +215,17 @@
       {
         "id": "a11y.lighthouse",
         "r": "pass",
-        "ev": "81/100"
+        "ev": "77/100"
       },
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "48/100"
+        "ev": "49/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "12809.382249999999ms"
+        "ev": "12561.524999999998ms"
       },
       {
         "id": "perf.cls",
@@ -307,7 +308,7 @@
       {
         "id": "content.console_errors",
         "r": "fail",
-        "ev": "12 console error(s): Loading the image 'https://www.googletagmanager.com/td?id=G-7WH4ZDGVFD&v=3&t=t&pid=46228929&gtm=45je6cg1v9165721242za200zd9165721242xf1&seq=1&exp=115616986~115938466~115938468~120213116~120385422~125040403~125040411&dl=www.ceo.kerala.gov.in%2F&tdp=G-7WH4ZDGVFD;165721242;0;0;0&frm=0&rtg=165721242&slo=0&hlo=0&lst=3&bt=0&ct=3&z=0' violates the following Content Security Policy directive: \"img-src 'self' https://www.ceo.kerala.gov.in/ https://sec-kerala.s3.ap-south-1.amazonaws.com/ data: https://i.ytimg.com\". The action has been blocked."
+        "ev": "11 console error(s): Failed to load resource: the server responded with a status of 404 (Not Found)"
       },
       {
         "id": "gigw.contact",
@@ -467,9 +468,9 @@
     ]
   },
   "score": {
-    "overall": 66,
+    "overall": 63,
     "security": 80,
-    "accessibility": 60,
+    "accessibility": 50,
     "content": 56,
     "gigw": 32,
     "performance": 76,
@@ -500,7 +501,12 @@
     {
       "id": "a11y.axe_serious",
       "sev": "M",
-      "ev": "2 serious violation(s)"
+      "ev": "5 serious violation(s)"
+    },
+    {
+      "id": "a11y.contrast",
+      "sev": "M",
+      "ev": "3 low-contrast element(s)"
     },
     {
       "id": "gigw.sitemap",
@@ -521,7 +527,7 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "12809.382249999999ms"
+      "ev": "12561.524999999998ms"
     },
     {
       "id": "perf.tap_targets",
@@ -545,7 +551,7 @@
     {
       "id": "content.console_errors",
       "sev": "L",
-      "ev": "12 console error(s): Loading the image 'https://www.googletagmanager.com/td?id=G-7WH4ZDGVFD&v=3&t=t&pid=46228929&gtm=45je6cg1v9165721242za200zd9165721242xf1&seq=1&exp=115616986~115938466~115938468~120213116~120385422~125040403~125040411&dl=www.ceo.kerala.gov.in%2F&tdp=G-7WH4ZDGVFD;165721242;0;0;0&frm=0&rtg=165721242&slo=0&hlo=0&lst=3&bt=0&ct=3&z=0' violates the following Content Security Policy directive: \"img-src 'self' https://www.ceo.kerala.gov.in/ https://sec-kerala.s3.ap-south-1.amazonaws.com/ data: https://i.ytimg.com\". The action has been blocked."
+      "ev": "11 console error(s): Failed to load resource: the server responded with a status of 404 (Not Found)"
     },
     {
       "id": "gigw.feedback",
@@ -590,6 +596,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-26",
+      "up": true,
+      "score": 63
+    },
     {
       "d": "2026-12-25",
       "up": true,
@@ -1034,12 +1045,7 @@
       "d": "2026-09-27",
       "up": true,
       "score": 62
-    },
-    {
-      "d": "2026-09-26",
-      "up": true,
-      "score": 62
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

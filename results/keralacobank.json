@@ -38,20 +38,20 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-25T01:51:01.118Z",
-    "run": "1798163394884",
+    "at": "2026-12-26T01:41:19.141Z",
+    "run": "1798249213332",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 52,
+      "performance": 45,
       "accessibility": 62,
       "best_practices": 92,
       "seo": 92
     },
     "axe": {
       "critical": 9,
-      "serious": 65,
+      "serious": 86,
       "moderate": 1,
-      "minor": 61
+      "minor": 89
     },
     "crawl": {
       "pages": 30,
@@ -79,7 +79,7 @@
       {
         "id": "avail.redirect_offsite",
         "r": "fail",
-        "ev": "now resolves to colatv28.com"
+        "ev": "now resolves to colatv555.com"
       },
       {
         "id": "avail.parked",
@@ -178,12 +178,12 @@
       {
         "id": "a11y.axe_serious",
         "r": "fail",
-        "ev": "65 serious violation(s)"
+        "ev": "86 serious violation(s)"
       },
       {
         "id": "a11y.axe_moderate_minor",
         "r": "fail",
-        "ev": "62 moderate/minor violation(s)"
+        "ev": "90 moderate/minor violation(s)"
       },
       {
         "id": "a11y.lang",
@@ -223,21 +223,22 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "52/100"
+        "ev": "45/100"
       },
       {
         "id": "perf.lcp",
-        "r": "pass"
+        "r": "fail",
+        "ev": "16232.5765ms"
       },
       {
         "id": "perf.cls",
         "r": "fail",
-        "ev": "1.08"
+        "ev": "0.44"
       },
       {
         "id": "perf.weight",
         "r": "fail",
-        "ev": "10.0MB"
+        "ev": "10.3MB"
       },
       {
         "id": "perf.viewport",
@@ -312,7 +313,7 @@
       {
         "id": "content.console_errors",
         "r": "fail",
-        "ev": "18 console error(s): jQuery is not defined"
+        "ev": "36 console error(s): Cannot read properties of undefined (reading 'fn')"
       },
       {
         "id": "gigw.contact",
@@ -385,7 +386,7 @@
       },
       {
         "id": "id.domain_expiry",
-        "r": "pass"
+        "r": "na"
       },
       {
         "id": "id.www_consistency",
@@ -430,7 +431,7 @@
     },
     "outlinks": [
       {
-        "host": "refvsbm.com",
+        "host": "refvsbn.com",
         "count": 1,
         "texts": [
           "Cược VSBET"
@@ -512,7 +513,7 @@
     {
       "id": "avail.redirect_offsite",
       "sev": "C",
-      "ev": "now resolves to colatv28.com"
+      "ev": "now resolves to colatv555.com"
     },
     {
       "id": "sec.injected_links",
@@ -558,7 +559,7 @@
     {
       "id": "a11y.axe_serious",
       "sev": "M",
-      "ev": "65 serious violation(s)"
+      "ev": "86 serious violation(s)"
     },
     {
       "id": "a11y.alt",
@@ -591,9 +592,14 @@
       "sev": "M"
     },
     {
+      "id": "perf.lcp",
+      "sev": "M",
+      "ev": "16232.5765ms"
+    },
+    {
       "id": "perf.weight",
       "sev": "M",
-      "ev": "10.0MB"
+      "ev": "10.3MB"
     },
     {
       "id": "perf.tap_targets",
@@ -614,7 +620,7 @@
     {
       "id": "a11y.axe_moderate_minor",
       "sev": "L",
-      "ev": "62 moderate/minor violation(s)"
+      "ev": "90 moderate/minor violation(s)"
     },
     {
       "id": "content.favicon",
@@ -623,7 +629,7 @@
     {
       "id": "content.console_errors",
       "sev": "L",
-      "ev": "18 console error(s): jQuery is not defined"
+      "ev": "36 console error(s): Cannot read properties of undefined (reading 'fn')"
     },
     {
       "id": "gigw.feedback",
@@ -660,7 +666,7 @@
     {
       "id": "perf.cls",
       "sev": "L",
-      "ev": "1.08"
+      "ev": "0.44"
     },
     {
       "id": "perf.images",
@@ -682,6 +688,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-26",
+      "up": false,
+      "score": null
+    },
     {
       "d": "2026-12-25",
       "up": false,
@@ -1126,12 +1137,7 @@
       "d": "2026-09-26",
       "up": true,
       "score": null
-    },
-    {
-      "d": "2026-09-25",
-      "up": true,
-      "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

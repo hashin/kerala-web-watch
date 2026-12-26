@@ -38,23 +38,23 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-25T01:46:20.929Z",
-    "run": "1798163140107",
+    "at": "2026-12-26T01:37:26.223Z",
+    "run": "1798249003783",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 59,
-      "accessibility": 67,
+      "performance": 58,
+      "accessibility": 62,
       "best_practices": 96,
       "seo": 91
     },
     "axe": {
-      "critical": 1,
+      "critical": 2,
       "serious": 7,
       "moderate": 11,
       "minor": 0
     },
     "crawl": {
-      "pages": 27,
+      "pages": 26,
       "pdfs": 6,
       "broken": 1
     },
@@ -171,7 +171,7 @@
       {
         "id": "a11y.axe_critical",
         "r": "fail",
-        "ev": "1 critical violation(s)"
+        "ev": "2 critical violation(s)"
       },
       {
         "id": "a11y.axe_serious",
@@ -185,7 +185,8 @@
       },
       {
         "id": "a11y.lang",
-        "r": "pass"
+        "r": "fail",
+        "ev": "<html lang=\"en\"> vs. 112% Malayalam content"
       },
       {
         "id": "a11y.alt",
@@ -216,17 +217,17 @@
       {
         "id": "a11y.lighthouse",
         "r": "pass",
-        "ev": "67/100"
+        "ev": "62/100"
       },
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "59/100"
+        "ev": "58/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "7812.482999999998ms"
+        "ev": "8585.231ms"
       },
       {
         "id": "perf.cls",
@@ -281,7 +282,7 @@
       {
         "id": "content.broken_links",
         "r": "warn",
-        "ev": "1/27 crawled link(s) broken (https://cee.kerala.gov.in/bpharmleonline2026/)"
+        "ev": "1/26 crawled link(s) broken (https://cee.kerala.gov.in/bpharmleonline2026/)"
       },
       {
         "id": "content.broken_pdfs",
@@ -435,9 +436,9 @@
     ]
   },
   "score": {
-    "overall": 59,
+    "overall": 54,
     "security": 76,
-    "accessibility": 52,
+    "accessibility": 32,
     "content": 38,
     "gigw": 28,
     "performance": 86,
@@ -452,7 +453,12 @@
     {
       "id": "a11y.axe_critical",
       "sev": "H",
-      "ev": "1 critical violation(s)"
+      "ev": "2 critical violation(s)"
+    },
+    {
+      "id": "a11y.lang",
+      "sev": "H",
+      "ev": "<html lang=\"en\"> vs. 112% Malayalam content"
     },
     {
       "id": "content.last_updated",
@@ -467,7 +473,7 @@
     {
       "id": "content.broken_links",
       "sev": "H",
-      "ev": "1/27 crawled link(s) broken (https://cee.kerala.gov.in/bpharmleonline2026/)"
+      "ev": "1/26 crawled link(s) broken (https://cee.kerala.gov.in/bpharmleonline2026/)"
     },
     {
       "id": "a11y.axe_serious",
@@ -498,7 +504,7 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "7812.482999999998ms"
+      "ev": "8585.231ms"
     },
     {
       "id": "sec.referrer",
@@ -587,6 +593,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-26",
+      "up": true,
+      "score": 54
+    },
     {
       "d": "2026-12-25",
       "up": true,
@@ -1031,12 +1042,7 @@
       "d": "2026-09-27",
       "up": true,
       "score": 61
-    },
-    {
-      "d": "2026-09-26",
-      "up": true,
-      "score": 61
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

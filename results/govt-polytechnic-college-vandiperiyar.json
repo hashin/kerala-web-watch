@@ -38,19 +38,19 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-11T11:26:26.067Z",
-    "run": "1796988341302",
+    "at": "2026-12-26T01:52:37.589Z",
+    "run": "1798249896302",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 60,
+      "performance": 61,
       "accessibility": 52,
       "best_practices": 69,
       "seo": 83
     },
     "axe": {
-      "critical": 9,
+      "critical": 10,
       "serious": 26,
-      "moderate": 19,
+      "moderate": 22,
       "minor": 0
     },
     "crawl": {
@@ -98,7 +98,8 @@
       },
       {
         "id": "avail.ttfb",
-        "r": "pass"
+        "r": "fail",
+        "ev": "14262ms"
       },
       {
         "id": "avail.geo_blocked",
@@ -173,7 +174,7 @@
       {
         "id": "a11y.axe_critical",
         "r": "fail",
-        "ev": "9 critical violation(s)"
+        "ev": "10 critical violation(s)"
       },
       {
         "id": "a11y.axe_serious",
@@ -183,7 +184,7 @@
       {
         "id": "a11y.axe_moderate_minor",
         "r": "fail",
-        "ev": "19 moderate/minor violation(s)"
+        "ev": "22 moderate/minor violation(s)"
       },
       {
         "id": "a11y.lang",
@@ -192,7 +193,7 @@
       {
         "id": "a11y.alt",
         "r": "fail",
-        "ev": "9 image(s) missing alt text"
+        "ev": "10 image(s) missing alt text"
       },
       {
         "id": "a11y.contrast",
@@ -225,12 +226,12 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "60/100"
+        "ev": "61/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "9868.381999999998ms"
+        "ev": "8913.384ms"
       },
       {
         "id": "perf.cls",
@@ -491,7 +492,7 @@
     {
       "id": "a11y.axe_critical",
       "sev": "H",
-      "ev": "9 critical violation(s)"
+      "ev": "10 critical violation(s)"
     },
     {
       "id": "content.last_updated",
@@ -509,6 +510,11 @@
       "ev": "www.gptcvandiperiyar.org"
     },
     {
+      "id": "avail.ttfb",
+      "sev": "M",
+      "ev": "14262ms"
+    },
+    {
       "id": "sec.hsts",
       "sev": "M"
     },
@@ -524,7 +530,7 @@
     {
       "id": "a11y.alt",
       "sev": "M",
-      "ev": "9 image(s) missing alt text"
+      "ev": "10 image(s) missing alt text"
     },
     {
       "id": "a11y.contrast",
@@ -559,7 +565,7 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "9868.381999999998ms"
+      "ev": "8913.384ms"
     },
     {
       "id": "perf.weight",
@@ -581,7 +587,7 @@
     {
       "id": "a11y.axe_moderate_minor",
       "sev": "L",
-      "ev": "19 moderate/minor violation(s)"
+      "ev": "22 moderate/minor violation(s)"
     },
     {
       "id": "a11y.headings",
@@ -642,6 +648,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-26",
+      "up": true,
+      "score": 43
+    },
     {
       "d": "2026-12-25",
       "up": true,
@@ -1086,12 +1097,7 @@
       "d": "2026-09-27",
       "up": true,
       "score": null
-    },
-    {
-      "d": "2026-09-26",
-      "up": true,
-      "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

@@ -35,8 +35,8 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-25T01:54:01.497Z",
-    "run": "1798163556310",
+    "at": "2026-12-26T01:44:01.730Z",
+    "run": "1798249357244",
     "vantage": "gh-us",
     "lighthouse": {
       "performance": 55,
@@ -96,7 +96,7 @@
       {
         "id": "avail.ttfb",
         "r": "warn",
-        "ev": "6602ms"
+        "ev": "5124ms"
       },
       {
         "id": "avail.geo_blocked",
@@ -228,7 +228,7 @@
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "23695.596999999994ms"
+        "ev": "22625.226000000017ms"
       },
       {
         "id": "perf.cls",
@@ -313,7 +313,7 @@
       {
         "id": "content.console_errors",
         "r": "fail",
-        "ev": "15 console error(s): Creating a worker from 'blob:https://kswmp.org/e2528b3d-2599-4df7-b59f-163ef08ffd7e' violates the following Content Security Policy directive: \"child-src 'self' https://www.google.com https://maps.google.com https://www.youtube.com https://www.youtube-nocookie.com\". Note that 'worker-src' was not explicitly set, so 'child-src' is used as a fallback. The action has been blocked."
+        "ev": "15 console error(s): Failed to load resource: net::ERR_NAME_NOT_RESOLVED"
       },
       {
         "id": "gigw.contact",
@@ -537,7 +537,7 @@
     {
       "id": "avail.ttfb",
       "sev": "M",
-      "ev": "6602ms"
+      "ev": "5124ms"
     },
     {
       "id": "a11y.axe_serious",
@@ -574,7 +574,7 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "23695.596999999994ms"
+      "ev": "22625.226000000017ms"
     },
     {
       "id": "perf.weight",
@@ -615,7 +615,7 @@
     {
       "id": "content.console_errors",
       "sev": "L",
-      "ev": "15 console error(s): Creating a worker from 'blob:https://kswmp.org/e2528b3d-2599-4df7-b59f-163ef08ffd7e' violates the following Content Security Policy directive: \"child-src 'self' https://www.google.com https://maps.google.com https://www.youtube.com https://www.youtube-nocookie.com\". Note that 'worker-src' was not explicitly set, so 'child-src' is used as a fallback. The action has been blocked."
+      "ev": "15 console error(s): Failed to load resource: net::ERR_NAME_NOT_RESOLVED"
     },
     {
       "id": "gigw.feedback",
@@ -661,6 +661,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-26",
+      "up": true,
+      "score": 48
+    },
     {
       "d": "2026-12-25",
       "up": true,
@@ -1105,12 +1110,7 @@
       "d": "2026-09-28",
       "up": false,
       "score": null
-    },
-    {
-      "d": "2026-09-27",
-      "up": false,
-      "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

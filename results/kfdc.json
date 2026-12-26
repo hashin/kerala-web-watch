@@ -35,10 +35,15 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-25T02:01:51.432Z",
-    "run": "1798164068250",
+    "at": "2026-12-26T01:54:05.090Z",
+    "run": "1798250001925",
     "vantage": "gh-us",
-    "lighthouse": null,
+    "lighthouse": {
+      "performance": 33,
+      "accessibility": 69,
+      "best_practices": 73,
+      "seo": 75
+    },
     "axe": {
       "critical": 0,
       "serious": 12,
@@ -209,19 +214,23 @@
       },
       {
         "id": "a11y.lighthouse",
-        "r": "na"
+        "r": "pass",
+        "ev": "69/100"
       },
       {
         "id": "perf.lighthouse",
-        "r": "na"
+        "r": "pass",
+        "ev": "33/100"
       },
       {
         "id": "perf.lcp",
-        "r": "na"
+        "r": "fail",
+        "ev": "58143.18570027161ms"
       },
       {
         "id": "perf.cls",
-        "r": "na"
+        "r": "fail",
+        "ev": "0.60"
       },
       {
         "id": "perf.weight",
@@ -234,11 +243,11 @@
       },
       {
         "id": "perf.tap_targets",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "perf.images",
-        "r": "na"
+        "r": "fail"
       },
       {
         "id": "content.copyright_year",
@@ -458,15 +467,15 @@
     ]
   },
   "score": {
-    "overall": 50,
+    "overall": 48,
     "security": 28,
     "accessibility": 70,
     "content": 32,
     "gigw": 18,
-    "performance": 90,
+    "performance": 72,
     "identity": 92
   },
-  "status": "needs-work",
+  "status": "poor",
   "issues": [
     {
       "id": "sec.mixed_content",
@@ -530,6 +539,11 @@
     {
       "id": "gigw.last_updated",
       "sev": "M"
+    },
+    {
+      "id": "perf.lcp",
+      "sev": "M",
+      "ev": "58143.18570027161ms"
     },
     {
       "id": "perf.weight",
@@ -605,6 +619,15 @@
       "sev": "L"
     },
     {
+      "id": "perf.cls",
+      "sev": "L",
+      "ev": "0.60"
+    },
+    {
+      "id": "perf.images",
+      "sev": "L"
+    },
+    {
       "id": "id.robots",
       "sev": "L",
       "ev": "robots.txt returned 404"
@@ -620,6 +643,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-26",
+      "up": true,
+      "score": 48
+    },
     {
       "d": "2026-12-25",
       "up": true,
@@ -1064,12 +1092,7 @@
       "d": "2026-09-26",
       "up": false,
       "score": null
-    },
-    {
-      "d": "2026-09-25",
-      "up": false,
-      "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

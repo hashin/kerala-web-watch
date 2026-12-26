@@ -35,13 +35,13 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-25T01:55:26.548Z",
-    "run": "1798163685001",
+    "at": "2026-12-26T01:45:38.153Z",
+    "run": "1798249495799",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 50,
+      "performance": 48,
       "accessibility": 87,
-      "best_practices": 96,
+      "best_practices": 69,
       "seo": 100
     },
     "axe": {
@@ -119,7 +119,8 @@
       },
       {
         "id": "sec.cert_expiry",
-        "r": "pass"
+        "r": "warn",
+        "ev": "29 days left"
       },
       {
         "id": "sec.tls_version",
@@ -132,7 +133,7 @@
       {
         "id": "sec.mixed_content",
         "r": "fail",
-        "ev": "href=\"http://webmail.matsyafed.in/\""
+        "ev": "href=\"http://matsyafed.in/components/com_layer_slider/base/static/layerslider/skins/numbers/skin.css\""
       },
       {
         "id": "sec.csp",
@@ -220,12 +221,12 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "50/100"
+        "ev": "48/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "15364.631000000001ms"
+        "ev": "19627.049500000005ms"
       },
       {
         "id": "perf.cls",
@@ -311,7 +312,7 @@
       {
         "id": "content.console_errors",
         "r": "fail",
-        "ev": "2 console error(s): Access to XMLHttpRequest at 'https://matsyafed.in/components/com_layer_slider/base/static/layerslider/skins/numbers/skin.css' from origin 'https://www.matsyafed.in' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource."
+        "ev": "2 console error(s): Mixed Content: The page at 'https://www.matsyafed.in/' was loaded over HTTPS, but requested an insecure stylesheet 'http://matsyafed.in/components/com_layer_slider/base/static/layerslider/skins/numbers/skin.css'. This request has been blocked; the content must be served over HTTPS."
       },
       {
         "id": "gigw.contact",
@@ -458,8 +459,8 @@
     ]
   },
   "score": {
-    "overall": 47,
-    "security": 18,
+    "overall": 44,
+    "security": 8,
     "accessibility": 62,
     "content": 36,
     "gigw": 42,
@@ -473,9 +474,14 @@
       "sev": "H"
     },
     {
+      "id": "sec.cert_expiry",
+      "sev": "H",
+      "ev": "29 days left"
+    },
+    {
       "id": "sec.mixed_content",
       "sev": "H",
-      "ev": "href=\"http://webmail.matsyafed.in/\""
+      "ev": "href=\"http://matsyafed.in/components/com_layer_slider/base/static/layerslider/skins/numbers/skin.css\""
     },
     {
       "id": "sec.vuln_js",
@@ -536,7 +542,7 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "15364.631000000001ms"
+      "ev": "19627.049500000005ms"
     },
     {
       "id": "perf.weight",
@@ -569,7 +575,7 @@
     {
       "id": "content.console_errors",
       "sev": "L",
-      "ev": "2 console error(s): Access to XMLHttpRequest at 'https://matsyafed.in/components/com_layer_slider/base/static/layerslider/skins/numbers/skin.css' from origin 'https://www.matsyafed.in' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource."
+      "ev": "2 console error(s): Mixed Content: The page at 'https://www.matsyafed.in/' was loaded over HTTPS, but requested an insecure stylesheet 'http://matsyafed.in/components/com_layer_slider/base/static/layerslider/skins/numbers/skin.css'. This request has been blocked; the content must be served over HTTPS."
     },
     {
       "id": "gigw.feedback",
@@ -618,6 +624,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2026-12-26",
+      "up": true,
+      "score": 44
+    },
     {
       "d": "2026-12-25",
       "up": true,
@@ -1062,12 +1073,7 @@
       "d": "2026-09-27",
       "up": true,
       "score": 44
-    },
-    {
-      "d": "2026-09-26",
-      "up": true,
-      "score": 46
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }
