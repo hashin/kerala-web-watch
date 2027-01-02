@@ -35,14 +35,14 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-30T02:29:27.247Z",
-    "run": "1798597730606",
+    "at": "2027-01-02T02:24:54.776Z",
+    "run": "1798856624901",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 47,
+      "performance": 48,
       "accessibility": 84,
-      "best_practices": 96,
-      "seo": 91
+      "best_practices": 92,
+      "seo": 83
     },
     "axe": {
       "critical": 1,
@@ -223,12 +223,12 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "47/100"
+        "ev": "48/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "36481.884999999995ms"
+        "ev": "5263.245ms"
       },
       {
         "id": "perf.cls",
@@ -254,7 +254,8 @@
       },
       {
         "id": "content.copyright_year",
-        "r": "pass"
+        "r": "fail",
+        "ev": "copyright year 2025"
       },
       {
         "id": "content.last_updated",
@@ -429,10 +430,10 @@
     "outlinks": []
   },
   "score": {
-    "overall": 46,
+    "overall": 45,
     "security": 24,
     "accessibility": 40,
-    "content": 72,
+    "content": 62,
     "gigw": 18,
     "performance": 77,
     "identity": 88
@@ -483,6 +484,11 @@
       "ev": "1 form control(s) without a label"
     },
     {
+      "id": "content.copyright_year",
+      "sev": "M",
+      "ev": "copyright year 2025"
+    },
+    {
       "id": "gigw.sitemap",
       "sev": "M"
     },
@@ -505,7 +511,7 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "36481.884999999995ms"
+      "ev": "5263.245ms"
     },
     {
       "id": "perf.weight",
@@ -618,6 +624,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2027-01-02",
+      "up": true,
+      "score": 45
+    },
     {
       "d": "2027-01-01",
       "up": true,
@@ -1062,12 +1073,7 @@
       "d": "2026-10-05",
       "up": false,
       "score": 47
-    },
-    {
-      "d": "2026-10-03",
-      "up": true,
-      "score": 47
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

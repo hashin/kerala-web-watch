@@ -35,14 +35,14 @@
     "suspect": false
   },
   "deep": {
-    "at": "2027-01-01T02:20:23.532Z",
-    "run": "1798769890780",
+    "at": "2027-01-02T02:19:50.479Z",
+    "run": "1798856282697",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 24,
+      "performance": 23,
       "accessibility": 87,
-      "best_practices": 73,
-      "seo": 69
+      "best_practices": 77,
+      "seo": 77
     },
     "axe": {
       "critical": 0,
@@ -53,30 +53,29 @@
     "crawl": {
       "pages": 30,
       "pdfs": 0,
-      "broken": 7
+      "broken": 6
     },
     "tech": {
       "cms": "WordPress 6.9.12",
-      "server": null,
+      "server": "Apache",
       "jquery": null
     },
     "checks": [
       {
         "id": "avail.dns",
-        "r": "fail",
-        "ev": "asapkerala.gov.in did not resolve"
+        "r": "pass"
       },
       {
         "id": "avail.connect",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "avail.status",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "avail.redirect_offsite",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "avail.parked",
@@ -96,7 +95,7 @@
       },
       {
         "id": "avail.ttfb",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "avail.geo_blocked",
@@ -108,23 +107,24 @@
       },
       {
         "id": "sec.https",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "sec.http_redirect",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "sec.cert_valid",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "sec.cert_expiry",
-        "r": "na"
+        "r": "warn",
+        "ev": "15 days left"
       },
       {
         "id": "sec.tls_version",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "sec.hsts",
@@ -132,7 +132,8 @@
       },
       {
         "id": "sec.mixed_content",
-        "r": "na"
+        "r": "fail",
+        "ev": "href=\"http://highereducation.kerala.gov.in/\""
       },
       {
         "id": "sec.csp",
@@ -218,12 +219,12 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "24/100"
+        "ev": "23/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "30343.642ms"
+        "ev": "12132.412ms"
       },
       {
         "id": "perf.cls",
@@ -231,8 +232,8 @@
       },
       {
         "id": "perf.weight",
-        "r": "warn",
-        "ev": "7.7MB"
+        "r": "fail",
+        "ev": "8.5MB"
       },
       {
         "id": "perf.viewport",
@@ -279,7 +280,7 @@
       {
         "id": "content.broken_links",
         "r": "fail",
-        "ev": "7/30 crawled link(s) broken (https://asapkerala.gov.in/about-us#leadership, https://asapkerala.gov.in/#, https://asapkerala.gov.in/initiatives/, ...)"
+        "ev": "6/30 crawled link(s) broken (https://asapkerala.gov.in/#, https://asapkerala.gov.in/initiatives/, https://asapkerala.gov.in/nareechakra/, ...)"
       },
       {
         "id": "content.broken_pdfs",
@@ -308,7 +309,7 @@
       {
         "id": "content.console_errors",
         "r": "fail",
-        "ev": "7 console error(s): requestStorageAccess: Permission denied."
+        "ev": "5 console error(s): requestStorageAccess: Permission denied."
       },
       {
         "id": "gigw.contact",
@@ -388,11 +389,11 @@
       },
       {
         "id": "id.robots",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "id.sitemap_xml",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "id.soft_404",
@@ -414,7 +415,7 @@
       {
         "id": "id.third_party",
         "r": "warn",
-        "ev": "https://www.googletagmanager.com/gtag/destination?id=AW-10874463688&amp;cx=c&amp;gtm=4e6cg1, https://connect.facebook.net/en_US/fbevents.js, https://www.googletagmanager.com/gtag/js?id=G-4EHT62GRK7&amp;cx=c&amp;gtm=4e6cg1, https://www.googletagmanager.com/gtag/js?id=G-4C11NLKBKN&amp;cx=c&amp;gtm=4e6cg1, https://connect.facebook.net/signals/config/778306650723406?v=2.9.451&amp;r=stable&amp;domain=asapkerala.gov.in&amp;hme=2bce2dea3ba0746c8e86d56d719d9d40e07a31e69680ad8741fdaa160fc9a329&amp;ex_mb=________________________________8AAAQAAAHIAADAEAADgAAAAAAAPAAUAABBI, https://connect.facebook.net/en_US/fbevents.js, https://www.googletagmanager.com/gtm.js?id=GTM-5MBT2H6R, https://www.googletagmanager.com/gtm.js?id=GTM-KVRDB4V7, https://www.googletagmanager.com/gtag/js?id=G-GVCZFZ6DCC, https://googleads.g.doubleclick.net/pagead/viewthroughconversion/10874463688/?random=1798769905582&amp;cv=11&amp;fst=1798769905582&amp;fmt=4&amp;bg=ffffff&amp;guid=ON&amp;async=1&amp;gtm=45be6cg1v9218194902z89173739260za20gzb9173739260zd9173739260xeaxf1&amp;gcd=13l3l3l3l1l1&amp;dma=0&amp;tag_exp=115938465~115938469~118012009~118131808~119860442~120213116~120385422~121049589~123322203~125040403~125040411&amp;u_w=1280&amp;u_h=800&amp;url=https%3A%2F%2Fasapkerala.gov.in%2F&amp;rcb=13&amp;frm=0&amp;tiba=Additional%20Skill%20Acquisition%20Programme%20Kerala&amp;hn=www.googleadservices.com&amp;npa=0&amp;pscdl=noapi&amp;auid=1860595666.1798769905&amp;uaa=x86&amp;uab=64&amp;uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&amp;uamb=0&amp;uam=&amp;uap=Windows&amp;uapv=&amp;uaw=0&amp;_tu=CA&amp;ept=9"
+        "ev": "https://www.googletagmanager.com/gtag/destination?id=AW-10874463688&amp;cx=c&amp;gtm=4e6cg1, https://connect.facebook.net/en_US/fbevents.js, https://www.googletagmanager.com/gtag/js?id=G-4EHT62GRK7&amp;cx=c&amp;gtm=4e6cg1, https://www.googletagmanager.com/gtag/js?id=G-GVCZFZ6DCC&amp;cx=c&amp;gtm=4e6cg1, https://www.googletagmanager.com/gtag/js?id=G-4C11NLKBKN&amp;cx=c&amp;gtm=4e6cg1, https://connect.facebook.net/signals/config/778306650723406?v=2.9.451&amp;r=stable&amp;domain=asapkerala.gov.in&amp;hme=2bce2dea3ba0746c8e86d56d719d9d40e07a31e69680ad8741fdaa160fc9a329&amp;ex_mb=________________________________8AAAQAAAHIAADAEAADgAAAAAAAPAAUAABBI, https://connect.facebook.net/en_US/fbevents.js, https://www.googletagmanager.com/gtm.js?id=GTM-5MBT2H6R, https://www.googletagmanager.com/gtm.js?id=GTM-KVRDB4V7, https://www.googletagmanager.com/gtag/js?id=G-GVCZFZ6DCC, https://googleads.g.doubleclick.net/pagead/viewthroughconversion/10874463688/?random=1798856290560&amp;cv=11&amp;fst=1798856290560&amp;fmt=4&amp;bg=ffffff&amp;guid=ON&amp;async=1&amp;gtm=45be6cg1v9218194902z89173739260za20gzb9173739260zd9173739260xeaxf1&amp;gcd=13l3l3l3l1l1&amp;dma=0&amp;tag_exp=115938466~115938469~119404696~120213116~120385423~121049589~123322201~124411062~125040403~125040411&amp;u_w=1280&amp;u_h=800&amp;url=https%3A%2F%2Fasapkerala.gov.in%2F&amp;rcb=8&amp;frm=0&amp;tiba=Additional%20Skill%20Acquisition%20Programme%20Kerala&amp;hn=www.googleadservices.com&amp;npa=0&amp;pscdl=noapi&amp;auid=266734065.1798856290&amp;uaa=x86&amp;uab=64&amp;uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&amp;uamb=0&amp;uam=&amp;uap=Windows&amp;uapv=&amp;uaw=0&amp;_tu=CA&amp;ept=9"
       }
     ],
     "screenshot": {
@@ -461,7 +462,7 @@
         "texts": [
           "Click Here",
           "Know More",
-          "Rank List"
+          "Shortlisted Candidates"
         ]
       },
       {
@@ -485,13 +486,26 @@
       }
     ]
   },
-  "score": null,
-  "status": "down",
+  "score": {
+    "overall": 66,
+    "security": 66,
+    "accessibility": 80,
+    "content": 36,
+    "gigw": 46,
+    "performance": 76,
+    "identity": 100
+  },
+  "status": "needs-work",
   "issues": [
     {
-      "id": "avail.dns",
-      "sev": "C",
-      "ev": "asapkerala.gov.in did not resolve"
+      "id": "sec.cert_expiry",
+      "sev": "H",
+      "ev": "15 days left"
+    },
+    {
+      "id": "sec.mixed_content",
+      "sev": "H",
+      "ev": "href=\"http://highereducation.kerala.gov.in/\""
     },
     {
       "id": "content.last_updated",
@@ -506,7 +520,7 @@
     {
       "id": "content.broken_links",
       "sev": "H",
-      "ev": "7/30 crawled link(s) broken (https://asapkerala.gov.in/about-us#leadership, https://asapkerala.gov.in/#, https://asapkerala.gov.in/initiatives/, ...)"
+      "ev": "6/30 crawled link(s) broken (https://asapkerala.gov.in/#, https://asapkerala.gov.in/initiatives/, https://asapkerala.gov.in/nareechakra/, ...)"
     },
     {
       "id": "a11y.axe_serious",
@@ -528,12 +542,12 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "30343.642ms"
+      "ev": "12132.412ms"
     },
     {
       "id": "perf.weight",
       "sev": "M",
-      "ev": "7.7MB"
+      "ev": "8.5MB"
     },
     {
       "id": "sec.csp",
@@ -557,7 +571,7 @@
     {
       "id": "content.console_errors",
       "sev": "L",
-      "ev": "7 console error(s): requestStorageAccess: Permission denied."
+      "ev": "5 console error(s): requestStorageAccess: Permission denied."
     },
     {
       "id": "gigw.copyright_policy",
@@ -590,10 +604,15 @@
     {
       "id": "id.third_party",
       "sev": "I",
-      "ev": "https://www.googletagmanager.com/gtag/destination?id=AW-10874463688&amp;cx=c&amp;gtm=4e6cg1, https://connect.facebook.net/en_US/fbevents.js, https://www.googletagmanager.com/gtag/js?id=G-4EHT62GRK7&amp;cx=c&amp;gtm=4e6cg1, https://www.googletagmanager.com/gtag/js?id=G-4C11NLKBKN&amp;cx=c&amp;gtm=4e6cg1, https://connect.facebook.net/signals/config/778306650723406?v=2.9.451&amp;r=stable&amp;domain=asapkerala.gov.in&amp;hme=2bce2dea3ba0746c8e86d56d719d9d40e07a31e69680ad8741fdaa160fc9a329&amp;ex_mb=________________________________8AAAQAAAHIAADAEAADgAAAAAAAPAAUAABBI, https://connect.facebook.net/en_US/fbevents.js, https://www.googletagmanager.com/gtm.js?id=GTM-5MBT2H6R, https://www.googletagmanager.com/gtm.js?id=GTM-KVRDB4V7, https://www.googletagmanager.com/gtag/js?id=G-GVCZFZ6DCC, https://googleads.g.doubleclick.net/pagead/viewthroughconversion/10874463688/?random=1798769905582&amp;cv=11&amp;fst=1798769905582&amp;fmt=4&amp;bg=ffffff&amp;guid=ON&amp;async=1&amp;gtm=45be6cg1v9218194902z89173739260za20gzb9173739260zd9173739260xeaxf1&amp;gcd=13l3l3l3l1l1&amp;dma=0&amp;tag_exp=115938465~115938469~118012009~118131808~119860442~120213116~120385422~121049589~123322203~125040403~125040411&amp;u_w=1280&amp;u_h=800&amp;url=https%3A%2F%2Fasapkerala.gov.in%2F&amp;rcb=13&amp;frm=0&amp;tiba=Additional%20Skill%20Acquisition%20Programme%20Kerala&amp;hn=www.googleadservices.com&amp;npa=0&amp;pscdl=noapi&amp;auid=1860595666.1798769905&amp;uaa=x86&amp;uab=64&amp;uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&amp;uamb=0&amp;uam=&amp;uap=Windows&amp;uapv=&amp;uaw=0&amp;_tu=CA&amp;ept=9"
+      "ev": "https://www.googletagmanager.com/gtag/destination?id=AW-10874463688&amp;cx=c&amp;gtm=4e6cg1, https://connect.facebook.net/en_US/fbevents.js, https://www.googletagmanager.com/gtag/js?id=G-4EHT62GRK7&amp;cx=c&amp;gtm=4e6cg1, https://www.googletagmanager.com/gtag/js?id=G-GVCZFZ6DCC&amp;cx=c&amp;gtm=4e6cg1, https://www.googletagmanager.com/gtag/js?id=G-4C11NLKBKN&amp;cx=c&amp;gtm=4e6cg1, https://connect.facebook.net/signals/config/778306650723406?v=2.9.451&amp;r=stable&amp;domain=asapkerala.gov.in&amp;hme=2bce2dea3ba0746c8e86d56d719d9d40e07a31e69680ad8741fdaa160fc9a329&amp;ex_mb=________________________________8AAAQAAAHIAADAEAADgAAAAAAAPAAUAABBI, https://connect.facebook.net/en_US/fbevents.js, https://www.googletagmanager.com/gtm.js?id=GTM-5MBT2H6R, https://www.googletagmanager.com/gtm.js?id=GTM-KVRDB4V7, https://www.googletagmanager.com/gtag/js?id=G-GVCZFZ6DCC, https://googleads.g.doubleclick.net/pagead/viewthroughconversion/10874463688/?random=1798856290560&amp;cv=11&amp;fst=1798856290560&amp;fmt=4&amp;bg=ffffff&amp;guid=ON&amp;async=1&amp;gtm=45be6cg1v9218194902z89173739260za20gzb9173739260zd9173739260xeaxf1&amp;gcd=13l3l3l3l1l1&amp;dma=0&amp;tag_exp=115938466~115938469~119404696~120213116~120385423~121049589~123322201~124411062~125040403~125040411&amp;u_w=1280&amp;u_h=800&amp;url=https%3A%2F%2Fasapkerala.gov.in%2F&amp;rcb=8&amp;frm=0&amp;tiba=Additional%20Skill%20Acquisition%20Programme%20Kerala&amp;hn=www.googleadservices.com&amp;npa=0&amp;pscdl=noapi&amp;auid=266734065.1798856290&amp;uaa=x86&amp;uab=64&amp;uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&amp;uamb=0&amp;uam=&amp;uap=Windows&amp;uapv=&amp;uaw=0&amp;_tu=CA&amp;ept=9"
     }
   ],
   "history": [
+    {
+      "d": "2027-01-02",
+      "up": true,
+      "score": 66
+    },
     {
       "d": "2027-01-01",
       "up": false,
@@ -1038,12 +1057,7 @@
       "d": "2026-10-05",
       "up": true,
       "score": 60
-    },
-    {
-      "d": "2026-10-02",
-      "up": true,
-      "score": 60
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

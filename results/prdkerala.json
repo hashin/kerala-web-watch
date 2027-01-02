@@ -35,10 +35,15 @@
     "suspect": false
   },
   "deep": {
-    "at": "2027-01-01T02:37:04.480Z",
-    "run": "1798770927736",
+    "at": "2027-01-02T02:54:46.761Z",
+    "run": "1798858371058",
     "vantage": "gh-us",
-    "lighthouse": null,
+    "lighthouse": {
+      "performance": 57,
+      "accessibility": 74,
+      "best_practices": 96,
+      "seo": 85
+    },
     "axe": {
       "critical": 7,
       "serious": 31,
@@ -47,8 +52,8 @@
     },
     "crawl": {
       "pages": 30,
-      "pdfs": 7,
-      "broken": 5
+      "pdfs": 5,
+      "broken": 7
     },
     "tech": {
       "cms": null,
@@ -210,19 +215,22 @@
       },
       {
         "id": "a11y.lighthouse",
-        "r": "na"
+        "r": "pass",
+        "ev": "74/100"
       },
       {
         "id": "perf.lighthouse",
-        "r": "na"
+        "r": "pass",
+        "ev": "57/100"
       },
       {
         "id": "perf.lcp",
-        "r": "na"
+        "r": "fail",
+        "ev": "8434.552499999998ms"
       },
       {
         "id": "perf.cls",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "perf.weight",
@@ -235,11 +243,11 @@
       },
       {
         "id": "perf.tap_targets",
-        "r": "na"
+        "r": "fail"
       },
       {
         "id": "perf.images",
-        "r": "na"
+        "r": "fail"
       },
       {
         "id": "content.copyright_year",
@@ -272,12 +280,13 @@
       },
       {
         "id": "content.broken_links",
-        "r": "pass"
+        "r": "warn",
+        "ev": "2/30 crawled link(s) broken (https://prd.kerala.gov.in/district-offices/wyd, https://prd.kerala.gov.in/district-offices/knr)"
       },
       {
         "id": "content.broken_pdfs",
         "r": "fail",
-        "ev": "5 linked PDF(s) 404: https://prd.kerala.gov.in/storage/documents/0kSE5IhmSC4KIpaUXAsp1ikmd8EgoXs8WsGVk5GW.pdf, https://prd.kerala.gov.in/storage/documents/aOwuipIWq3NvlMM4j6F6hsMX4ebmZYn4QDm9D7au.pdf, https://prd.kerala.gov.in/storage/documents/bDLVeOEPLGsJoaAlIUIrd7ZqOOH3Nkj7zjTygeYp.pdf, https://prd.kerala.gov.in/storage/documents/pEwCTq6QWin32fk5UoJGpY2LAvzPzxLR6HdqM69j.pdf, https://prd.kerala.gov.in/storage/documents/RLtN6PJuk5mvubrBIp4GnyfgnhWogGwvik0vDGsK.pdf"
+        "ev": "5 linked PDF(s) 404: https://prd.kerala.gov.in/storage/notifications/3SGb1yaUKkt6XQU1qafCD6fP6PAmkJA6n7qwtlOT.pdf, https://prd.kerala.gov.in/storage/notifications/mqA6SotB27v1noRj2P9mfexfa1tGQq9BDAKvUbfM.pdf, https://prd.kerala.gov.in/storage/documents/DHMIInT2wYSVafnY4RTRrAbNox4M2eCCLnzYvusT.pdf, https://prd.kerala.gov.in/storage/documents/3xkDsklSpitU2sHolPunfWXvPFYPu0C21vmyF5NQ.pdf, https://prd.kerala.gov.in/storage/documents/0kSE5IhmSC4KIpaUXAsp1ikmd8EgoXs8WsGVk5GW.pdf"
       },
       {
         "id": "content.broken_images",
@@ -493,12 +502,12 @@
     ]
   },
   "score": {
-    "overall": 65,
+    "overall": 61,
     "security": 80,
     "accessibility": 40,
-    "content": 66,
+    "content": 56,
     "gigw": 40,
-    "performance": 95,
+    "performance": 71,
     "identity": 92
   },
   "status": "needs-work",
@@ -519,6 +528,11 @@
       "ev": "no \"last updated\" date found"
     },
     {
+      "id": "content.broken_links",
+      "sev": "H",
+      "ev": "2/30 crawled link(s) broken (https://prd.kerala.gov.in/district-offices/wyd, https://prd.kerala.gov.in/district-offices/knr)"
+    },
+    {
       "id": "a11y.axe_serious",
       "sev": "M",
       "ev": "31 serious violation(s)"
@@ -536,7 +550,7 @@
     {
       "id": "content.broken_pdfs",
       "sev": "M",
-      "ev": "5 linked PDF(s) 404: https://prd.kerala.gov.in/storage/documents/0kSE5IhmSC4KIpaUXAsp1ikmd8EgoXs8WsGVk5GW.pdf, https://prd.kerala.gov.in/storage/documents/aOwuipIWq3NvlMM4j6F6hsMX4ebmZYn4QDm9D7au.pdf, https://prd.kerala.gov.in/storage/documents/bDLVeOEPLGsJoaAlIUIrd7ZqOOH3Nkj7zjTygeYp.pdf, https://prd.kerala.gov.in/storage/documents/pEwCTq6QWin32fk5UoJGpY2LAvzPzxLR6HdqM69j.pdf, https://prd.kerala.gov.in/storage/documents/RLtN6PJuk5mvubrBIp4GnyfgnhWogGwvik0vDGsK.pdf"
+      "ev": "5 linked PDF(s) 404: https://prd.kerala.gov.in/storage/notifications/3SGb1yaUKkt6XQU1qafCD6fP6PAmkJA6n7qwtlOT.pdf, https://prd.kerala.gov.in/storage/notifications/mqA6SotB27v1noRj2P9mfexfa1tGQq9BDAKvUbfM.pdf, https://prd.kerala.gov.in/storage/documents/DHMIInT2wYSVafnY4RTRrAbNox4M2eCCLnzYvusT.pdf, https://prd.kerala.gov.in/storage/documents/3xkDsklSpitU2sHolPunfWXvPFYPu0C21vmyF5NQ.pdf, https://prd.kerala.gov.in/storage/documents/0kSE5IhmSC4KIpaUXAsp1ikmd8EgoXs8WsGVk5GW.pdf"
     },
     {
       "id": "gigw.sitemap",
@@ -555,9 +569,18 @@
       "sev": "M"
     },
     {
+      "id": "perf.lcp",
+      "sev": "M",
+      "ev": "8434.552499999998ms"
+    },
+    {
       "id": "perf.weight",
       "sev": "M",
       "ev": "5.5MB"
+    },
+    {
+      "id": "perf.tap_targets",
+      "sev": "M"
     },
     {
       "id": "a11y.axe_moderate_minor",
@@ -600,6 +623,10 @@
       "sev": "L"
     },
     {
+      "id": "perf.images",
+      "sev": "L"
+    },
+    {
       "id": "id.www_consistency",
       "sev": "L"
     },
@@ -615,6 +642,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2027-01-02",
+      "up": true,
+      "score": 61
+    },
     {
       "d": "2027-01-01",
       "up": true,
@@ -1059,12 +1091,7 @@
       "d": "2026-10-05",
       "up": true,
       "score": 51
-    },
-    {
-      "d": "2026-10-03",
-      "up": true,
-      "score": 51
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

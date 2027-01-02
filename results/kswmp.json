@@ -35,14 +35,14 @@
     "suspect": false
   },
   "deep": {
-    "at": "2027-01-01T02:29:46.152Z",
-    "run": "1798770158958",
+    "at": "2027-01-02T02:33:29.081Z",
+    "run": "1798857031294",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 0,
-      "accessibility": 0,
-      "best_practices": 0,
-      "seo": 0
+      "performance": 51,
+      "accessibility": 81,
+      "best_practices": 65,
+      "seo": 54
     },
     "axe": {
       "critical": 6,
@@ -53,7 +53,7 @@
     "crawl": {
       "pages": 30,
       "pdfs": 1,
-      "broken": 31
+      "broken": 2
     },
     "tech": {
       "cms": null,
@@ -217,25 +217,26 @@
       {
         "id": "a11y.lighthouse",
         "r": "pass",
-        "ev": "0/100"
+        "ev": "81/100"
       },
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "0/100"
+        "ev": "51/100"
       },
       {
         "id": "perf.lcp",
-        "r": "na"
+        "r": "fail",
+        "ev": "23418.475ms"
       },
       {
         "id": "perf.cls",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "perf.weight",
         "r": "fail",
-        "ev": "9.4MB"
+        "ev": "9.9MB"
       },
       {
         "id": "perf.viewport",
@@ -243,7 +244,7 @@
       },
       {
         "id": "perf.tap_targets",
-        "r": "fail"
+        "r": "pass"
       },
       {
         "id": "perf.images",
@@ -282,13 +283,12 @@
       },
       {
         "id": "content.broken_links",
-        "r": "fail",
-        "ev": "30/30 crawled link(s) broken (https://kswmp.org/#content, https://kswmp.org/#, https://kswmp.org/#primary, ...)"
+        "r": "warn",
+        "ev": "2/30 crawled link(s) broken (https://kswmp.org/#content, https://kswmp.org/#)"
       },
       {
         "id": "content.broken_pdfs",
-        "r": "fail",
-        "ev": "1 linked PDF(s) 404: https://kswmp.org/storage/2022/07/go-65.2018-13.09.18-_-State-policy-on-SWM.pdf"
+        "r": "pass"
       },
       {
         "id": "content.broken_images",
@@ -519,7 +519,7 @@
     {
       "id": "content.broken_links",
       "sev": "H",
-      "ev": "30/30 crawled link(s) broken (https://kswmp.org/#content, https://kswmp.org/#, https://kswmp.org/#primary, ...)"
+      "ev": "2/30 crawled link(s) broken (https://kswmp.org/#content, https://kswmp.org/#)"
     },
     {
       "id": "gigw.contact",
@@ -551,11 +551,6 @@
       "ev": "<marquee"
     },
     {
-      "id": "content.broken_pdfs",
-      "sev": "M",
-      "ev": "1 linked PDF(s) 404: https://kswmp.org/storage/2022/07/go-65.2018-13.09.18-_-State-policy-on-SWM.pdf"
-    },
-    {
       "id": "gigw.sitemap",
       "sev": "M"
     },
@@ -568,13 +563,14 @@
       "sev": "M"
     },
     {
-      "id": "perf.weight",
+      "id": "perf.lcp",
       "sev": "M",
-      "ev": "9.4MB"
+      "ev": "23418.475ms"
     },
     {
-      "id": "perf.tap_targets",
-      "sev": "M"
+      "id": "perf.weight",
+      "sev": "M",
+      "ev": "9.9MB"
     },
     {
       "id": "sec.xcto",
@@ -651,6 +647,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2027-01-02",
+      "up": false,
+      "score": null
+    },
     {
       "d": "2027-01-01",
       "up": false,
@@ -1095,12 +1096,7 @@
       "d": "2026-10-05",
       "up": false,
       "score": null
-    },
-    {
-      "d": "2026-10-04",
-      "up": false,
-      "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

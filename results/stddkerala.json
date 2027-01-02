@@ -35,14 +35,19 @@
     "suspect": false
   },
   "deep": {
-    "at": "2027-01-01T02:32:13.858Z",
-    "run": "1798770580196",
+    "at": "2027-01-02T02:57:35.493Z",
+    "run": "1798858500879",
     "vantage": "gh-us",
-    "lighthouse": null,
+    "lighthouse": {
+      "performance": 26,
+      "accessibility": 80,
+      "best_practices": 88,
+      "seo": 75
+    },
     "axe": {
-      "critical": 39,
-      "serious": 41,
-      "moderate": 12,
+      "critical": 78,
+      "serious": 79,
+      "moderate": 23,
       "minor": 0
     },
     "crawl": {
@@ -164,17 +169,17 @@
       {
         "id": "a11y.axe_critical",
         "r": "fail",
-        "ev": "39 critical violation(s)"
+        "ev": "78 critical violation(s)"
       },
       {
         "id": "a11y.axe_serious",
         "r": "fail",
-        "ev": "41 serious violation(s)"
+        "ev": "79 serious violation(s)"
       },
       {
         "id": "a11y.axe_moderate_minor",
         "r": "fail",
-        "ev": "12 moderate/minor violation(s)"
+        "ev": "23 moderate/minor violation(s)"
       },
       {
         "id": "a11y.lang",
@@ -183,12 +188,12 @@
       {
         "id": "a11y.alt",
         "r": "fail",
-        "ev": "39 image(s) missing alt text"
+        "ev": "78 image(s) missing alt text"
       },
       {
         "id": "a11y.contrast",
         "r": "fail",
-        "ev": "9 low-contrast element(s)"
+        "ev": "15 low-contrast element(s)"
       },
       {
         "id": "a11y.headings",
@@ -209,24 +214,28 @@
       },
       {
         "id": "a11y.lighthouse",
-        "r": "na"
+        "r": "pass",
+        "ev": "80/100"
       },
       {
         "id": "perf.lighthouse",
-        "r": "na"
+        "r": "pass",
+        "ev": "26/100"
       },
       {
         "id": "perf.lcp",
-        "r": "na"
+        "r": "fail",
+        "ev": "82886.4136539459ms"
       },
       {
         "id": "perf.cls",
-        "r": "na"
+        "r": "fail",
+        "ev": "0.88"
       },
       {
         "id": "perf.weight",
         "r": "fail",
-        "ev": "1311.0MB"
+        "ev": "1417.2MB"
       },
       {
         "id": "perf.viewport",
@@ -234,11 +243,11 @@
       },
       {
         "id": "perf.tap_targets",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "perf.images",
-        "r": "na"
+        "r": "fail"
       },
       {
         "id": "content.copyright_year",
@@ -303,7 +312,7 @@
       {
         "id": "content.console_errors",
         "r": "fail",
-        "ev": "1213 console error(s): Refused to apply style from 'https://www.stdd.kerala.gov.in/media/com_sppagebuilder/assets/iconfont/probefont/style.css?2cf0875e1daf356bc4e64c053e7a4150' because its MIME type ('text/html') is not a supported stylesheet MIME type, and strict MIME checking is enabled."
+        "ev": "1376 console error(s): Refused to apply style from 'https://www.stdd.kerala.gov.in/media/com_sppagebuilder/assets/iconfont/probefont/style.css?2cf0875e1daf356bc4e64c053e7a4150' because its MIME type ('text/html') is not a supported stylesheet MIME type, and strict MIME checking is enabled."
       },
       {
         "id": "gigw.contact",
@@ -383,13 +392,11 @@
       },
       {
         "id": "id.robots",
-        "r": "fail",
-        "ev": "robots.txt returned 404"
+        "r": "pass"
       },
       {
         "id": "id.sitemap_xml",
-        "r": "fail",
-        "ev": "sitemap.xml returned 404"
+        "r": "pass"
       },
       {
         "id": "id.soft_404",
@@ -440,13 +447,13 @@
     ]
   },
   "score": {
-    "overall": 63,
+    "overall": 62,
     "security": 56,
     "accessibility": 42,
     "content": 58,
     "gigw": 82,
-    "performance": 90,
-    "identity": 88
+    "performance": 72,
+    "identity": 96
   },
   "status": "needs-work",
   "issues": [
@@ -462,7 +469,7 @@
     {
       "id": "a11y.axe_critical",
       "sev": "H",
-      "ev": "39 critical violation(s)"
+      "ev": "78 critical violation(s)"
     },
     {
       "id": "content.broken_links",
@@ -472,17 +479,17 @@
     {
       "id": "a11y.axe_serious",
       "sev": "M",
-      "ev": "41 serious violation(s)"
+      "ev": "79 serious violation(s)"
     },
     {
       "id": "a11y.alt",
       "sev": "M",
-      "ev": "39 image(s) missing alt text"
+      "ev": "78 image(s) missing alt text"
     },
     {
       "id": "a11y.contrast",
       "sev": "M",
-      "ev": "9 low-contrast element(s)"
+      "ev": "15 low-contrast element(s)"
     },
     {
       "id": "content.copyright_year",
@@ -499,9 +506,14 @@
       "sev": "M"
     },
     {
+      "id": "perf.lcp",
+      "sev": "M",
+      "ev": "82886.4136539459ms"
+    },
+    {
       "id": "perf.weight",
       "sev": "M",
-      "ev": "1311.0MB"
+      "ev": "1417.2MB"
     },
     {
       "id": "sec.csp",
@@ -510,7 +522,7 @@
     {
       "id": "a11y.axe_moderate_minor",
       "sev": "L",
-      "ev": "12 moderate/minor violation(s)"
+      "ev": "23 moderate/minor violation(s)"
     },
     {
       "id": "a11y.headings",
@@ -529,7 +541,7 @@
     {
       "id": "content.console_errors",
       "sev": "L",
-      "ev": "1213 console error(s): Refused to apply style from 'https://www.stdd.kerala.gov.in/media/com_sppagebuilder/assets/iconfont/probefont/style.css?2cf0875e1daf356bc4e64c053e7a4150' because its MIME type ('text/html') is not a supported stylesheet MIME type, and strict MIME checking is enabled."
+      "ev": "1376 console error(s): Refused to apply style from 'https://www.stdd.kerala.gov.in/media/com_sppagebuilder/assets/iconfont/probefont/style.css?2cf0875e1daf356bc4e64c053e7a4150' because its MIME type ('text/html') is not a supported stylesheet MIME type, and strict MIME checking is enabled."
     },
     {
       "id": "gigw.feedback",
@@ -540,18 +552,17 @@
       "sev": "L"
     },
     {
-      "id": "id.www_consistency",
+      "id": "perf.cls",
+      "sev": "L",
+      "ev": "0.88"
+    },
+    {
+      "id": "perf.images",
       "sev": "L"
     },
     {
-      "id": "id.robots",
-      "sev": "L",
-      "ev": "robots.txt returned 404"
-    },
-    {
-      "id": "id.sitemap_xml",
-      "sev": "L",
-      "ev": "sitemap.xml returned 404"
+      "id": "id.www_consistency",
+      "sev": "L"
     },
     {
       "id": "id.canonical",
@@ -559,6 +570,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2027-01-02",
+      "up": true,
+      "score": 62
+    },
     {
       "d": "2027-01-01",
       "up": true,
@@ -1003,12 +1019,7 @@
       "d": "2026-10-05",
       "up": false,
       "score": null
-    },
-    {
-      "d": "2026-10-02",
-      "up": false,
-      "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

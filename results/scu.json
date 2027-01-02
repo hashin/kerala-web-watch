@@ -35,18 +35,18 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-28T01:51:31.660Z",
-    "run": "1798422651951",
+    "at": "2027-01-02T02:37:55.821Z",
+    "run": "1798857408695",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 76,
+      "performance": 87,
       "accessibility": 76,
       "best_practices": 65,
       "seo": 64
     },
     "axe": {
       "critical": 2,
-      "serious": 6,
+      "serious": 7,
       "moderate": 18,
       "minor": 1
     },
@@ -111,7 +111,7 @@
       },
       {
         "id": "sec.http_redirect",
-        "r": "pass"
+        "r": "fail"
       },
       {
         "id": "sec.cert_valid",
@@ -174,7 +174,7 @@
       {
         "id": "a11y.axe_serious",
         "r": "fail",
-        "ev": "6 serious violation(s)"
+        "ev": "7 serious violation(s)"
       },
       {
         "id": "a11y.axe_moderate_minor",
@@ -193,7 +193,7 @@
       {
         "id": "a11y.contrast",
         "r": "fail",
-        "ev": "2 low-contrast element(s)"
+        "ev": "3 low-contrast element(s)"
       },
       {
         "id": "a11y.headings",
@@ -219,12 +219,11 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "76/100"
+        "ev": "87/100"
       },
       {
         "id": "perf.lcp",
-        "r": "fail",
-        "ev": "4167.393ms"
+        "r": "pass"
       },
       {
         "id": "perf.cls",
@@ -386,12 +385,11 @@
       },
       {
         "id": "id.www_consistency",
-        "r": "fail"
+        "r": "na"
       },
       {
         "id": "id.robots",
-        "r": "fail",
-        "ev": "robots.txt returned 404"
+        "r": "na"
       },
       {
         "id": "id.sitemap_xml",
@@ -399,7 +397,7 @@
       },
       {
         "id": "id.soft_404",
-        "r": "pass"
+        "r": "na"
       },
       {
         "id": "id.canonical",
@@ -434,16 +432,20 @@
     ]
   },
   "score": {
-    "overall": 51,
-    "security": 48,
+    "overall": 47,
+    "security": 28,
     "accessibility": 46,
     "content": 22,
     "gigw": 40,
-    "performance": 86,
-    "identity": 92
+    "performance": 96,
+    "identity": 100
   },
-  "status": "needs-work",
+  "status": "poor",
   "issues": [
+    {
+      "id": "sec.http_redirect",
+      "sev": "H"
+    },
     {
       "id": "sec.vuln_js",
       "sev": "H",
@@ -480,7 +482,7 @@
     {
       "id": "a11y.axe_serious",
       "sev": "M",
-      "ev": "6 serious violation(s)"
+      "ev": "7 serious violation(s)"
     },
     {
       "id": "a11y.alt",
@@ -490,7 +492,7 @@
     {
       "id": "a11y.contrast",
       "sev": "M",
-      "ev": "2 low-contrast element(s)"
+      "ev": "3 low-contrast element(s)"
     },
     {
       "id": "content.copyright_year",
@@ -517,11 +519,6 @@
     {
       "id": "gigw.last_updated",
       "sev": "M"
-    },
-    {
-      "id": "perf.lcp",
-      "sev": "M",
-      "ev": "4167.393ms"
     },
     {
       "id": "sec.csp",
@@ -574,15 +571,6 @@
       "sev": "L"
     },
     {
-      "id": "id.www_consistency",
-      "sev": "L"
-    },
-    {
-      "id": "id.robots",
-      "sev": "L",
-      "ev": "robots.txt returned 404"
-    },
-    {
       "id": "gigw.emblem",
       "sev": "I"
     },
@@ -592,6 +580,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2027-01-02",
+      "up": true,
+      "score": 47
+    },
     {
       "d": "2027-01-01",
       "up": true,
@@ -1036,12 +1029,7 @@
       "d": "2026-10-05",
       "up": true,
       "score": 51
-    },
-    {
-      "d": "2026-10-04",
-      "up": true,
-      "score": 51
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

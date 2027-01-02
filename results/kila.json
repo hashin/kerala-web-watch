@@ -35,11 +35,11 @@
     "suspect": false
   },
   "deep": {
-    "at": "2027-01-01T03:03:22.696Z",
-    "run": "1798772592856",
+    "at": "2027-01-02T03:18:03.796Z",
+    "run": "1798859872222",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 65,
+      "performance": 63,
       "accessibility": 93,
       "best_practices": 96,
       "seo": 45
@@ -215,7 +215,7 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "65/100"
+        "ev": "63/100"
       },
       {
         "id": "perf.lcp",
@@ -260,7 +260,8 @@
       },
       {
         "id": "content.legacy_font",
-        "r": "pass"
+        "r": "fail",
+        "ev": "MLU-pXEv"
       },
       {
         "id": "content.obsolete_tech",
@@ -444,6 +445,11 @@
       "ev": "no \"last updated\" date found"
     },
     {
+      "id": "content.legacy_font",
+      "sev": "H",
+      "ev": "MLU-pXEv"
+    },
+    {
       "id": "gigw.contact",
       "sev": "H"
     },
@@ -535,6 +541,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2027-01-02",
+      "up": false,
+      "score": null
+    },
     {
       "d": "2027-01-01",
       "up": false,
@@ -979,12 +990,7 @@
       "d": "2026-10-05",
       "up": false,
       "score": null
-    },
-    {
-      "d": "2026-10-03",
-      "up": false,
-      "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

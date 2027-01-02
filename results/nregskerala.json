@@ -35,14 +35,14 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-12T11:58:51.357Z",
-    "run": "1797076642263",
+    "at": "2027-01-02T02:52:51.056Z",
+    "run": "1798857891813",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 52,
-      "accessibility": 80,
-      "best_practices": 92,
-      "seo": 54
+      "performance": 0,
+      "accessibility": 0,
+      "best_practices": 0,
+      "seo": 0
     },
     "axe": {
       "critical": 20,
@@ -53,11 +53,11 @@
     "crawl": {
       "pages": 30,
       "pdfs": 4,
-      "broken": 1
+      "broken": 34
     },
     "tech": {
       "cms": "Drupal 11",
-      "server": "Apache",
+      "server": null,
       "jquery": null
     },
     "checks": [
@@ -67,15 +67,16 @@
       },
       {
         "id": "avail.connect",
-        "r": "pass"
+        "r": "fail",
+        "ev": "timeout"
       },
       {
         "id": "avail.status",
-        "r": "pass"
+        "r": "na"
       },
       {
         "id": "avail.redirect_offsite",
-        "r": "pass"
+        "r": "na"
       },
       {
         "id": "avail.parked",
@@ -95,8 +96,7 @@
       },
       {
         "id": "avail.ttfb",
-        "r": "warn",
-        "ev": "4400ms"
+        "r": "na"
       },
       {
         "id": "avail.geo_blocked",
@@ -108,7 +108,7 @@
       },
       {
         "id": "sec.https",
-        "r": "pass"
+        "r": "na"
       },
       {
         "id": "sec.http_redirect",
@@ -116,15 +116,15 @@
       },
       {
         "id": "sec.cert_valid",
-        "r": "pass"
+        "r": "na"
       },
       {
         "id": "sec.cert_expiry",
-        "r": "pass"
+        "r": "na"
       },
       {
         "id": "sec.tls_version",
-        "r": "pass"
+        "r": "na"
       },
       {
         "id": "sec.hsts",
@@ -132,8 +132,7 @@
       },
       {
         "id": "sec.mixed_content",
-        "r": "fail",
-        "ev": "href=\"http://gmpg.org/xfn/11\""
+        "r": "na"
       },
       {
         "id": "sec.csp",
@@ -218,21 +217,20 @@
       {
         "id": "a11y.lighthouse",
         "r": "pass",
-        "ev": "80/100"
+        "ev": "0/100"
       },
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "52/100"
+        "ev": "0/100"
       },
       {
         "id": "perf.lcp",
-        "r": "fail",
-        "ev": "17952.969ms"
+        "r": "na"
       },
       {
         "id": "perf.cls",
-        "r": "pass"
+        "r": "na"
       },
       {
         "id": "perf.weight",
@@ -284,12 +282,13 @@
       },
       {
         "id": "content.broken_links",
-        "r": "pass"
+        "r": "fail",
+        "ev": "30/30 crawled link(s) broken (https://nregs.kerala.gov.in/#content, https://nregs.kerala.gov.in/, https://nregs.kerala.gov.in/en/home/, ...)"
       },
       {
         "id": "content.broken_pdfs",
         "r": "fail",
-        "ev": "1 linked PDF(s) 404: https://nregs.kerala.gov.in/mgnregs/wp-content/uploads/2020/07/GIS-Based-Planning.pdf"
+        "ev": "4 linked PDF(s) 404: https://nregs.kerala.gov.in/wp-content/uploads/2026/02/document-2026-05-12T151003.577.pdf, https://nregs.kerala.gov.in/wp-content/uploads/2026/02/document-25.pdf, https://nregs.kerala.gov.in/mgnregs/wp-content/uploads/2020/07/GIS-Based-Planning.pdf, https://nregs.kerala.gov.in/wp-content/uploads/2021/01/AMC-20-21.pdf"
       },
       {
         "id": "content.broken_images",
@@ -315,7 +314,7 @@
       {
         "id": "content.console_errors",
         "r": "fail",
-        "ev": "18 console error(s): Failed to load resource: the server responded with a status of 403 (Forbidden)"
+        "ev": "17 console error(s): Failed to load resource: the server responded with a status of 403 (Forbidden)"
       },
       {
         "id": "gigw.contact",
@@ -391,19 +390,19 @@
       },
       {
         "id": "id.www_consistency",
-        "r": "pass"
+        "r": "na"
       },
       {
         "id": "id.robots",
-        "r": "pass"
+        "r": "na"
       },
       {
         "id": "id.sitemap_xml",
-        "r": "pass"
+        "r": "na"
       },
       {
         "id": "id.soft_404",
-        "r": "pass"
+        "r": "na"
       },
       {
         "id": "id.canonical",
@@ -526,21 +525,13 @@
       }
     ]
   },
-  "score": {
-    "overall": 49,
-    "security": 62,
-    "accessibility": 30,
-    "content": 28,
-    "gigw": 32,
-    "performance": 66,
-    "identity": 100
-  },
-  "status": "poor",
+  "score": null,
+  "status": "down",
   "issues": [
     {
-      "id": "sec.mixed_content",
-      "sev": "H",
-      "ev": "href=\"http://gmpg.org/xfn/11\""
+      "id": "avail.connect",
+      "sev": "C",
+      "ev": "timeout"
     },
     {
       "id": "a11y.axe_critical",
@@ -558,9 +549,9 @@
       "ev": "ml-IN"
     },
     {
-      "id": "avail.ttfb",
-      "sev": "M",
-      "ev": "4400ms"
+      "id": "content.broken_links",
+      "sev": "H",
+      "ev": "30/30 crawled link(s) broken (https://nregs.kerala.gov.in/#content, https://nregs.kerala.gov.in/, https://nregs.kerala.gov.in/en/home/, ...)"
     },
     {
       "id": "sec.xfo",
@@ -594,7 +585,7 @@
     {
       "id": "content.broken_pdfs",
       "sev": "M",
-      "ev": "1 linked PDF(s) 404: https://nregs.kerala.gov.in/mgnregs/wp-content/uploads/2020/07/GIS-Based-Planning.pdf"
+      "ev": "4 linked PDF(s) 404: https://nregs.kerala.gov.in/wp-content/uploads/2026/02/document-2026-05-12T151003.577.pdf, https://nregs.kerala.gov.in/wp-content/uploads/2026/02/document-25.pdf, https://nregs.kerala.gov.in/mgnregs/wp-content/uploads/2020/07/GIS-Based-Planning.pdf, https://nregs.kerala.gov.in/wp-content/uploads/2021/01/AMC-20-21.pdf"
     },
     {
       "id": "gigw.sitemap",
@@ -611,11 +602,6 @@
     {
       "id": "gigw.last_updated",
       "sev": "M"
-    },
-    {
-      "id": "perf.lcp",
-      "sev": "M",
-      "ev": "17952.969ms"
     },
     {
       "id": "perf.weight",
@@ -661,7 +647,7 @@
     {
       "id": "content.console_errors",
       "sev": "L",
-      "ev": "18 console error(s): Failed to load resource: the server responded with a status of 403 (Forbidden)"
+      "ev": "17 console error(s): Failed to load resource: the server responded with a status of 403 (Forbidden)"
     },
     {
       "id": "gigw.feedback",
@@ -701,6 +687,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2027-01-02",
+      "up": false,
+      "score": null
+    },
     {
       "d": "2027-01-01",
       "up": true,
@@ -1145,12 +1136,7 @@
       "d": "2026-10-05",
       "up": false,
       "score": null
-    },
-    {
-      "d": "2026-10-02",
-      "up": false,
-      "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

@@ -37,10 +37,15 @@
     "suspect": false
   },
   "deep": {
-    "at": "2027-01-01T02:35:18.632Z",
-    "run": "1798770881415",
+    "at": "2027-01-02T02:42:17.996Z",
+    "run": "1798857700645",
     "vantage": "gh-us",
-    "lighthouse": null,
+    "lighthouse": {
+      "performance": 70,
+      "accessibility": 87,
+      "best_practices": 96,
+      "seo": 83
+    },
     "axe": {
       "critical": 0,
       "serious": 25,
@@ -209,24 +214,27 @@
       },
       {
         "id": "a11y.lighthouse",
-        "r": "na"
+        "r": "pass",
+        "ev": "87/100"
       },
       {
         "id": "perf.lighthouse",
-        "r": "na"
+        "r": "pass",
+        "ev": "70/100"
       },
       {
         "id": "perf.lcp",
-        "r": "na"
+        "r": "fail",
+        "ev": "29805.753499999988ms"
       },
       {
         "id": "perf.cls",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "perf.weight",
         "r": "warn",
-        "ev": "5.5MB"
+        "ev": "5.6MB"
       },
       {
         "id": "perf.viewport",
@@ -234,11 +242,11 @@
       },
       {
         "id": "perf.tap_targets",
-        "r": "na"
+        "r": "fail"
       },
       {
         "id": "perf.images",
-        "r": "na"
+        "r": "fail"
       },
       {
         "id": "content.copyright_year",
@@ -493,12 +501,12 @@
     ]
   },
   "score": {
-    "overall": 60,
+    "overall": 57,
     "security": 48,
     "accessibility": 72,
     "content": 52,
     "gigw": 22,
-    "performance": 95,
+    "performance": 71,
     "identity": 92
   },
   "status": "needs-work",
@@ -562,9 +570,18 @@
       "sev": "M"
     },
     {
+      "id": "perf.lcp",
+      "sev": "M",
+      "ev": "29805.753499999988ms"
+    },
+    {
       "id": "perf.weight",
       "sev": "M",
-      "ev": "5.5MB"
+      "ev": "5.6MB"
+    },
+    {
+      "id": "perf.tap_targets",
+      "sev": "M"
     },
     {
       "id": "sec.csp",
@@ -626,6 +643,10 @@
       "sev": "L"
     },
     {
+      "id": "perf.images",
+      "sev": "L"
+    },
+    {
       "id": "id.www_consistency",
       "sev": "L"
     },
@@ -649,6 +670,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2027-01-02",
+      "up": true,
+      "score": 57
+    },
     {
       "d": "2027-01-01",
       "up": true,
@@ -1093,12 +1119,7 @@
       "d": "2026-10-05",
       "up": true,
       "score": 57
-    },
-    {
-      "d": "2026-10-03",
-      "up": true,
-      "score": 57
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

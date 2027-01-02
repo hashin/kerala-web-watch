@@ -35,8 +35,8 @@
     "suspect": false
   },
   "deep": {
-    "at": "2027-01-01T02:08:03.121Z",
-    "run": "1798768873925",
+    "at": "2027-01-02T02:18:22.628Z",
+    "run": "1798855898197",
     "vantage": "gh-us",
     "lighthouse": {
       "performance": 0,
@@ -57,7 +57,7 @@
     },
     "tech": {
       "cms": null,
-      "server": null,
+      "server": "Apache",
       "jquery": null
     },
     "checks": [
@@ -67,16 +67,15 @@
       },
       {
         "id": "avail.connect",
-        "r": "fail",
-        "ev": "timeout"
+        "r": "pass"
       },
       {
         "id": "avail.status",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "avail.redirect_offsite",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "avail.parked",
@@ -96,7 +95,8 @@
       },
       {
         "id": "avail.ttfb",
-        "r": "na"
+        "r": "fail",
+        "ev": "11935ms"
       },
       {
         "id": "avail.geo_blocked",
@@ -108,7 +108,7 @@
       },
       {
         "id": "sec.https",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "sec.http_redirect",
@@ -132,7 +132,8 @@
       },
       {
         "id": "sec.mixed_content",
-        "r": "na"
+        "r": "fail",
+        "ev": "href=\"http://www.cdit.org\""
       },
       {
         "id": "sec.csp",
@@ -235,7 +236,7 @@
       {
         "id": "perf.weight",
         "r": "fail",
-        "ev": "15.7MB"
+        "ev": "18.1MB"
       },
       {
         "id": "perf.viewport",
@@ -269,7 +270,7 @@
       {
         "id": "content.legacy_font",
         "r": "fail",
-        "ev": "ml-transform"
+        "ev": "ml-user"
       },
       {
         "id": "content.obsolete_tech",
@@ -311,7 +312,7 @@
       {
         "id": "content.console_errors",
         "r": "fail",
-        "ev": "13 console error(s): Failed to load resource: the server responded with a status of 403 (Forbidden)"
+        "ev": "8 console error(s): Failed to load resource: the server responded with a status of 403 (Forbidden)"
       },
       {
         "id": "gigw.contact",
@@ -391,15 +392,15 @@
       },
       {
         "id": "id.robots",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "id.sitemap_xml",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "id.soft_404",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "id.canonical",
@@ -440,13 +441,21 @@
       }
     ]
   },
-  "score": null,
-  "status": "down",
+  "score": {
+    "overall": 54,
+    "security": 76,
+    "accessibility": 30,
+    "content": 32,
+    "gigw": 36,
+    "performance": 76,
+    "identity": 100
+  },
+  "status": "needs-work",
   "issues": [
     {
-      "id": "avail.connect",
-      "sev": "C",
-      "ev": "timeout"
+      "id": "sec.mixed_content",
+      "sev": "H",
+      "ev": "href=\"http://www.cdit.org\""
     },
     {
       "id": "a11y.axe_critical",
@@ -461,12 +470,17 @@
     {
       "id": "content.legacy_font",
       "sev": "H",
-      "ev": "ml-transform"
+      "ev": "ml-user"
     },
     {
       "id": "content.broken_links",
       "sev": "H",
       "ev": "30/30 crawled link(s) broken (https://dme.kerala.gov.in/, https://dme.kerala.gov.in/#, https://dme.kerala.gov.in/about-department/, ...)"
+    },
+    {
+      "id": "avail.ttfb",
+      "sev": "M",
+      "ev": "11935ms"
     },
     {
       "id": "a11y.axe_serious",
@@ -507,7 +521,7 @@
     {
       "id": "perf.weight",
       "sev": "M",
-      "ev": "15.7MB"
+      "ev": "18.1MB"
     },
     {
       "id": "perf.tap_targets",
@@ -539,7 +553,7 @@
     {
       "id": "content.console_errors",
       "sev": "L",
-      "ev": "13 console error(s): Failed to load resource: the server responded with a status of 403 (Forbidden)"
+      "ev": "8 console error(s): Failed to load resource: the server responded with a status of 403 (Forbidden)"
     },
     {
       "id": "gigw.feedback",
@@ -575,6 +589,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2027-01-02",
+      "up": true,
+      "score": 54
+    },
     {
       "d": "2027-01-01",
       "up": false,
@@ -1019,12 +1038,7 @@
       "d": "2026-10-05",
       "up": true,
       "score": 53
-    },
-    {
-      "d": "2026-10-03",
-      "up": true,
-      "score": 53
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

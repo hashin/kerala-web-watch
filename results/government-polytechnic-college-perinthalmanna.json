@@ -35,11 +35,11 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-10T10:29:03.728Z",
-    "run": "1796898519606",
+    "at": "2027-01-02T03:03:21.766Z",
+    "run": "1798858975180",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 58,
+      "performance": 51,
       "accessibility": 96,
       "best_practices": 81,
       "seo": 100
@@ -217,12 +217,12 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "58/100"
+        "ev": "51/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "15766.992000000002ms"
+        "ev": "18153.61449999999ms"
       },
       {
         "id": "perf.cls",
@@ -378,7 +378,8 @@
       },
       {
         "id": "id.domain_expiry",
-        "r": "pass"
+        "r": "fail",
+        "ev": "54 days left"
       },
       {
         "id": "id.www_consistency",
@@ -509,6 +510,11 @@
       "ev": "www.gptcperinthalmanna.in"
     },
     {
+      "id": "id.domain_expiry",
+      "sev": "H",
+      "ev": "54 days left"
+    },
+    {
       "id": "sec.hsts",
       "sev": "M"
     },
@@ -540,7 +546,7 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "15766.992000000002ms"
+      "ev": "18153.61449999999ms"
     },
     {
       "id": "perf.weight",
@@ -616,6 +622,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2027-01-02",
+      "up": false,
+      "score": null
+    },
     {
       "d": "2027-01-01",
       "up": false,
@@ -1060,12 +1071,7 @@
       "d": "2026-10-05",
       "up": true,
       "score": null
-    },
-    {
-      "d": "2026-10-02",
-      "up": true,
-      "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

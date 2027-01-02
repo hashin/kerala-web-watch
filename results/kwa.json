@@ -37,25 +37,25 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-31T02:00:35.037Z",
-    "run": "1798682362278",
+    "at": "2027-01-02T02:25:55.949Z",
+    "run": "1798856691655",
     "vantage": "gh-us",
     "lighthouse": {
       "performance": 51,
-      "accessibility": 90,
+      "accessibility": 86,
       "best_practices": 96,
       "seo": 92
     },
     "axe": {
       "critical": 1,
-      "serious": 25,
+      "serious": 26,
       "moderate": 3,
       "minor": 1
     },
     "crawl": {
       "pages": 30,
-      "pdfs": 2,
-      "broken": 3
+      "pdfs": 0,
+      "broken": 2
     },
     "tech": {
       "cms": "WordPress 7.1.5",
@@ -176,7 +176,7 @@
       {
         "id": "a11y.axe_serious",
         "r": "fail",
-        "ev": "25 serious violation(s)"
+        "ev": "26 serious violation(s)"
       },
       {
         "id": "a11y.axe_moderate_minor",
@@ -193,7 +193,8 @@
       },
       {
         "id": "a11y.contrast",
-        "r": "pass"
+        "r": "fail",
+        "ev": "1 low-contrast element(s)"
       },
       {
         "id": "a11y.headings",
@@ -216,7 +217,7 @@
       {
         "id": "a11y.lighthouse",
         "r": "pass",
-        "ev": "90/100"
+        "ev": "86/100"
       },
       {
         "id": "perf.lighthouse",
@@ -226,7 +227,7 @@
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "19734.950000000004ms"
+        "ev": "20043.1015ms"
       },
       {
         "id": "perf.cls",
@@ -280,7 +281,7 @@
       {
         "id": "content.broken_links",
         "r": "warn",
-        "ev": "3/30 crawled link(s) broken (https://eoffice.kerala.gov.in/eFileCIKWA/, https://www.pwd.kerala.gov.in/, https://itmission.kerala.gov.in/)"
+        "ev": "2/30 crawled link(s) broken (https://eoffice.kerala.gov.in/eFileCIKWA/, https://itmission.kerala.gov.in/)"
       },
       {
         "id": "content.broken_pdfs",
@@ -471,9 +472,9 @@
     ]
   },
   "score": {
-    "overall": 63,
+    "overall": 60,
     "security": 62,
-    "accessibility": 60,
+    "accessibility": 50,
     "content": 62,
     "gigw": 32,
     "performance": 86,
@@ -499,7 +500,7 @@
     {
       "id": "content.broken_links",
       "sev": "H",
-      "ev": "3/30 crawled link(s) broken (https://eoffice.kerala.gov.in/eFileCIKWA/, https://www.pwd.kerala.gov.in/, https://itmission.kerala.gov.in/)"
+      "ev": "2/30 crawled link(s) broken (https://eoffice.kerala.gov.in/eFileCIKWA/, https://itmission.kerala.gov.in/)"
     },
     {
       "id": "gigw.rti",
@@ -512,7 +513,12 @@
     {
       "id": "a11y.axe_serious",
       "sev": "M",
-      "ev": "25 serious violation(s)"
+      "ev": "26 serious violation(s)"
+    },
+    {
+      "id": "a11y.contrast",
+      "sev": "M",
+      "ev": "1 low-contrast element(s)"
     },
     {
       "id": "gigw.privacy",
@@ -525,7 +531,7 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "19734.950000000004ms"
+      "ev": "20043.1015ms"
     },
     {
       "id": "sec.csp",
@@ -598,6 +604,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2027-01-02",
+      "up": true,
+      "score": 60
+    },
     {
       "d": "2027-01-01",
       "up": true,
@@ -1042,12 +1053,7 @@
       "d": "2026-10-05",
       "up": true,
       "score": 63
-    },
-    {
-      "d": "2026-10-03",
-      "up": true,
-      "score": 63
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

@@ -35,34 +35,447 @@
     "suspect": false
   },
   "deep": {
-    "at": "2027-01-01T02:18:10.780Z",
-    "run": "1798769799127",
+    "at": "2027-01-02T02:23:30.620Z",
+    "run": "1798856259927",
     "vantage": "gh-us",
-    "lighthouse": null,
+    "lighthouse": {
+      "performance": 0,
+      "accessibility": 0,
+      "best_practices": 0,
+      "seo": 0
+    },
     "axe": {
-      "critical": 0,
-      "serious": 0,
-      "moderate": 0,
-      "minor": 0
+      "critical": 2,
+      "serious": 6,
+      "moderate": 7,
+      "minor": 1
     },
     "crawl": {
-      "pages": 0,
-      "pdfs": 0,
-      "broken": 0
+      "pages": 30,
+      "pdfs": 20,
+      "broken": 18
     },
     "tech": {
       "cms": null,
       "server": null,
-      "jquery": null
+      "jquery": "3.7.1"
     },
-    "checks": [],
+    "checks": [
+      {
+        "id": "avail.dns",
+        "r": "pass"
+      },
+      {
+        "id": "avail.connect",
+        "r": "fail",
+        "ev": "timeout"
+      },
+      {
+        "id": "avail.status",
+        "r": "na"
+      },
+      {
+        "id": "avail.redirect_offsite",
+        "r": "na"
+      },
+      {
+        "id": "avail.parked",
+        "r": "pass"
+      },
+      {
+        "id": "avail.default_page",
+        "r": "pass"
+      },
+      {
+        "id": "avail.blank",
+        "r": "pass"
+      },
+      {
+        "id": "avail.under_construction",
+        "r": "pass"
+      },
+      {
+        "id": "avail.ttfb",
+        "r": "na"
+      },
+      {
+        "id": "avail.geo_blocked",
+        "r": "pass"
+      },
+      {
+        "id": "avail.flapping",
+        "r": "na"
+      },
+      {
+        "id": "sec.https",
+        "r": "na"
+      },
+      {
+        "id": "sec.http_redirect",
+        "r": "fail"
+      },
+      {
+        "id": "sec.cert_valid",
+        "r": "na"
+      },
+      {
+        "id": "sec.cert_expiry",
+        "r": "na"
+      },
+      {
+        "id": "sec.tls_version",
+        "r": "na"
+      },
+      {
+        "id": "sec.hsts",
+        "r": "pass"
+      },
+      {
+        "id": "sec.mixed_content",
+        "r": "na"
+      },
+      {
+        "id": "sec.csp",
+        "r": "pass"
+      },
+      {
+        "id": "sec.xfo",
+        "r": "pass"
+      },
+      {
+        "id": "sec.xcto",
+        "r": "fail"
+      },
+      {
+        "id": "sec.referrer",
+        "r": "fail"
+      },
+      {
+        "id": "sec.server_banner",
+        "r": "pass"
+      },
+      {
+        "id": "sec.vuln_js",
+        "r": "fail",
+        "ev": "chart.js 2.5.0, swiper 8.4.5"
+      },
+      {
+        "id": "sec.safe_browsing",
+        "r": "na"
+      },
+      {
+        "id": "sec.injected_links",
+        "r": "pass"
+      },
+      {
+        "id": "a11y.axe_critical",
+        "r": "fail",
+        "ev": "2 critical violation(s)"
+      },
+      {
+        "id": "a11y.axe_serious",
+        "r": "fail",
+        "ev": "6 serious violation(s)"
+      },
+      {
+        "id": "a11y.axe_moderate_minor",
+        "r": "fail",
+        "ev": "8 moderate/minor violation(s)"
+      },
+      {
+        "id": "a11y.lang",
+        "r": "pass"
+      },
+      {
+        "id": "a11y.alt",
+        "r": "fail",
+        "ev": "1 image(s) missing alt text"
+      },
+      {
+        "id": "a11y.contrast",
+        "r": "pass"
+      },
+      {
+        "id": "a11y.headings",
+        "r": "fail",
+        "ev": "no <h1>, heading levels skipped"
+      },
+      {
+        "id": "a11y.labels",
+        "r": "fail",
+        "ev": "1 form control(s) without a label"
+      },
+      {
+        "id": "a11y.skip_link",
+        "r": "pass"
+      },
+      {
+        "id": "a11y.keyboard",
+        "r": "warn",
+        "ev": "tabindex=\"-1\" alongside outline:none"
+      },
+      {
+        "id": "a11y.lighthouse",
+        "r": "pass",
+        "ev": "0/100"
+      },
+      {
+        "id": "perf.lighthouse",
+        "r": "pass",
+        "ev": "0/100"
+      },
+      {
+        "id": "perf.lcp",
+        "r": "na"
+      },
+      {
+        "id": "perf.cls",
+        "r": "na"
+      },
+      {
+        "id": "perf.weight",
+        "r": "fail",
+        "ev": "16.7MB"
+      },
+      {
+        "id": "perf.viewport",
+        "r": "pass"
+      },
+      {
+        "id": "perf.tap_targets",
+        "r": "fail"
+      },
+      {
+        "id": "perf.images",
+        "r": "fail"
+      },
+      {
+        "id": "content.copyright_year",
+        "r": "pass"
+      },
+      {
+        "id": "content.last_updated",
+        "r": "fail",
+        "ev": "no \"last updated\" date found"
+      },
+      {
+        "id": "content.stale_news",
+        "r": "na"
+      },
+      {
+        "id": "content.placeholder",
+        "r": "pass"
+      },
+      {
+        "id": "content.legacy_font",
+        "r": "fail",
+        "ev": "ml-IN"
+      },
+      {
+        "id": "content.obsolete_tech",
+        "r": "pass"
+      },
+      {
+        "id": "content.best_viewed",
+        "r": "pass"
+      },
+      {
+        "id": "content.broken_links",
+        "r": "fail",
+        "ev": "12/30 crawled link(s) broken (https://spb.kerala.gov.in/#content, https://spb.kerala.gov.in/, https://spb.kerala.gov.in/#skip, ...)"
+      },
+      {
+        "id": "content.broken_pdfs",
+        "r": "fail",
+        "ev": "6 linked PDF(s) 404: https://spb.kerala.gov.in/sites/default/files/2026-01/ER%202025%20Volume1%20Eng%20final.pdf, https://spb.kerala.gov.in/sites/default/files/2026-01/ER%202025%20Volume%202%20Eng%20final.pdf, https://spb.kerala.gov.in/sites/default/files/2026-01/ER%202025%20Volume1%20Mal%20final1.pdf, https://spb.kerala.gov.in/sites/default/files/2026-01/ER%202025%20Volume2%20Mal%20final.pdf, https://spb.kerala.gov.in/sites/default/files/2025-07/Internship.pdf, https://spb.kerala.gov.in/sites/default/files/2022-10/Kerala-Development-Report-2021.pdf"
+      },
+      {
+        "id": "content.broken_images",
+        "r": "fail",
+        "ev": "1 broken image(s)"
+      },
+      {
+        "id": "content.malayalam",
+        "r": "na"
+      },
+      {
+        "id": "content.title",
+        "r": "pass"
+      },
+      {
+        "id": "content.meta_desc",
+        "r": "fail"
+      },
+      {
+        "id": "content.favicon",
+        "r": "fail"
+      },
+      {
+        "id": "content.console_errors",
+        "r": "fail",
+        "ev": "11 console error(s): Failed to load resource: the server responded with a status of 403 (Forbidden)"
+      },
+      {
+        "id": "gigw.contact",
+        "r": "pass"
+      },
+      {
+        "id": "gigw.feedback",
+        "r": "fail"
+      },
+      {
+        "id": "gigw.sitemap",
+        "r": "fail"
+      },
+      {
+        "id": "gigw.privacy",
+        "r": "fail"
+      },
+      {
+        "id": "gigw.terms",
+        "r": "fail"
+      },
+      {
+        "id": "gigw.copyright_policy",
+        "r": "fail"
+      },
+      {
+        "id": "gigw.hyperlink_policy",
+        "r": "fail"
+      },
+      {
+        "id": "gigw.disclaimer",
+        "r": "fail"
+      },
+      {
+        "id": "gigw.accessibility_statement",
+        "r": "pass"
+      },
+      {
+        "id": "gigw.screen_reader",
+        "r": "pass"
+      },
+      {
+        "id": "gigw.help",
+        "r": "fail"
+      },
+      {
+        "id": "gigw.rti",
+        "r": "pass"
+      },
+      {
+        "id": "gigw.search",
+        "r": "fail"
+      },
+      {
+        "id": "gigw.ownership",
+        "r": "fail"
+      },
+      {
+        "id": "gigw.last_updated",
+        "r": "fail"
+      },
+      {
+        "id": "gigw.emblem",
+        "r": "pass"
+      },
+      {
+        "id": "id.gov_domain",
+        "r": "pass"
+      },
+      {
+        "id": "id.domain_expiry",
+        "r": "na"
+      },
+      {
+        "id": "id.www_consistency",
+        "r": "na"
+      },
+      {
+        "id": "id.robots",
+        "r": "na"
+      },
+      {
+        "id": "id.sitemap_xml",
+        "r": "na"
+      },
+      {
+        "id": "id.soft_404",
+        "r": "na"
+      },
+      {
+        "id": "id.canonical",
+        "r": "pass"
+      },
+      {
+        "id": "id.charset_doctype",
+        "r": "pass"
+      },
+      {
+        "id": "id.tech",
+        "r": "pass"
+      },
+      {
+        "id": "id.third_party",
+        "r": "pass"
+      }
+    ],
     "screenshot": {
       "desktop": "2026-09-22.webp",
       "mobile": "2026-09-22-m.webp",
       "phash": "0080808081ffffff"
     },
-    "outlinks": [],
-    "error": "page.goto: net::ERR_TIMED_OUT at https://spb.kerala.gov.in/\nCall log:\n  - navigating to \"https://spb.kerala.gov.in/\", waiting until \"load\"\n"
+    "outlinks": [
+      {
+        "host": "ux4g.gov.in",
+        "count": 1,
+        "texts": [
+          "Created by"
+        ]
+      },
+      {
+        "host": "google.com",
+        "count": 1,
+        "texts": [
+          "സംസ്ഥാന ആസൂത്രണ ബോർഡ് – ലൈബ്രറി കമ്മിറ്റി – പുനഃസംഘടിപ്പിച്ചു – അംഗീകാരം – ഉത്തരവ് പുറപ്പെടുവിച്ചു"
+        ]
+      },
+      {
+        "host": "archive.org",
+        "count": 1,
+        "texts": [
+          "പന്ത്രണ്ടാം പദ്ധതി സമീപന രേഖ"
+        ]
+      },
+      {
+        "host": "youtube.com",
+        "count": 1,
+        "texts": [
+          "എല്ലാം കാണുക"
+        ]
+      },
+      {
+        "host": "india.gov.in",
+        "count": 2,
+        "texts": [
+          "ഇന്ത്യാ ഗവൺമെൻ്റ്"
+        ]
+      },
+      {
+        "host": "keralacm.gov.in",
+        "count": 2,
+        "texts": [
+          "കേരള മുഖ്യമന്ത്രിയുടെ വെബ്‌സൈറ്റ്"
+        ]
+      },
+      {
+        "host": "cdit.org",
+        "count": 1,
+        "texts": [
+          "CDIT"
+        ]
+      }
+    ]
   },
   "score": null,
   "status": "down",
@@ -99,7 +512,7 @@
     {
       "id": "content.broken_links",
       "sev": "H",
-      "ev": "30/30 crawled link(s) broken (https://spb.kerala.gov.in/#content, https://spb.kerala.gov.in/, https://spb.kerala.gov.in/#skip, ...)"
+      "ev": "12/30 crawled link(s) broken (https://spb.kerala.gov.in/#content, https://spb.kerala.gov.in/, https://spb.kerala.gov.in/#skip, ...)"
     },
     {
       "id": "a11y.axe_serious",
@@ -140,7 +553,7 @@
     {
       "id": "perf.weight",
       "sev": "M",
-      "ev": "10.2MB"
+      "ev": "16.7MB"
     },
     {
       "id": "perf.tap_targets",
@@ -185,7 +598,7 @@
     {
       "id": "content.console_errors",
       "sev": "L",
-      "ev": "16 console error(s): Failed to load resource: the server responded with a status of 403 (Forbidden)"
+      "ev": "11 console error(s): Failed to load resource: the server responded with a status of 403 (Forbidden)"
     },
     {
       "id": "gigw.feedback",
@@ -221,6 +634,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2027-01-02",
+      "up": false,
+      "score": null
+    },
     {
       "d": "2027-01-01",
       "up": false,
@@ -665,12 +1083,7 @@
       "d": "2026-10-05",
       "up": true,
       "score": 41
-    },
-    {
-      "d": "2026-10-03",
-      "up": true,
-      "score": 41
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

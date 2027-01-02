@@ -37,14 +37,14 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-20T00:23:24.830Z",
-    "run": "1797726133956",
+    "at": "2027-01-02T03:02:09.678Z",
+    "run": "1798858512341",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 47,
-      "accessibility": 75,
-      "best_practices": 92,
-      "seo": 69
+      "performance": 0,
+      "accessibility": 0,
+      "best_practices": 0,
+      "seo": 0
     },
     "axe": {
       "critical": 4,
@@ -55,11 +55,11 @@
     "crawl": {
       "pages": 30,
       "pdfs": 1,
-      "broken": 2
+      "broken": 30
     },
     "tech": {
       "cms": null,
-      "server": "Apache",
+      "server": null,
       "jquery": null
     },
     "checks": [
@@ -69,15 +69,16 @@
       },
       {
         "id": "avail.connect",
-        "r": "pass"
+        "r": "fail",
+        "ev": "timeout"
       },
       {
         "id": "avail.status",
-        "r": "pass"
+        "r": "na"
       },
       {
         "id": "avail.redirect_offsite",
-        "r": "pass"
+        "r": "na"
       },
       {
         "id": "avail.parked",
@@ -97,7 +98,7 @@
       },
       {
         "id": "avail.ttfb",
-        "r": "pass"
+        "r": "na"
       },
       {
         "id": "avail.geo_blocked",
@@ -109,7 +110,7 @@
       },
       {
         "id": "sec.https",
-        "r": "pass"
+        "r": "na"
       },
       {
         "id": "sec.http_redirect",
@@ -117,15 +118,15 @@
       },
       {
         "id": "sec.cert_valid",
-        "r": "pass"
+        "r": "na"
       },
       {
         "id": "sec.cert_expiry",
-        "r": "pass"
+        "r": "na"
       },
       {
         "id": "sec.tls_version",
-        "r": "pass"
+        "r": "na"
       },
       {
         "id": "sec.hsts",
@@ -133,8 +134,7 @@
       },
       {
         "id": "sec.mixed_content",
-        "r": "fail",
-        "ev": "href=\"http://gmpg.org/xfn/11\""
+        "r": "na"
       },
       {
         "id": "sec.csp",
@@ -218,21 +218,20 @@
       {
         "id": "a11y.lighthouse",
         "r": "pass",
-        "ev": "75/100"
+        "ev": "0/100"
       },
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "47/100"
+        "ev": "0/100"
       },
       {
         "id": "perf.lcp",
-        "r": "fail",
-        "ev": "50844.931500000035ms"
+        "r": "na"
       },
       {
         "id": "perf.cls",
-        "r": "pass"
+        "r": "na"
       },
       {
         "id": "perf.weight",
@@ -283,12 +282,13 @@
       },
       {
         "id": "content.broken_links",
-        "r": "warn",
-        "ev": "2/30 crawled link(s) broken (https://portal.clinicalestablishments.kerala.gov.in/Grievance/lodge_grievance, https://portal.clinicalestablishments.kerala.gov.in/)"
+        "r": "fail",
+        "ev": "29/30 crawled link(s) broken (https://www.clinicalestablishments.kerala.gov.in/#content, https://www.clinicalestablishments.kerala.gov.in/#skip, https://clinicalestablishments.kerala.gov.in/, ...)"
       },
       {
         "id": "content.broken_pdfs",
-        "r": "pass"
+        "r": "fail",
+        "ev": "1 linked PDF(s) 404: https://clinicalestablishments.kerala.gov.in/wp-content/uploads/2025/03/SOP-GUIDELINES-FINAL_compressed.pdf"
       },
       {
         "id": "content.broken_images",
@@ -389,20 +389,19 @@
       },
       {
         "id": "id.www_consistency",
-        "r": "pass"
+        "r": "na"
       },
       {
         "id": "id.robots",
-        "r": "pass"
+        "r": "na"
       },
       {
         "id": "id.sitemap_xml",
-        "r": "fail",
-        "ev": "sitemap.xml returned 404"
+        "r": "na"
       },
       {
         "id": "id.soft_404",
-        "r": "pass"
+        "r": "na"
       },
       {
         "id": "id.canonical",
@@ -488,21 +487,13 @@
       }
     ]
   },
-  "score": {
-    "overall": 53,
-    "security": 62,
-    "accessibility": 40,
-    "content": 42,
-    "gigw": 32,
-    "performance": 66,
-    "identity": 96
-  },
-  "status": "needs-work",
+  "score": null,
+  "status": "down",
   "issues": [
     {
-      "id": "sec.mixed_content",
-      "sev": "H",
-      "ev": "href=\"http://gmpg.org/xfn/11\""
+      "id": "avail.connect",
+      "sev": "C",
+      "ev": "timeout"
     },
     {
       "id": "a11y.axe_critical",
@@ -522,7 +513,7 @@
     {
       "id": "content.broken_links",
       "sev": "H",
-      "ev": "2/30 crawled link(s) broken (https://portal.clinicalestablishments.kerala.gov.in/Grievance/lodge_grievance, https://portal.clinicalestablishments.kerala.gov.in/)"
+      "ev": "29/30 crawled link(s) broken (https://www.clinicalestablishments.kerala.gov.in/#content, https://www.clinicalestablishments.kerala.gov.in/#skip, https://clinicalestablishments.kerala.gov.in/, ...)"
     },
     {
       "id": "sec.xfo",
@@ -544,6 +535,11 @@
       "ev": "1 form control(s) without a label"
     },
     {
+      "id": "content.broken_pdfs",
+      "sev": "M",
+      "ev": "1 linked PDF(s) 404: https://clinicalestablishments.kerala.gov.in/wp-content/uploads/2025/03/SOP-GUIDELINES-FINAL_compressed.pdf"
+    },
+    {
       "id": "gigw.sitemap",
       "sev": "M"
     },
@@ -558,11 +554,6 @@
     {
       "id": "gigw.last_updated",
       "sev": "M"
-    },
-    {
-      "id": "perf.lcp",
-      "sev": "M",
-      "ev": "50844.931500000035ms"
     },
     {
       "id": "perf.weight",
@@ -638,16 +629,16 @@
       "sev": "L"
     },
     {
-      "id": "id.sitemap_xml",
-      "sev": "L",
-      "ev": "sitemap.xml returned 404"
-    },
-    {
       "id": "gigw.emblem",
       "sev": "I"
     }
   ],
   "history": [
+    {
+      "d": "2027-01-02",
+      "up": false,
+      "score": null
+    },
     {
       "d": "2027-01-01",
       "up": true,
@@ -1092,12 +1083,7 @@
       "d": "2026-10-05",
       "up": false,
       "score": null
-    },
-    {
-      "d": "2026-10-04",
-      "up": false,
-      "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

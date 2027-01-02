@@ -35,10 +35,15 @@
     "suspect": false
   },
   "deep": {
-    "at": "2026-12-29T04:02:00.369Z",
-    "run": "1798516866511",
+    "at": "2027-01-02T02:14:53.380Z",
+    "run": "1798856039735",
     "vantage": "gh-us",
-    "lighthouse": null,
+    "lighthouse": {
+      "performance": 30,
+      "accessibility": 77,
+      "best_practices": 73,
+      "seo": 100
+    },
     "axe": {
       "critical": 2,
       "serious": 26,
@@ -209,24 +214,28 @@
       },
       {
         "id": "a11y.lighthouse",
-        "r": "na"
+        "r": "pass",
+        "ev": "77/100"
       },
       {
         "id": "perf.lighthouse",
-        "r": "na"
+        "r": "pass",
+        "ev": "30/100"
       },
       {
         "id": "perf.lcp",
-        "r": "na"
+        "r": "fail",
+        "ev": "17680.612500000003ms"
       },
       {
         "id": "perf.cls",
-        "r": "na"
+        "r": "fail",
+        "ev": "0.42"
       },
       {
         "id": "perf.weight",
         "r": "warn",
-        "ev": "5.9MB"
+        "ev": "3.6MB"
       },
       {
         "id": "perf.viewport",
@@ -234,11 +243,11 @@
       },
       {
         "id": "perf.tap_targets",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "perf.images",
-        "r": "na"
+        "r": "fail"
       },
       {
         "id": "content.copyright_year",
@@ -376,7 +385,7 @@
       },
       {
         "id": "id.domain_expiry",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "id.www_consistency",
@@ -483,12 +492,12 @@
     ]
   },
   "score": {
-    "overall": 47,
+    "overall": 45,
     "security": 48,
     "accessibility": 50,
     "content": 36,
     "gigw": 0,
-    "performance": 95,
+    "performance": 77,
     "identity": 72
   },
   "status": "poor",
@@ -571,9 +580,14 @@
       "sev": "M"
     },
     {
+      "id": "perf.lcp",
+      "sev": "M",
+      "ev": "17680.612500000003ms"
+    },
+    {
       "id": "perf.weight",
       "sev": "M",
-      "ev": "5.9MB"
+      "ev": "3.6MB"
     },
     {
       "id": "sec.csp",
@@ -632,6 +646,15 @@
       "sev": "L"
     },
     {
+      "id": "perf.cls",
+      "sev": "L",
+      "ev": "0.42"
+    },
+    {
+      "id": "perf.images",
+      "sev": "L"
+    },
+    {
       "id": "id.www_consistency",
       "sev": "L"
     },
@@ -642,6 +665,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2027-01-02",
+      "up": true,
+      "score": 45
+    },
     {
       "d": "2027-01-01",
       "up": true,
@@ -1086,12 +1114,7 @@
       "d": "2026-10-05",
       "up": false,
       "score": null
-    },
-    {
-      "d": "2026-10-02",
-      "up": false,
-      "score": null
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

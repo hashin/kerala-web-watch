@@ -35,14 +35,14 @@
     "suspect": false
   },
   "deep": {
-    "at": "2027-01-01T02:30:33.155Z",
-    "run": "1798770179954",
+    "at": "2027-01-02T02:40:04.592Z",
+    "run": "1798857165902",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 0,
-      "accessibility": 0,
-      "best_practices": 0,
-      "seo": 0
+      "performance": 58,
+      "accessibility": 83,
+      "best_practices": 92,
+      "seo": 69
     },
     "axe": {
       "critical": 3,
@@ -116,15 +116,16 @@
       },
       {
         "id": "sec.cert_valid",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "sec.cert_expiry",
-        "r": "na"
+        "r": "fail",
+        "ev": "4 days left"
       },
       {
         "id": "sec.tls_version",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "sec.hsts",
@@ -216,20 +217,21 @@
       {
         "id": "a11y.lighthouse",
         "r": "pass",
-        "ev": "0/100"
+        "ev": "83/100"
       },
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "0/100"
+        "ev": "58/100"
       },
       {
         "id": "perf.lcp",
-        "r": "na"
+        "r": "fail",
+        "ev": "6488.938500000001ms"
       },
       {
         "id": "perf.cls",
-        "r": "na"
+        "r": "pass"
       },
       {
         "id": "perf.weight",
@@ -311,7 +313,7 @@
       {
         "id": "content.console_errors",
         "r": "fail",
-        "ev": "1 console error(s): Creating a worker from 'blob:https://keralabiodiversity.org/8289edf0-8163-442c-b10b-946d90c5aa94' violates the following Content Security Policy directive: \"child-src 'self' https://www.google.com https://maps.google.com https://www.youtube.com https://www.youtube-nocookie.com\". Note that 'worker-src' was not explicitly set, so 'child-src' is used as a fallback. The action has been blocked."
+        "ev": "1 console error(s): Creating a worker from 'blob:https://keralabiodiversity.org/6e043927-d4a4-4403-a120-f10edfc4fd90' violates the following Content Security Policy directive: \"child-src 'self' https://www.google.com https://maps.google.com https://www.youtube.com https://www.youtube-nocookie.com\". Note that 'worker-src' was not explicitly set, so 'child-src' is used as a fallback. The action has been blocked."
       },
       {
         "id": "gigw.contact",
@@ -525,6 +527,11 @@
       "ev": "timeout"
     },
     {
+      "id": "sec.cert_expiry",
+      "sev": "H",
+      "ev": "4 days left"
+    },
+    {
       "id": "a11y.axe_critical",
       "sev": "H",
       "ev": "3 critical violation(s)"
@@ -590,6 +597,11 @@
       "sev": "M"
     },
     {
+      "id": "perf.lcp",
+      "sev": "M",
+      "ev": "6488.938500000001ms"
+    },
+    {
       "id": "perf.weight",
       "sev": "M",
       "ev": "8.1MB"
@@ -620,7 +632,7 @@
     {
       "id": "content.console_errors",
       "sev": "L",
-      "ev": "1 console error(s): Creating a worker from 'blob:https://keralabiodiversity.org/8289edf0-8163-442c-b10b-946d90c5aa94' violates the following Content Security Policy directive: \"child-src 'self' https://www.google.com https://maps.google.com https://www.youtube.com https://www.youtube-nocookie.com\". Note that 'worker-src' was not explicitly set, so 'child-src' is used as a fallback. The action has been blocked."
+      "ev": "1 console error(s): Creating a worker from 'blob:https://keralabiodiversity.org/6e043927-d4a4-4403-a120-f10edfc4fd90' violates the following Content Security Policy directive: \"child-src 'self' https://www.google.com https://maps.google.com https://www.youtube.com https://www.youtube-nocookie.com\". Note that 'worker-src' was not explicitly set, so 'child-src' is used as a fallback. The action has been blocked."
     },
     {
       "id": "gigw.feedback",
@@ -656,6 +668,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2027-01-02",
+      "up": false,
+      "score": null
+    },
     {
       "d": "2027-01-01",
       "up": false,
@@ -1100,12 +1117,7 @@
       "d": "2026-10-05",
       "up": false,
       "score": 50
-    },
-    {
-      "d": "2026-10-04",
-      "up": true,
-      "score": 50
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

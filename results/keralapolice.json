@@ -35,11 +35,11 @@
     "suspect": false
   },
   "deep": {
-    "at": "2027-01-01T02:13:15.220Z",
-    "run": "1798769542779",
+    "at": "2027-01-02T02:14:54.673Z",
+    "run": "1798856028667",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 49,
+      "performance": 40,
       "accessibility": 92,
       "best_practices": 96,
       "seo": 92
@@ -53,7 +53,7 @@
     "crawl": {
       "pages": 30,
       "pdfs": 0,
-      "broken": 0
+      "broken": 1
     },
     "tech": {
       "cms": null,
@@ -120,7 +120,7 @@
       {
         "id": "sec.cert_expiry",
         "r": "warn",
-        "ev": "8 days left"
+        "ev": "7 days left"
       },
       {
         "id": "sec.tls_version",
@@ -220,12 +220,12 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "49/100"
+        "ev": "40/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "21969.201ms"
+        "ev": "19699.685000000005ms"
       },
       {
         "id": "perf.cls",
@@ -234,7 +234,7 @@
       {
         "id": "perf.weight",
         "r": "fail",
-        "ev": "67.0MB"
+        "ev": "66.9MB"
       },
       {
         "id": "perf.viewport",
@@ -280,7 +280,8 @@
       },
       {
         "id": "content.broken_links",
-        "r": "pass"
+        "r": "warn",
+        "ev": "1/30 crawled link(s) broken (https://iaps.keralapolice.gov.in/iaps/login.htm)"
       },
       {
         "id": "content.broken_pdfs",
@@ -415,13 +416,13 @@
       {
         "id": "id.third_party",
         "r": "warn",
-        "ev": "https://www.googletagmanager.com/gtag/js?id=G-FXT3GHQP8K&amp;cx=c&amp;gtm=4e6cg1, https://www.googletagmanager.com/gtag/js?id=G-EHGEHQFVXZ&amp;cx=c&amp;gtm=4e6cg1, https://www.googletagmanager.com/gtm.js?id=GTM-5XH2XTV, https://www.googletagmanager.com/gtag/js?id=G-FXT3GHQP8K, https://www.googletagmanager.com/gtag/js?id=G-FXT3GHQP8K"
+        "ev": "https://www.googletagmanager.com/gtag/js?id=G-FXT3GHQP8K&amp;cx=c&amp;gtm=4e6cg1h1, https://www.googletagmanager.com/gtag/js?id=G-EHGEHQFVXZ&amp;cx=c&amp;gtm=4e6cg1h1, https://www.googletagmanager.com/gtm.js?id=GTM-5XH2XTV, https://www.googletagmanager.com/gtag/js?id=G-FXT3GHQP8K, https://www.googletagmanager.com/gtag/js?id=G-FXT3GHQP8K"
       }
     ],
     "screenshot": {
       "desktop": "keralapolice.webp",
       "mobile": "keralapolice-m.webp",
-      "phash": "ffffff0000a0303f"
+      "phash": "ffffb4040480801f"
     },
     "outlinks": [
       {
@@ -580,10 +581,10 @@
     ]
   },
   "score": {
-    "overall": 61,
+    "overall": 60,
     "security": 70,
     "accessibility": 60,
-    "content": 56,
+    "content": 46,
     "gigw": 26,
     "performance": 66,
     "identity": 96
@@ -593,7 +594,7 @@
     {
       "id": "sec.cert_expiry",
       "sev": "H",
-      "ev": "8 days left"
+      "ev": "7 days left"
     },
     {
       "id": "sec.mixed_content",
@@ -614,6 +615,11 @@
       "id": "content.legacy_font",
       "sev": "H",
       "ev": "ml-"
+    },
+    {
+      "id": "content.broken_links",
+      "sev": "H",
+      "ev": "1/30 crawled link(s) broken (https://iaps.keralapolice.gov.in/iaps/login.htm)"
     },
     {
       "id": "gigw.contact",
@@ -639,12 +645,12 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "21969.201ms"
+      "ev": "19699.685000000005ms"
     },
     {
       "id": "perf.weight",
       "sev": "M",
-      "ev": "67.0MB"
+      "ev": "66.9MB"
     },
     {
       "id": "perf.tap_targets",
@@ -710,10 +716,15 @@
     {
       "id": "id.third_party",
       "sev": "I",
-      "ev": "https://www.googletagmanager.com/gtag/js?id=G-FXT3GHQP8K&amp;cx=c&amp;gtm=4e6cg1, https://www.googletagmanager.com/gtag/js?id=G-EHGEHQFVXZ&amp;cx=c&amp;gtm=4e6cg1, https://www.googletagmanager.com/gtm.js?id=GTM-5XH2XTV, https://www.googletagmanager.com/gtag/js?id=G-FXT3GHQP8K, https://www.googletagmanager.com/gtag/js?id=G-FXT3GHQP8K"
+      "ev": "https://www.googletagmanager.com/gtag/js?id=G-FXT3GHQP8K&amp;cx=c&amp;gtm=4e6cg1h1, https://www.googletagmanager.com/gtag/js?id=G-EHGEHQFVXZ&amp;cx=c&amp;gtm=4e6cg1h1, https://www.googletagmanager.com/gtm.js?id=GTM-5XH2XTV, https://www.googletagmanager.com/gtag/js?id=G-FXT3GHQP8K, https://www.googletagmanager.com/gtag/js?id=G-FXT3GHQP8K"
     }
   ],
   "history": [
+    {
+      "d": "2027-01-02",
+      "up": true,
+      "score": 60
+    },
     {
       "d": "2027-01-01",
       "up": true,
@@ -1158,12 +1169,7 @@
       "d": "2026-10-05",
       "up": true,
       "score": 56
-    },
-    {
-      "d": "2026-10-04",
-      "up": true,
-      "score": 56
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

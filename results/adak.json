@@ -37,11 +37,11 @@
     "suspect": false
   },
   "deep": {
-    "at": "2027-01-01T02:35:10.154Z",
-    "run": "1798770816525",
+    "at": "2027-01-02T02:55:12.339Z",
+    "run": "1798858412088",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 53,
+      "performance": 29,
       "accessibility": 77,
       "best_practices": 96,
       "seo": 83
@@ -219,21 +219,22 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "53/100"
+        "ev": "29/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "43984.61049999999ms"
+        "ev": "49670.695000000014ms"
       },
       {
         "id": "perf.cls",
-        "r": "pass"
+        "r": "fail",
+        "ev": "0.69"
       },
       {
         "id": "perf.weight",
         "r": "fail",
-        "ev": "3014.9MB"
+        "ev": "2365.2MB"
       },
       {
         "id": "perf.viewport",
@@ -453,12 +454,12 @@
     ]
   },
   "score": {
-    "overall": 79,
+    "overall": 78,
     "security": 96,
     "accessibility": 72,
     "content": 56,
     "gigw": 76,
-    "performance": 76,
+    "performance": 72,
     "identity": 92
   },
   "status": "needs-work",
@@ -499,12 +500,12 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "43984.61049999999ms"
+      "ev": "49670.695000000014ms"
     },
     {
       "id": "perf.weight",
       "sev": "M",
-      "ev": "3014.9MB"
+      "ev": "2365.2MB"
     },
     {
       "id": "sec.csp",
@@ -527,6 +528,11 @@
     {
       "id": "gigw.feedback",
       "sev": "L"
+    },
+    {
+      "id": "perf.cls",
+      "sev": "L",
+      "ev": "0.69"
     },
     {
       "id": "perf.images",
@@ -552,6 +558,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2027-01-02",
+      "up": true,
+      "score": 78
+    },
     {
       "d": "2027-01-01",
       "up": true,
@@ -996,12 +1007,7 @@
       "d": "2026-10-05",
       "up": true,
       "score": 74
-    },
-    {
-      "d": "2026-10-03",
-      "up": true,
-      "score": 74
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }

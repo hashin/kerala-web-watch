@@ -35,25 +35,25 @@
     "suspect": false
   },
   "deep": {
-    "at": "2027-01-01T02:09:06.541Z",
-    "run": "1798769272246",
+    "at": "2027-01-02T02:16:48.194Z",
+    "run": "1798856133860",
     "vantage": "gh-us",
     "lighthouse": {
-      "performance": 73,
+      "performance": 76,
       "accessibility": 100,
       "best_practices": 92,
       "seo": 92
     },
     "axe": {
       "critical": 8,
-      "serious": 20,
-      "moderate": 54,
+      "serious": 19,
+      "moderate": 55,
       "minor": 0
     },
     "crawl": {
       "pages": 30,
       "pdfs": 10,
-      "broken": 1
+      "broken": 0
     },
     "tech": {
       "cms": null,
@@ -176,12 +176,12 @@
       {
         "id": "a11y.axe_serious",
         "r": "fail",
-        "ev": "20 serious violation(s)"
+        "ev": "19 serious violation(s)"
       },
       {
         "id": "a11y.axe_moderate_minor",
         "r": "fail",
-        "ev": "54 moderate/minor violation(s)"
+        "ev": "55 moderate/minor violation(s)"
       },
       {
         "id": "a11y.lang",
@@ -221,12 +221,12 @@
       {
         "id": "perf.lighthouse",
         "r": "pass",
-        "ev": "73/100"
+        "ev": "76/100"
       },
       {
         "id": "perf.lcp",
         "r": "fail",
-        "ev": "4440.289ms"
+        "ev": "4276.269ms"
       },
       {
         "id": "perf.cls",
@@ -235,7 +235,7 @@
       {
         "id": "perf.weight",
         "r": "fail",
-        "ev": "66.5MB"
+        "ev": "66.3MB"
       },
       {
         "id": "perf.viewport",
@@ -282,8 +282,7 @@
       },
       {
         "id": "content.broken_links",
-        "r": "warn",
-        "ev": "1/30 crawled link(s) broken (https://iqac.mgu.ac.in/ssr/)"
+        "r": "pass"
       },
       {
         "id": "content.broken_pdfs",
@@ -500,10 +499,10 @@
     ]
   },
   "score": {
-    "overall": 50,
+    "overall": 51,
     "security": 32,
     "accessibility": 52,
-    "content": 28,
+    "content": 38,
     "gigw": 46,
     "performance": 76,
     "identity": 100
@@ -540,14 +539,9 @@
       "ev": "ml-"
     },
     {
-      "id": "content.broken_links",
-      "sev": "H",
-      "ev": "1/30 crawled link(s) broken (https://iqac.mgu.ac.in/ssr/)"
-    },
-    {
       "id": "a11y.axe_serious",
       "sev": "M",
-      "ev": "20 serious violation(s)"
+      "ev": "19 serious violation(s)"
     },
     {
       "id": "a11y.alt",
@@ -574,12 +568,12 @@
     {
       "id": "perf.lcp",
       "sev": "M",
-      "ev": "4440.289ms"
+      "ev": "4276.269ms"
     },
     {
       "id": "perf.weight",
       "sev": "M",
-      "ev": "66.5MB"
+      "ev": "66.3MB"
     },
     {
       "id": "sec.csp",
@@ -593,7 +587,7 @@
     {
       "id": "a11y.axe_moderate_minor",
       "sev": "L",
-      "ev": "54 moderate/minor violation(s)"
+      "ev": "55 moderate/minor violation(s)"
     },
     {
       "id": "a11y.headings",
@@ -653,6 +647,11 @@
     }
   ],
   "history": [
+    {
+      "d": "2027-01-02",
+      "up": true,
+      "score": 51
+    },
     {
       "d": "2027-01-01",
       "up": true,
@@ -1097,12 +1096,7 @@
       "d": "2026-10-05",
       "up": true,
       "score": 54
-    },
-    {
-      "d": "2026-10-02",
-      "up": true,
-      "score": 54
     }
   ],
-  "deep_bump": true
+  "deep_bump": false
 }
